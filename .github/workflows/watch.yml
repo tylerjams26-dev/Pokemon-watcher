@@ -1,0 +1,53 @@
+
+name: Pokemon stock watcher
+
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"   # every 5 minutes (GitHub may run it a bit late when busy)
+  workflow_dispatch:            # lets you run it by hand from the Actions tab
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        options: [check, test-alert, dry-run]
+        default: check
+
+permissions:
+  contents: write   # needed to save state.json (what it has already seen)
+
+concurrency:
+  group: pokemon-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check the shops
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MODE: ${{ inputs.mode || 'check' }}
+        run: |
+          case "$MODE" in
+            test-alert) python3 watcher.py --test ;;
+            dry-run)    python3 watcher.py --dry-run ;;
+            *)          python3 watcher.py ;;
+          esac
+
+      - name: Save what was seen
+        if: ${{ (inputs.mode || 'check') == 'check' }}
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Update stock state" --quiet
+            git pull --rebase --quiet
+            git push --quiet
+          fi
