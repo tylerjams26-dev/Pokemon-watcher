@@ -316,7 +316,7 @@
    }
   },
   "https://www.pokejeux.ca": {
-   "fails": 1,
+   "fails": 0,
    "initialized": true,
    "seen": {
     "15397002969241": 1,
