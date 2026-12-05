@@ -46,7 +46,8 @@ CONFIG_PATH = os.path.join(HERE, "config.json")
 STATE_PATH = os.path.join(HERE, "state.json")
 
 USER_AGENT = "Mozilla/5.0 (compatible; PokeStockWatcher/1.0; personal restock alerts)"
-REQUEST_DELAY = 0.6      # seconds between requests to the same shop (be polite)
+REQUEST_DELAY = 0.6      # seconds between product-list requests to the same shop (be polite)
+SEARCH_DELAY = 2.5       # seconds between searches; shops rate-limit their search faster
 PAGE_SIZE = 250          # Shopify's maximum per page
 MAX_PAGES = 4            # pages per collection
 FAIL_WARN_AFTER = 24     # failed checks in a row before warning you (~2 h at 5 min)
@@ -108,6 +109,10 @@ def save_json(path, data):
 
 
 # ---------------------------------------------------------------- fetching
+class RateLimited(Exception):
+    pass
+
+
 def http_get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
     last_error = None
@@ -121,8 +126,18 @@ def http_get_json(url):
                 raise ValueError("shop returned a web page instead of data (maybe a bot check)")
         except urllib.error.HTTPError as e:
             last_error = e
-            if e.code in (429, 500, 502, 503, 504) and attempt == 0:
-                time.sleep(10 if e.code == 429 else 3)
+            if e.code == 429:
+                # The shop asked us to slow down; wait as long as it asks (max 30 s), retry once.
+                try:
+                    wait = min(30, max(5, int(e.headers.get("Retry-After", "15"))))
+                except (TypeError, ValueError):
+                    wait = 15
+                if attempt == 0:
+                    time.sleep(wait)
+                    continue
+                raise RateLimited(f"shop is rate-limiting searches (HTTP 429)")
+            if e.code in (500, 502, 503, 504) and attempt == 0:
+                time.sleep(3)
                 continue
             raise
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
@@ -209,8 +224,11 @@ def fetch_store(store, keywords):
             if len(items) < PAGE_SIZE:
                 break
 
-    if store.get("search", True):
-        for kw in keywords:
+    if store.get("search", True) and keywords:
+        # Start at a different keyword each minute so that, if a shop cuts us off,
+        # it's never the same keywords that get skipped.
+        start = int(time.time() // 60) % len(keywords)
+        for kw in keywords[start:] + keywords[:start]:
             if shop_is_down():
                 errors.append("shop looks offline; skipped the rest of this check")
                 break
@@ -223,13 +241,16 @@ def fetch_store(store, keywords):
             try:
                 data = http_get_json(f"{base}/search/suggest.json?{query}")
                 ok += 1
+            except RateLimited as e:
+                errors.append(f"search '{kw}': {e}; skipped remaining searches until next check")
+                break
             except Exception as e:
                 errors.append(f"search '{kw}': {e}")
                 continue
             items = (((data.get("resources") or {}).get("results") or {}).get("products")) or []
             for p in items:
                 add(from_suggest_json(p, base))
-            time.sleep(REQUEST_DELAY)
+            time.sleep(SEARCH_DELAY)
 
     return products, errors, ok
 
