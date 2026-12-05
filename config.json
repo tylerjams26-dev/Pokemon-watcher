@@ -1,6 +1,5 @@
 {
   "_help": "Edit this file to change what gets watched. Keywords are matched against product names (case and accents don't matter). Only sealed Pokémon products and prerelease tickets trigger alerts; single cards are ignored.",
-
   "keywords": [
     "30th Celebration",
     "Flowing Fists",
@@ -15,42 +14,63 @@
     "Ultra Premium Collection",
     "Super Premium Collection"
   ],
-
   "exclude_words": [],
-
   "max_tabs": 20,
-
+  "open_ebay_sold_tab": true,
   "stores": [
     {
-      "name": "Card Brawlers (Mile End, 5821 av. du Parc)",
+      "name": "Card Brawlers (Montreal, 514-495-7758)",
       "url": "https://cardbrawlers.com",
-      "collections": ["pokemon", "pokemon-preorders"],
+      "collections": [
+        "pokemon",
+        "pokemon-preorders"
+      ],
       "search": true
     },
     {
       "name": "Face to Face Games (Montreal store + online)",
       "url": "https://www.facetofacegames.com",
-      "collections": ["pokemon-new-releases-and-preorders", "pkm-premium-new-arrivals"],
+      "collections": [
+        "pokemon-new-releases-and-preorders",
+        "pkm-premium-new-arrivals"
+      ],
       "search": true,
       "events_must_mention": "Montreal"
     },
     {
       "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
       "url": "https://www.cardchasersmtl.com",
-      "collections": ["pokemon", "new-releases"],
+      "collections": [
+        "pokemon",
+        "new-releases"
+      ],
+      "search": true
+    },
+    {
+      "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+      "url": "https://remicardtrader.ca",
+      "collections": [
+        "cartes-pokemon"
+      ],
       "search": true
     },
     {
       "name": "401 Games (online, ships to Montreal)",
       "url": "https://store.401games.ca",
-      "collections": ["all-pokemon-pre-orders"],
+      "collections": [
+        "all-pokemon-pre-orders"
+      ],
       "search": true,
       "skip_events": true
     },
     {
       "name": "Poké Jeux (online, Québec)",
       "url": "https://www.pokejeux.ca",
-      "collections": ["booster-bundle", "booster", "blister"],
+      "collections": [
+        "booster-bundle",
+        "booster",
+        "blister"
+      ],
       "search": true
     }
   ]

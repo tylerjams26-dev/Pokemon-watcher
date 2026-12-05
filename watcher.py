@@ -294,16 +294,68 @@ def money(p):
     return f"${p:,.2f}" if p is not None else ""
 
 
+_NOISE = re.compile(
+    r"\(.*?\)|\[.*?\]|\bmax(imum)?\b.*$|\blimit\b.*$|\bpre-?orders?\b|\bprecommandes?\b|"
+    r"\bpok[eé]mon\s*(tcg|jcc)?\b|\btcg\b|[:|–—-]", re.I)
+
+
+def resale_query(title):
+    """Turn a shop's product name into a clean search for resale prices."""
+    q = _NOISE.sub(" ", title)
+    q = re.sub(r"\s+", " ", q).strip()
+    return f"pokemon {q}"
+
+
+def resale_links(title):
+    q = urllib.parse.quote_plus(resale_query(title))
+    return {
+        "eBay sold": f"https://www.ebay.ca/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1&_sop=13",
+        "PriceCharting": f"https://www.pricecharting.com/search-products?q={q}&type=prices",
+    }
+
+
+_LIMIT = re.compile(r"\b(?:max(?:imum)?|limit(?:e)?)\.?\s*(?:of\s*)?(\d{1,2})\b(?:\s*(?:per|par|/)\s*(\w+))?", re.I)
+
+
+def buy_limit(title):
+    m = _LIMIT.search(title)
+    if not m:
+        return None
+    return f"Limit {m.group(1)} per {m.group(2).lower() if m.group(2) else 'customer'}"
+
+
+def is_preorder(title):
+    return bool(re.search(r"pre-?order|pr[eé]-?commande|precommande", title, re.I))
+
+
+def make_alert(kind, store, p):
+    label = {"NEW": "New listing", "RESTOCK": "Back in stock"}.get(kind, kind)
+    if kind == "NEW" and is_preorder(p["title"]):
+        label = "Pre-order open"
+    return {"kind": kind, "label": label, "store": store["name"], "title": p["title"], "url": p["url"],
+            "price": p["price"], "limit": buy_limit(p["title"]), "resale": resale_links(p["title"])}
+
+
+def details_line(a):
+    bits = [money(a.get("price"))] if a.get("price") else []
+    if a.get("limit"):
+        bits.append(a["limit"])
+    return " · ".join(bits)
+
+
 def send_discord(webhook, alerts, heading):
     colours = {"NEW": 0x2ECC71, "RESTOCK": 0xF1C40F, "INFO": 0x3498DB}
     for i in range(0, len(alerts), 10):
         chunk = alerts[i:i + 10]
-        embeds = [{
-            "title": a["title"][:250],
-            "url": a["url"],
-            "description": f"**{a['label']}** at {a['store']}" + (f" — {money(a['price'])}" if a.get("price") else ""),
-            "color": colours.get(a["kind"], 0x95A5A6),
-        } for a in chunk]
+        embeds = []
+        for a in chunk:
+            desc = f"**{a['label']}** at {a['store']}"
+            if details_line(a):
+                desc += f"\n{details_line(a)}"
+            if a.get("resale"):
+                desc += "\nResale check: " + " · ".join(f"[{k}]({v})" for k, v in a["resale"].items())
+            embeds.append({"title": a["title"][:250], "url": a["url"], "description": desc[:4000],
+                           "color": colours.get(a["kind"], 0x95A5A6)})
         payload = {"username": "Pokémon Stock Watcher", "content": heading if i == 0 else None, "embeds": embeds}
         _post_json(webhook, payload)
 
@@ -313,11 +365,16 @@ def send_email(api_key, to, alerts, heading):
     subject = f"{first['label']}: {first['title']} @ {first['store'].split(' (')[0]}"
     if len(alerts) > 1:
         subject += f" (+{len(alerts) - 1} more)"
-    rows = "".join(
-        f"<li style='margin-bottom:10px'><b>{html.escape(a['label'])}</b> — "
-        f"<a href='{html.escape(a['url'])}'>{html.escape(a['title'])}</a><br>"
-        f"<span style='color:#555'>{html.escape(a['store'])} {money(a.get('price'))}</span></li>"
-        for a in alerts)
+    def row(a):
+        links = ""
+        if a.get("resale"):
+            links = "<br><span style='font-size:13px'>Resale check: " + " · ".join(
+                f"<a href='{html.escape(v)}'>{html.escape(k)}</a>" for k, v in a["resale"].items()) + "</span>"
+        extra = f" · {html.escape(details_line(a))}" if details_line(a) else ""
+        return (f"<li style='margin-bottom:12px'><b>{html.escape(a['label'])}</b> — "
+                f"<a href='{html.escape(a['url'])}'>{html.escape(a['title'])}</a><br>"
+                f"<span style='color:#555'>{html.escape(a['store'])}{extra}</span>{links}</li>")
+    rows = "".join(row(a) for a in alerts)
     body = (f"<div style='font-family:Arial,sans-serif;font-size:15px'><p>{html.escape(heading)}</p>"
             f"<ul style='padding-left:18px'>{rows}</ul>"
             f"<p style='color:#888;font-size:12px'>Sent by your Pokémon Stock Watcher.</p></div>")
@@ -331,11 +388,14 @@ def send_email(api_key, to, alerts, heading):
 
 def send_ntfy(topic, alerts, heading):
     for a in alerts[:5]:
-        msg = f"{a['label']} at {a['store']} {money(a.get('price'))}".strip()
+        msg = f"{a['label']} at {a['store']} {details_line(a)}".strip()
+        headers = {"Title": a["title"][:200].encode("ascii", "ignore").decode() or "Pokemon alert",
+                   "Click": a["url"], "Tags": "rotating_light", "User-Agent": USER_AGENT}
+        if a.get("resale"):
+            headers["Actions"] = "; ".join(f"view, {k}, {v}" for k, v in a["resale"].items())
         req = urllib.request.Request(
             f"https://ntfy.sh/{urllib.parse.quote(topic)}", data=msg.encode("utf-8"), method="POST",
-            headers={"Title": a["title"][:200].encode("ascii", "ignore").decode() or "Pokemon alert",
-                     "Click": a["url"], "Tags": "rotating_light", "User-Agent": USER_AGENT})
+            headers=headers)
         urllib.request.urlopen(req, timeout=20).close()
     if len(alerts) > 5:
         req = urllib.request.Request(
@@ -388,19 +448,24 @@ def notify(alerts, heading):
 QUIET_NO_CHANNELS = False   # set when running on your own computer with --open
 
 
-def open_alerts(alerts, max_tabs):
-    """Open each new/restocked product in the default browser and play a sound."""
+def open_alerts(alerts, max_tabs, with_resale=False):
+    """Open each new/restocked product in the default browser and play a sound.
+    with_resale also opens the eBay sold-listings search next to each product."""
     to_open = [a for a in alerts if a["kind"] in ("NEW", "RESTOCK")]
     if not to_open:
         return 0
     opened = 0
     for a in to_open[:max_tabs]:
-        try:
-            if webbrowser.open_new_tab(a["url"]):
-                opened += 1
-                time.sleep(0.4)   # give the browser a moment between tabs
-        except Exception as e:
-            log(f"  !! couldn't open {a['url']}: {e}")
+        urls = [a["url"]]
+        if with_resale and a.get("resale"):
+            urls.append(a["resale"]["eBay sold"])
+        for url in urls:
+            try:
+                if webbrowser.open_new_tab(url):
+                    opened += 1
+                    time.sleep(0.4)   # give the browser a moment between tabs
+            except Exception as e:
+                log(f"  !! couldn't open {url}: {e}")
     if len(to_open) > max_tabs:
         log(f"  opened the first {max_tabs} of {len(to_open)} (change max_tabs in config.json for more)")
     log(f"  opened {opened} tab(s) in your browser")
@@ -455,14 +520,14 @@ def run_check(cfg, state, dry_run=False):
             prev = seen.get(p["id"])
             now = 1 if p["available"] else 0
             if not first_run and now == 1 and prev != 1:
-                kind, label = ("NEW", "New listing") if prev is None else ("RESTOCK", "Back in stock")
-                alerts.append({"kind": kind, "label": label, "store": store["name"], "title": p["title"],
-                               "url": p["url"], "price": p["price"]})
+                alerts.append(make_alert("NEW" if prev is None else "RESTOCK", store, p))
             seen[p["id"]] = now
         if first_run:
             st["initialized"] = True
-            startup.extend({"kind": "INFO", "label": "In stock now", "store": store["name"],
-                            "title": p["title"], "url": p["url"], "price": p["price"]} for p in in_stock)
+            for p in in_stock:
+                a = make_alert("INFO", store, p)
+                a["label"] = "In stock now"
+                startup.append(a)
 
     if not dry_run:
         if startup:
@@ -471,7 +536,7 @@ def run_check(cfg, state, dry_run=False):
         if alerts:
             log(f"{len(alerts)} alert(s)!")
             for a in alerts:
-                log(f"   {a['label']}: {a['title']} @ {a['store']} {money(a.get('price'))}")
+                log(f"   {a['label']}: {a['title']} @ {a['store']} {details_line(a)}")
             notify(alerts, "🔔 Pokémon stock alert!")
         else:
             log("No changes.")
@@ -515,7 +580,7 @@ def main():
                 if not args.dry_run and json.dumps(state, sort_keys=True) != before:
                     save_json(STATE_PATH, state)
                 if args.open and not args.dry_run:
-                    open_alerts(alerts, max_tabs)
+                    open_alerts(alerts, max_tabs, with_resale=bool(cfg.get("open_ebay_sold_tab", True)))
             except Exception as e:
                 if not args.loop:
                     raise

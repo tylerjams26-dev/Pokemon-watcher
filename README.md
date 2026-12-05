@@ -6,13 +6,16 @@ Shops watched (edit `config.json` to change):
 
 | Shop | Where |
 |---|---|
-| Card Brawlers | Mile End, 5821 av. du Parc |
+| Card Brawlers | Montreal (514-495-7758) |
 | Face to Face Games | Montreal store + online |
 | CardChasers | Laval, 1712 boul. des Laurentides |
+| Rémi Card Trader | Saint-Hubert, 1400 boul. Édouard |
 | 401 Games | Online, ships to Montreal |
 | Poké Jeux | Online, Québec |
 
 Products watched: 30th Celebration, Flowing Fists, Pokémon Day 2027, Wonderful Waters, Mega Greninja, Delta Reign, Ascended Heroes, Perfect Order, Prismatic Evolutions, 151, and any Ultra/Super Premium Collection.
+
+Every alert shows the **price**, any **purchase limit** (e.g. "Limit 1 per customer"), whether it's a **pre-order**, and one-click **eBay sold** and **PriceCharting** links, so you can see what it actually resells for before you buy.
 
 Big chains (Walmart, Costco, EB Games, Best Buy, Pokémon Center) block this kind of tool, so the free **Pokewatch Canada** Discord covers those (Step 1).
 
@@ -68,7 +71,8 @@ On GitHub, open `config.json` → click the ✏️ pencil → edit → **Commit 
 
 - **keywords**: product names to watch. Case and accents don't matter. Add French names too if you want French product (e.g. a set's French name).
 - **exclude_words**: anything you never want alerts for, e.g. `"Japanese"` or `"French"`.
-- **max_tabs**: the most tabs it opens at once on your computer.
+- **max_tabs**: the most products it opens at once on your computer.
+- **open_ebay_sold_tab**: `true` also opens the eBay sold listings next to each product.
 - **stores**: add any other shop built on Shopify. To check whether a shop works, add `/products.json` to the end of its web address. If you see a page of data, it works.
 
 ## Auto-open product pages on your computer
@@ -81,11 +85,20 @@ When the watcher runs on your computer, it can open the product page in your bro
 4. To stop it starting by itself, double-click `turn-off-autostart.bat`. To stop it right now, close the "Pokemon Stock Watcher" window.
 
 Notes:
-- It opens up to 20 tabs at once. Change `max_tabs` in `config.json` if you want more or fewer.
+- Next to each product it also opens the **eBay sold listings** for it, so you can see the resale price right away. To turn that off, set `open_ebay_sold_tab` to `false` in `config.json`.
+- It opens up to 20 products at once. Change `max_tabs` in `config.json` if you want more or fewer.
 - It can only open things that are still in stock when your computer is on. If something came in and sold out while your computer was off, the cloud watcher (Step 3) still alerts you on Discord or email.
 - The computer copy and the GitHub copy each keep their own memory, so they don't interfere with each other.
 
 **Just want a quick look?** Double-click `check-shops-now.bat` to list everything that matches and whether it's in stock. It opens nothing and sends no alerts.
+
+## Flipping for profit — read this
+
+- **Check sold prices, not asking prices.** The eBay link shows *sold* listings, newest first. Asking prices on unsold listings are often much higher than what things actually sell for.
+- **Count all your costs:** QC sales tax (14.975%) on what you buy, eBay fees (roughly 13% of the sale), shipping and supplies. Your profit tracker sheet adds all of this up for you.
+- **Respect purchase limits.** Shops cancel orders over the limit, and some (Rémi Card Trader's pre-order policy, for example) say they may cancel orders they think are for resale. Getting banned from a local shop costs you more than one box is worth.
+- **Prices drop after release.** Many products sell above retail for the first few weeks, then fall when reprints arrive. Flipping quickly is usually safer than holding.
+- **Taxes:** buying and reselling for profit regularly counts as business income in Canada, so keep your tracker up to date for tax time.
 
 ## Good to know
 
