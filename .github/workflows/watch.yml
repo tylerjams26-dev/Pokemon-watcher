@@ -1,4 +1,3 @@
-
 name: Pokemon stock watcher
 
 on:
@@ -9,7 +8,7 @@ on:
       mode:
         description: "What to run"
         type: choice
-        options: [check, test-alert, dry-run]
+        options: [check, preview, test-alert, dry-run]
         default: check
 
 permissions:
@@ -22,7 +21,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
 
@@ -36,6 +35,7 @@ jobs:
         run: |
           case "$MODE" in
             test-alert) python3 watcher.py --test ;;
+            preview)    python3 watcher.py --preview ;;
             dry-run)    python3 watcher.py --dry-run ;;
             *)          python3 watcher.py ;;
           esac
