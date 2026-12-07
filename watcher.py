@@ -728,8 +728,9 @@ def bulk_line(a):
     b = an.get("bulk")
     if an.get("status") != "ok" or not b or an["verdict_key"] == "check":
         return ""
-    line = (f"If you sell {b['qty']}: {signed(b['profit'])} on eBay, {signed(b['local_profit'])} locally "
-            f"(you'd spend {money(b['cash'])})")
+    lo, hi = sorted([b["profit"], b["local_profit"]])
+    line = (f"If you sell {b['qty']}: total profit {signed(lo)} to {signed(hi)} "
+            f"(eBay {signed(b['profit'])}, locally {signed(b['local_profit'])}; you'd spend {money(b['cash'])})")
     if b["limit"]:
         line += f"; this shop's limit is {b['limit']}"
     return line
@@ -887,7 +888,10 @@ def bulk_html(an):
     def coloured(x):
         c = "#0a5c27" if x >= 0 else "#9b1c1c"
         return f"<b style='color:{c}'>{signed(x)}</b>"
+    lo, hi = sorted([b["profit"], b["local_profit"]])
     rows = [
+        ("Total profit range", f"<span style='font-size:16px'>{coloured(lo)} to {coloured(hi)}</span> "
+                               "<span style='color:#777'>(all on eBay → all sold locally)</span>"),
         ("Cash needed", f"<b>{money(b['cash'])}</b> <span style='color:#777'>({b['qty']} × {money(an['cost'])} with tax)</span>"),
         ("Profit on eBay", f"{coloured(b['profit'])} <span style='color:#777'>(after fees and shipping on every sale)</span>"),
         ("Profit selling locally", coloured(b["local_profit"])),
