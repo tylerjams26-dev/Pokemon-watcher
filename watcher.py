@@ -27,7 +27,8 @@ Where alerts go (set any of these as environment variables or GitHub secrets)
 
 Every new or restocked item gets a price check: what it usually sells for (TCGplayer's market
 price from recent sales, converted to CAD), how the shop's price compares, the profit after tax,
-fees and shipping, the same item at your other shops, and a verdict on whether it's worth flipping.
+fees and shipping (for one, and for 10), the same item at your other shops, and a verdict on whether
+it's worth flipping.
 
 Edit config.json to change the keywords, shops and profit math. No extra packages needed.
 """
@@ -359,6 +360,7 @@ FLIP_DEFAULTS = {
     "great_min_profit": 25, "great_min_roi_pct": 40,
     "worth_min_profit": 10, "worth_min_roi_pct": 20,
     "usd_to_cad_backup": 1.40,     # used only if the Bank of Canada rate can't be fetched
+    "bulk_quantity": 10,           # the "if you sell 10" section in each alert
 }
 VERDICTS = {
     "great": "🔥 Great flip",
@@ -694,6 +696,13 @@ def flip_analysis(alert, cfg, catalog=()):
     if basis == "low":
         notes.append("Not enough recent sales yet, so this uses the cheapest listing instead of the average sale.")
 
+    qty = max(1, int(flip.get("bulk_quantity") or 10))
+    shop_limit = int(lim.group(1)) if lim else None
+    bulk = {
+        "qty": qty, "cash": cost * qty, "profit": profit * qty, "local_profit": local_profit * qty,
+        "limit": shop_limit if shop_limit is not None and shop_limit < qty else None,
+    }
+
     elsewhere = same_product_elsewhere(alert, match, catalog)
     in_stock_elsewhere = [e for e in elsewhere if e["available"]]
     if in_stock_elsewhere and in_stock_elsewhere[0]["price"] < price - 0.5:
@@ -709,8 +718,21 @@ def flip_analysis(alert, cfg, catalog=()):
         "market_usd": min(usd), "market_usd_hi": max(usd), "market": market, "market_hi": market_hi,
         "low_listed": min(lows) * fx if lows else None, "cost": cost, "profit": profit, "roi": roi,
         "local_profit": local_profit, "breakeven": breakeven, "vs_market": vs_market,
-        "fx": fx, "fx_source": fx_source, "elsewhere": elsewhere, "flip": flip,
+        "fx": fx, "fx_source": fx_source, "elsewhere": elsewhere, "flip": flip, "bulk": bulk,
     }
+
+
+def bulk_line(a):
+    """Short 'if you sell 10' line for logs, Discord and ntfy."""
+    an = a.get("analysis") or {}
+    b = an.get("bulk")
+    if an.get("status") != "ok" or not b or an["verdict_key"] == "check":
+        return ""
+    line = (f"If you sell {b['qty']}: {signed(b['profit'])} on eBay, {signed(b['local_profit'])} locally "
+            f"(you'd spend {money(b['cash'])})")
+    if b["limit"]:
+        line += f"; this shop's limit is {b['limit']}"
+    return line
 
 
 def add_price_analysis(alerts, cfg, catalog=()):
@@ -767,6 +789,8 @@ def send_discord(webhook, alerts, heading):
             an = a.get("analysis") or {}
             if an.get("status") == "ok":
                 desc += f"\n**{verdict_line(a)}**\n{an['summary']}"
+                if bulk_line(a):
+                    desc += f"\n{bulk_line(a)}"
                 if an["elsewhere"]:
                     desc += "\nOther shops: " + " · ".join(
                         f"{e['store']} {money(e['price'])}{'' if e['available'] else ' (sold out)'}"
@@ -853,7 +877,32 @@ def analysis_html(a):
             f"<div style='font-size:17px;font-weight:bold;color:{fg}'>{headline}</div>"
             f"<div style='margin:4px 0 8px;color:#222'>{e(an['summary'])}</div>"
             f"<table style='font-size:14px;border-collapse:collapse;background:#fff;border-radius:8px;"
-            f"padding:6px 10px;display:block'>{table}</table>{notes}</div>")
+            f"padding:6px 10px;display:block'>{table}</table>{bulk_html(an)}{notes}</div>")
+
+
+def bulk_html(an):
+    b = an.get("bulk")
+    if not b or an["verdict_key"] == "check":
+        return ""
+    def coloured(x):
+        c = "#0a5c27" if x >= 0 else "#9b1c1c"
+        return f"<b style='color:{c}'>{signed(x)}</b>"
+    rows = [
+        ("Cash needed", f"<b>{money(b['cash'])}</b> <span style='color:#777'>({b['qty']} × {money(an['cost'])} with tax)</span>"),
+        ("Profit on eBay", f"{coloured(b['profit'])} <span style='color:#777'>(after fees and shipping on every sale)</span>"),
+        ("Profit selling locally", coloured(b["local_profit"])),
+    ]
+    table = "".join(f"<tr><td style='padding:3px 14px 3px 0;color:#555;white-space:nowrap;vertical-align:top'>{k}</td>"
+                    f"<td style='padding:3px 0'>{v}</td></tr>" for k, v in rows)
+    extra = []
+    if b["limit"]:
+        extra.append(f"This shop only lets you buy {b['limit']}, so the rest would have to come from other shops.")
+    extra.append(f"Selling {b['qty']} of the same thing can push the price down, so sell them over time "
+                 "rather than all at once.")
+    extra_html = "".join(f"<div style='color:#666;font-size:12px;margin-top:4px'>{html.escape(x)}</div>" for x in extra)
+    return (f"<div style='margin-top:8px;padding:8px 10px;background:#fff;border-radius:8px;border:1px dashed #bbb'>"
+            f"<div style='font-weight:bold;margin-bottom:4px'>If you buy and sell {b['qty']}</div>"
+            f"<table style='font-size:14px;border-collapse:collapse'>{table}</table>{extra_html}</div>")
 
 
 def how_its_worked_out(alerts):
@@ -900,6 +949,8 @@ def send_ntfy(topic, alerts, heading):
         msg = f"{a['label']} at {a['store']} {details_line(a)}".strip()
         if verdict_line(a):
             msg += f"\n{verdict_line(a)}"
+        if bulk_line(a):
+            msg += f"\n{bulk_line(a)}"
         headers = {"Title": a["title"][:200].encode("ascii", "ignore").decode() or "Pokemon alert",
                    "Click": a["url"], "Tags": "rotating_light", "User-Agent": USER_AGENT}
         if a.get("resale"):
@@ -1048,6 +1099,8 @@ def run_check(cfg, state, dry_run=False):
             for a in add_price_analysis(dry_in_stock, cfg, catalog):
                 log(f"   {a['title'][:70]} @ {short_store(a['store'])} {money(a['price'])}")
                 log(f"      {verdict_line(a)}")
+                if bulk_line(a):
+                    log(f"      {bulk_line(a)}")
         return alerts
     if startup:
         log(f"First check for some shops — sending a summary of {len(startup)} items in stock now")
@@ -1059,6 +1112,8 @@ def run_check(cfg, state, dry_run=False):
             log(f"   {a['label']}: {a['title']} @ {a['store']} {details_line(a)}")
             if verdict_line(a):
                 log(f"      {verdict_line(a)}")
+            if bulk_line(a):
+                log(f"      {bulk_line(a)}")
         notify(alerts, "🔔 Pokémon stock alert!")
     else:
         log("No changes.")
@@ -1087,6 +1142,8 @@ def run_preview(cfg, how_many=6):
     for a in pick:
         log(f"   {a['title'][:70]} @ {short_store(a['store'])} {money(a['price'])}")
         log(f"      {verdict_line(a)}")
+        if bulk_line(a):
+            log(f"      {bulk_line(a)}")
     if pick:
         notify(pick, "👀 Preview: this is what your alerts look like now. These are real items in stock right now; "
                      "nothing new came out.")

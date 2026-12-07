@@ -107,6 +107,7 @@ Where the numbers come from:
 - **Profit on eBay** = what it usually sells for, minus a 10% safety margin, minus eBay's fees (13.25% + $0.40), minus $5 for shipping and supplies, minus what you pay with 14.975% tax.
 - **Selling locally (cash)** is the same without eBay fees or shipping, like a Facebook Marketplace or Kijiji sale.
 - **Your other shops** lists the same item at the other shops it watches, with prices and whether they're in stock.
+- **If you buy and sell 10** shows the cash you'd need for 10, and your total profit on eBay and selling locally. If the shop has a purchase limit under 10, it says so. Change the 10 with `bulk_quantity` in `config.json`.
 - **French, Japanese and Chinese products** get no verdict, because TCGplayer only tracks English prices.
 - **❓ Check the match** means the shop's price is far off TCGplayer's (for example, a case of 10 vs. one box). Look at it yourself.
 
