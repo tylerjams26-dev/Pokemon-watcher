@@ -17,6 +17,20 @@
   "exclude_words": [],
   "max_tabs": 20,
   "open_ebay_sold_tab": true,
+  "price_check": true,
+  "flip_math": {
+    "_help": "Numbers used for the 'is it worth it?' check in every alert. tax_rate_pct = tax you pay buying (Québec 14.975). selling_fee_pct + selling_fee_fixed = eBay.ca's cut. shipping_cost = what shipping and supplies cost YOU per sale. safety_margin_pct = assume you sell this much under the average sale. 'Great flip' needs at least great_min_profit dollars AND great_min_roi_pct percent return; 'Worth it' needs worth_min_profit and worth_min_roi_pct. usd_to_cad_backup is only used if the Bank of Canada rate can't be loaded.",
+    "tax_rate_pct": 14.975,
+    "selling_fee_pct": 13.25,
+    "selling_fee_fixed": 0.4,
+    "shipping_cost": 5.0,
+    "safety_margin_pct": 10,
+    "great_min_profit": 25,
+    "great_min_roi_pct": 40,
+    "worth_min_profit": 10,
+    "worth_min_roi_pct": 20,
+    "usd_to_cad_backup": 1.42
+  },
   "stores": [
     {
       "name": "Card Brawlers (Montreal, 514-495-7758)",

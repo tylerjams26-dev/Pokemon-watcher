@@ -15,6 +15,7 @@ How to run it
                                  open its page in your browser and play a sound
   python watcher.py --dry-run    show what matches right now; sends and saves nothing
   python watcher.py --test       send a test alert to every channel you set up
+  python watcher.py --preview    email a sample alert (with the price check) using what's in stock now
 
 Where alerts go (set any of these as environment variables or GitHub secrets)
 -----------------------------------------------------------------------------
@@ -24,7 +25,11 @@ Where alerts go (set any of these as environment variables or GitHub secrets)
   NTFY_TOPIC                     push notifications through ntfy.sh (no account;
                                  open ntfy.sh/app in a browser and subscribe)
 
-Edit config.json to change the keywords and shops. No extra packages needed.
+Every new or restocked item gets a price check: what it usually sells for (TCGplayer's market
+price from recent sales, converted to CAD), how the shop's price compares, the profit after tax,
+fees and shipping, the same item at your other shops, and a verdict on whether it's worth flipping.
+
+Edit config.json to change the keywords, shops and profit math. No extra packages needed.
 """
 import argparse
 import html
@@ -39,7 +44,7 @@ import urllib.parse
 import urllib.request
 import webbrowser
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(HERE, "config.json")
@@ -329,11 +334,418 @@ def is_preorder(title):
 
 
 def make_alert(kind, store, p):
-    label = {"NEW": "New listing", "RESTOCK": "Back in stock"}.get(kind, kind)
+    label = {"NEW": "New listing", "RESTOCK": "Back in stock", "PREVIEW": "In stock now"}.get(kind, kind)
     if kind == "NEW" and is_preorder(p["title"]):
         label = "Pre-order open"
     return {"kind": kind, "label": label, "store": store["name"], "title": p["title"], "url": p["url"],
             "price": p["price"], "limit": buy_limit(p["title"]), "resale": resale_links(p["title"])}
+
+
+# ---------------------------------------------------------------- price check: is it worth flipping?
+# "Average sold" comes from TCGplayer's market price (worked out from recent sales), via tcgcsv.com,
+# a free daily copy of TCGplayer's prices. It's in US dollars, so it's converted with the Bank of
+# Canada's daily rate. eBay doesn't give out sold prices for free, so the eBay link stays for a hand check.
+TCGCSV = "https://tcgcsv.com/tcgplayer/3"          # Pokémon is category 3
+FX_URL = "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
+CACHE_SECONDS = 6 * 3600                           # TCGplayer prices only change once a day
+ANALYZE_KINDS = ("NEW", "RESTOCK", "PREVIEW")
+
+FLIP_DEFAULTS = {
+    "tax_rate_pct": 14.975,        # GST + QST you pay when buying
+    "selling_fee_pct": 13.25,      # eBay.ca fee for trading cards
+    "selling_fee_fixed": 0.40,     # eBay per-order fee
+    "shipping_cost": 5.0,          # what shipping + supplies cost YOU per sale
+    "safety_margin_pct": 10,       # assume you sell this much under the average, to stay safe
+    "great_min_profit": 25, "great_min_roi_pct": 40,
+    "worth_min_profit": 10, "worth_min_roi_pct": 20,
+    "usd_to_cad_backup": 1.40,     # used only if the Bank of Canada rate can't be fetched
+}
+VERDICTS = {
+    "great": "🔥 Great flip",
+    "worth": "✅ Worth it",
+    "thin": "🤔 Thin margin",
+    "skip": "❌ Not worth flipping",
+    "check": "❓ Check the match",
+}
+VERDICT_ORDER = ["great", "worth", "thin", "check", "skip"]
+
+# Kind of sealed product, most specific first. Both the shop's name and TCGplayer's name must agree.
+KIND_RULES = [(k, re.compile(p)) for k, p in [
+    ("pc etb", r" pokemon center (elite trainer|etb) "),
+    ("etb", r" (elite trainer|etb|etbs|coffret dresseur d elite) "),
+    ("half booster box", r" half booster "),
+    ("art bundle", r" art bundle "),
+    ("booster bundle", r" (booster bundle|booster bundles|bundle de boosters?|lot de boosters?) "),
+    ("build and battle", r" (build and battle|prerelease kit|kit avant premiere) "),
+    ("sleeved booster", r" sleeved "),
+    ("mini tin display", r" mini tins? display "),
+    ("mini tin", r" mini tins? "),
+    ("tin", r" tins? "),
+    ("upc", r" (ultra premium collection|upc) "),
+    ("spc", r" (super premium collection|spc) "),
+    ("premium collection", r" premium collection "),
+    ("ex box", r" ex (box|boxes|collection box) "),
+    ("battle deck", r" battle decks? "),
+    ("blister", r" (blister|blisters|checklane) "),
+    ("booster box", r" (booster box|booster boxes|booster display|display box|boite de boosters|36 (booster )?packs) "),
+    ("collection", r" collection "),
+    ("booster pack", r" (booster pack|booster packs|booster|single pack) "),
+]]
+KIND_WORDS = set("""elite trainer etb etbs box boxes booster boosters bundle bundles tin tins mini display blister
+    blisters pack packs pk deck decks battle build premium ultra super upc spc collection case cases sleeved half
+    art kit prerelease""".split())
+STOP_WORDS = set("""pokemon tcg jcc the of and a an with en eng english anglais version international edition new
+    sealed factory preorder pre order orders precommande precommandes limit limite max maximum per par customer
+    customers client clients only ex wave""".split())
+SERIES_NAMES = {"mega evolution", "scarlet and violet", "sword and shield", "sun and moon", "xy", "black and white"}
+SET_ALIASES = {"scarlet and violet 151": ["151"]}
+NOT_FALLBACK_GROUPS = re.compile(r"mcdonald|trainer kit|pop series|prize pack|energies|player placement|"
+                                 r"countdown|burger king|professor|miscellaneous|world collection", re.I)
+FOREIGN = re.compile(r"\b(french|fran[cç]ais|francaise|japanese|japonais|jp|jpn|chinese|chinois|"
+                     r"simplified|traditional|korean|cor[eé]en|thai|indonesian|spanish|espa[nñ]ol|german|"
+                     r"deutsch|italian|italiano|portuguese)\b|\bcards in french\b|\bvf\b", re.I)
+
+_cache = {}
+_match_memo = {}
+
+
+def cached(key, loader):
+    """Keep downloaded price data for a few hours; remember failures for 5 minutes."""
+    hit = _cache.get(key)
+    if hit:
+        age, value = time.time() - hit[0], hit[1]
+        if isinstance(value, Exception):
+            if age < 300:
+                raise value
+        elif age < CACHE_SECONDS:
+            return value
+    try:
+        value = loader()
+    except Exception as e:
+        _cache[key] = (time.time(), e)
+        raise
+    _cache[key] = (time.time(), value)
+    return value
+
+
+def flip_settings(cfg):
+    s = dict(FLIP_DEFAULTS)
+    s.update({k: v for k, v in (cfg.get("flip_math") or {}).items() if not k.startswith("_")})
+    return s
+
+
+def usd_to_cad(flip):
+    try:
+        obs = cached("fx", lambda: http_get_json(FX_URL))["observations"][-1]
+        return float(obs["FXUSDCAD"]["v"]), f"Bank of Canada rate for {obs['d']}"
+    except Exception as e:
+        log(f"   (couldn't get today's exchange rate: {e}; using the backup rate)")
+        return float(flip["usd_to_cad_backup"]), "backup rate from config.json"
+
+
+def product_kind(t):
+    """t is norm()'d text. Returns e.g. 'etb', 'booster bundle', 'booster box case', or None."""
+    kind = next((k for k, rx in KIND_RULES if rx.search(t)), None)
+    if kind and re.search(r" cases? ", t):
+        kind += " case"
+    return kind
+
+
+def distinct_tokens(text, drop_names=()):
+    """The words that tell versions apart (e.g. 'sylveon', 'day'), minus set names and filler."""
+    t = norm(_LIMIT.sub(" ", str(text)))
+    t = re.sub(r" (\d+) ?pk ", r" \1 pack ", t)
+    for phrase in list(drop_names) + sorted(SERIES_NAMES):
+        if phrase:
+            t = t.replace(f" {phrase} ", " ")
+    return {w for w in t.split() if w not in STOP_WORDS and w not in KIND_WORDS
+            and not re.fullmatch(r"(me|sv|swsh|sm)\d*[a-z]?|\d+[a-z]*c|set|of", w)}
+
+
+def tcg_groups():
+    def load():
+        out = []
+        for g in http_get_json(f"{TCGCSV}/groups").get("results") or []:
+            name = g.get("name") or ""
+            m = re.match(r"^[A-Za-z]{1,5}\d{0,3}[a-z]?\s*:\s*(.+)$", name)
+            set_name = norm(m.group(1) if m else name).strip()
+            out.append({"id": g.get("groupId"), "name": name, "set": set_name,
+                        "names": [set_name] + SET_ALIASES.get(set_name, []),
+                        "published": (g.get("publishedOn") or "")[:10]})
+        return out
+    return cached("groups", load)
+
+
+def tcg_items(group):
+    """Sealed products in one set, joined with their prices."""
+    def load():
+        products = http_get_json(f"{TCGCSV}/{group['id']}/products").get("results") or []
+        prices = http_get_json(f"{TCGCSV}/{group['id']}/prices").get("results") or []
+        price_by_id = {}
+        for pr in prices:
+            if pr.get("marketPrice") is None and pr.get("lowPrice") is None:
+                continue
+            old = price_by_id.get(pr.get("productId"))
+            if old is None or (old.get("marketPrice") is None and pr.get("marketPrice") is not None):
+                price_by_id[pr.get("productId")] = pr
+        items = []
+        for p in products:
+            if {e.get("name") for e in p.get("extendedData") or []} & {"Number", "Rarity"}:
+                continue   # a single card
+            name = p.get("name") or ""
+            kind = product_kind(norm(name))
+            pr = price_by_id.get(p.get("productId"))
+            if not kind or not pr or " code card " in norm(name):
+                continue
+            items.append({"id": p.get("productId"), "name": name, "url": p.get("url"), "kind": kind,
+                          "tokens": distinct_tokens(name, group["names"]), "all_tokens": distinct_tokens(name),
+                          "market": pr.get("marketPrice"), "low": pr.get("lowPrice"), "group": group["name"]})
+        return items
+    return cached(f"items:{group['id']}", load)
+
+
+def match_tcg(title):
+    """Find this shop product on TCGplayer. Returns (match, reason_if_none)."""
+    if title in _match_memo:
+        return _match_memo[title]
+    result = _match_tcg(title)
+    _match_memo[title] = result
+    return result
+
+
+def _match_tcg(title):
+    t = norm(title)
+    kind = product_kind(t)
+    if not kind:
+        return None, "couldn't tell what kind of product this is"
+    groups = tcg_groups()
+    found = []
+    for g in groups:
+        hit = next((n for n in g["names"] if n and f" {n} " in t), None)
+        if hit:
+            found.append(((hit in SERIES_NAMES), -len(hit), g))
+    if found:
+        found.sort(key=lambda x: (x[0], x[1]))
+        best = found[0][:2]
+        search_groups = [g for s, n, g in found if (s, n) == best]
+        mode = "set"
+    else:
+        # Name doesn't say the set (e.g. "Mega Charizard X ex UPC"): look through recent sets.
+        cutoff = (datetime.now(timezone.utc) - timedelta(days=540)).strftime("%Y-%m-%d")
+        search_groups = sorted((g for g in groups if g["published"] >= cutoff
+                                and not NOT_FALLBACK_GROUPS.search(g["name"])),
+                               key=lambda g: g["published"], reverse=True)[:14]
+        mode = "search"
+
+    title_tokens = distinct_tokens(title, [n for g in search_groups for n in g["names"]] if mode == "set" else ())
+    pc_title, set_of_title = " pokemon center " in t, bool(re.search(r" (set|lot|bundle) of ", t))
+    scored = []
+    for g in search_groups:
+        for it in tcg_items(g):
+            if it["kind"] != kind:
+                continue
+            n = norm(it["name"])
+            if (" pokemon center " in n and not pc_title) or (" set of " in n and not set_of_title):
+                continue
+            words = it["tokens"] if mode == "set" else it["all_tokens"]
+            score = len(words & title_tokens) / len(words) if words else (1.0 if mode == "set" else 0.0)
+            scored.append((score, it, words))
+    if not scored:
+        return None, "this product isn't on TCGplayer yet" if mode == "set" else "couldn't find it on TCGplayer"
+    best = max(s for s, _, _ in scored)
+    if mode == "search" and best < 0.6:
+        return None, "couldn't find this exact product on TCGplayer"
+    # Shop name fits several versions (e.g. "Tech Sticker Collection" vs [Lucario] / [Exeggutor]): compare them all.
+    covering = [it for s, it, w in scored if title_tokens and title_tokens <= w] if best < 1 else []
+    if mode == "set" and len(covering) > 1:
+        top = covering
+    elif best >= 0.5:
+        top = [it for s, it, _ in scored if s == best]
+    elif not title_tokens and mode == "set":
+        top = [it for _, it, _ in scored]       # shop didn't say which version: compare all of them
+    else:
+        return None, "couldn't tell which version this is on TCGplayer"
+    vals = [it["market"] or it["low"] for it in top]
+    if len(top) > 1 and max(vals) > 2.5 * min(vals):
+        return None, "several versions on TCGplayer with very different prices"
+    confidence = "exact" if len(top) == 1 and best == 1 else ("close" if len(top) == 1 else "range")
+    return {"items": top, "confidence": confidence, "mode": mode}, None
+
+
+def is_foreign(title):
+    return bool(FOREIGN.search(title))
+
+
+def short_store(name):
+    return name.split(" (")[0]
+
+
+def same_product_elsewhere(alert, match, catalog):
+    """Other watched shops that carry the same TCGplayer product (from this check)."""
+    ids = {it["id"] for it in match["items"]}
+    sets = {norm(it["group"].split(":", 1)[-1]) for it in match["items"]}
+    out, seen = [], set()
+    for store_name, p in catalog:
+        if p["url"] == alert["url"] or p.get("price") is None or is_foreign(p["title"]):
+            continue
+        t = norm(p["title"])
+        if match["mode"] == "set" and not any(s in t for s in sets):
+            continue
+        m, _ = match_tcg(p["title"])
+        if m and ids & {it["id"] for it in m["items"]} and (store_name, p["url"]) not in seen:
+            seen.add((store_name, p["url"]))
+            out.append({"store": short_store(store_name), "price": p["price"], "available": p["available"],
+                        "url": p["url"]})
+    out.sort(key=lambda x: (not x["available"], x["price"]))
+    return out[:4]
+
+
+def pct(x):
+    return f"{abs(x) * 100:.0f}%"
+
+
+def signed(x):
+    return ("+" if x >= 0 else "−") + money(abs(x))
+
+
+def signed_pct(x):
+    return ("+" if x >= 0 else "−") + pct(x)
+
+
+def flip_analysis(alert, cfg, catalog=()):
+    flip = flip_settings(cfg)
+    title, price = alert["title"], alert.get("price")
+    if is_foreign(title):
+        return {"status": "skip", "note": "Not the English version, and TCGplayer only tracks English prices. "
+                                          "Use the eBay sold link to check."}
+    if not price:
+        return {"status": "skip", "note": "The shop didn't list a price."}
+    try:
+        match, why = match_tcg(title)
+    except Exception as e:
+        return {"status": "error", "note": f"Couldn't load TCGplayer prices right now ({e}). Use the eBay sold link."}
+    if not match:
+        return {"status": "nomatch", "note": f"No TCGplayer price: {why}. Use the eBay sold link to check."}
+
+    fx, fx_source = usd_to_cad(flip)
+    items = match["items"]
+    basis = "market" if all(it["market"] is not None for it in items) else "low"
+    usd = [it["market"] if it["market"] is not None else it["low"] for it in items]
+    lows = [it["low"] for it in items if it["low"] is not None]
+    market, market_hi = min(usd) * fx, max(usd) * fx
+    cheapest = items[usd.index(min(usd))]
+
+    tax = flip["tax_rate_pct"] / 100
+    fee_pct, fee_fixed = flip["selling_fee_pct"] / 100, flip["selling_fee_fixed"]
+    ship = flip["shipping_cost"]
+    cost = price * (1 + tax)
+    resale = market * (1 - flip["safety_margin_pct"] / 100)
+    profit = resale - (resale * fee_pct + fee_fixed) - ship - cost
+    roi = profit / cost
+    local_profit = resale - cost
+    breakeven = (cost + ship + fee_fixed) / (1 - fee_pct)
+    vs_market = (price - market) / market
+    ratio = price / market
+
+    if ratio > 3 or ratio < 0.3:
+        key = "check"
+    elif profit >= flip["great_min_profit"] and roi * 100 >= flip["great_min_roi_pct"]:
+        key = "great"
+    elif profit >= flip["worth_min_profit"] and roi * 100 >= flip["worth_min_roi_pct"]:
+        key = "worth"
+    elif profit > 0 or local_profit >= flip["worth_min_profit"]:
+        key = "thin"
+    else:
+        key = "skip"
+
+    where = "under" if vs_market < 0 else "over"
+    position = f"Priced {pct(vs_market)} {where} what it usually sells for" if abs(vs_market) >= 0.02 \
+        else "Priced right at what it usually sells for"
+    if key == "check" and ratio > 3:
+        summary = (f"The shop price is {ratio:.1f}× the TCGplayer price for “{cheapest['name']}”, "
+                   "so it's probably a case or multi-pack. Check it by hand.")
+    elif key == "check":
+        summary = (f"The shop price is way under “{cheapest['name']}” on TCGplayer: either it's a different "
+                   "product, or it's a pricing mistake worth a quick look.")
+    elif key in ("great", "worth"):
+        summary = (f"{position}. You'd pay {money(cost)} with tax and could clear about {money(profit)} "
+                   f"({pct(roi)} return) selling on eBay.")
+    elif key == "thin" and profit >= 0:
+        summary = (f"{position}. After tax and eBay fees there's only about {money(profit)} in it; "
+                   f"selling locally for cash it's closer to {money(local_profit)}.")
+    elif key == "thin":
+        summary = (f"{position}. After tax and eBay fees you'd lose about {money(-profit)} on eBay, but selling "
+                   f"locally for cash you could make about {money(local_profit)}.")
+    else:
+        summary = (f"{position}. You'd pay {money(cost)} with tax, but it resells for about {money(market)}, "
+                   f"so you'd lose about {money(-profit)} on eBay. Only buy it if you want it for yourself.")
+
+    notes = []
+    if match["confidence"] == "range":
+        notes.append("The shop didn't say which version, so this uses the cheapest one on TCGplayer.")
+    elif match["confidence"] == "close":
+        notes.append("Closest match on TCGplayer; make sure it's the same product.")
+    if is_preorder(title):
+        notes.append("Pre-order: prices can move a lot before release day.")
+    lim = re.match(r"Limit (\d+)", alert.get("limit") or "")
+    if lim and int(lim.group(1)) > 1 and key in ("great", "worth"):
+        n = int(lim.group(1))
+        notes.append(f"Limit {n}: about {money(profit * n)} if you buy the max.")
+    if basis == "low":
+        notes.append("Not enough recent sales yet, so this uses the cheapest listing instead of the average sale.")
+
+    elsewhere = same_product_elsewhere(alert, match, catalog)
+    in_stock_elsewhere = [e for e in elsewhere if e["available"]]
+    if in_stock_elsewhere and in_stock_elsewhere[0]["price"] < price - 0.5:
+        e = in_stock_elsewhere[0]
+        notes.append(f"Cheaper right now at {e['store']} ({money(e['price'])}).")
+    elif in_stock_elsewhere:
+        notes.append("Cheapest of your shops that have it in stock.")
+
+    return {
+        "status": "ok", "verdict_key": key, "verdict": VERDICTS[key], "summary": summary, "notes": notes,
+        "match_name": cheapest["name"] if len(items) == 1 else " / ".join(sorted(it["name"] for it in items)[:3]),
+        "match_url": cheapest["url"], "confidence": match["confidence"], "basis": basis,
+        "market_usd": min(usd), "market_usd_hi": max(usd), "market": market, "market_hi": market_hi,
+        "low_listed": min(lows) * fx if lows else None, "cost": cost, "profit": profit, "roi": roi,
+        "local_profit": local_profit, "breakeven": breakeven, "vs_market": vs_market,
+        "fx": fx, "fx_source": fx_source, "elsewhere": elsewhere, "flip": flip,
+    }
+
+
+def add_price_analysis(alerts, cfg, catalog=()):
+    """Attach a price check to each new/restock alert and put the best flips first."""
+    if cfg.get("price_check", True) is False:
+        return alerts
+    _match_memo.clear()   # prices may have been refreshed since the last check
+    for a in alerts:
+        if a.get("kind") in ANALYZE_KINDS and "analysis" not in a:
+            try:
+                a["analysis"] = flip_analysis(a, cfg, catalog)
+            except Exception as e:
+                a["analysis"] = {"status": "error", "note": f"Price check failed ({e}). Use the eBay sold link."}
+    alerts.sort(key=alert_rank)
+    return alerts
+
+
+def alert_rank(a):
+    an = a.get("analysis") or {}
+    if a.get("kind") not in ANALYZE_KINDS:
+        return (9, 0)
+    if an.get("status") != "ok":
+        return (6, 0)
+    return (VERDICT_ORDER.index(an["verdict_key"]), -an["profit"])
+
+
+def verdict_line(a):
+    """One line for logs, Discord and ntfy."""
+    an = a.get("analysis") or {}
+    if an.get("status") != "ok":
+        return an.get("note", "")
+    market = money(an["market"]) + (f"–{money(an['market_hi'])}" if an["market_hi"] - an["market"] > 0.5 else "")
+    if an["verdict_key"] == "check":
+        return f"{an['verdict']} (TCGplayer has it at ~{market} CAD)"
+    return f"{an['verdict']}: {signed(an['profit'])} ({signed_pct(an['roi'])}) on eBay · sells for ~{market} CAD"
 
 
 def details_line(a):
@@ -352,6 +764,15 @@ def send_discord(webhook, alerts, heading):
             desc = f"**{a['label']}** at {a['store']}"
             if details_line(a):
                 desc += f"\n{details_line(a)}"
+            an = a.get("analysis") or {}
+            if an.get("status") == "ok":
+                desc += f"\n**{verdict_line(a)}**\n{an['summary']}"
+                if an["elsewhere"]:
+                    desc += "\nOther shops: " + " · ".join(
+                        f"{e['store']} {money(e['price'])}{'' if e['available'] else ' (sold out)'}"
+                        for e in an["elsewhere"])
+            elif an.get("note"):
+                desc += f"\n_{an['note']}_"
             if a.get("resale"):
                 desc += "\nResale check: " + " · ".join(f"[{k}]({v})" for k, v in a["resale"].items())
             embeds.append({"title": a["title"][:250], "url": a["url"], "description": desc[:4000],
@@ -360,23 +781,111 @@ def send_discord(webhook, alerts, heading):
         _post_json(webhook, payload)
 
 
-def send_email(api_key, to, alerts, heading):
+VERDICT_COLOURS = {   # text colour, background
+    "great": ("#0a5c27", "#dcf3e3"), "worth": ("#0a5c27", "#e9f6ed"), "thin": ("#7a4e00", "#fff3d6"),
+    "skip": ("#9b1c1c", "#fde8e8"), "check": ("#444444", "#eeeeee"),
+}
+
+
+def email_subject(alerts):
     first = alerts[0]
-    subject = f"{first['label']}: {first['title']} @ {first['store'].split(' (')[0]}"
+    an = first.get("analysis") or {}
+    prefix = ""
+    if an.get("status") == "ok":
+        prefix = an["verdict"].split(" ")[0] + " "
+        if an["verdict_key"] in ("great", "worth"):
+            prefix += f"+${an['profit']:,.0f} · "
+    subject = f"{prefix}{first['label']}: {first['title']} @ {short_store(first['store'])}"
     if len(alerts) > 1:
         subject += f" (+{len(alerts) - 1} more)"
+    return subject
+
+
+def analysis_html(a):
+    an = a.get("analysis") or {}
+    e = html.escape
+    if not an:
+        return ""
+    if an.get("status") != "ok":
+        return (f"<div style='margin-top:8px;padding:8px 12px;border-radius:8px;background:#f3f3f3;"
+                f"color:#555;font-size:14px'>{e(an.get('note', ''))}</div>")
+    fg, bg = VERDICT_COLOURS[an["verdict_key"]]
+    flip = an["flip"]
+    rng = an["market_hi"] - an["market"] > 0.5
+    sold = money(an["market"]) + (f"–{money(an['market_hi'])}" if rng else "")
+    sold_usd = money(an["market_usd"]) + (f"–{money(an['market_usd_hi'])}" if rng else "")
+    sold_label = "Avg. recent sale" if an["basis"] == "market" else "Cheapest listing"
+    vs_colour = "#0a5c27" if an["vs_market"] < -0.02 else ("#9b1c1c" if an["vs_market"] > 0.02 else "#333")
+    vs_text = (f"{pct(an['vs_market'])} under" if an["vs_market"] < -0.02 else
+               f"{pct(an['vs_market'])} over" if an["vs_market"] > 0.02 else "about the same")
+    profit_colour = "#0a5c27" if an["profit"] >= 0 else "#9b1c1c"
+    rows = [
+        ("Shop price", f"{money(a['price'])} &rarr; <b>{money(an['cost'])}</b> with tax"),
+        (sold_label, f"<b>{sold} CAD</b> <span style='color:#777'>({sold_usd} USD on TCGplayer)</span>"),
+        ("Shop vs. market", f"<b style='color:{vs_colour}'>{vs_text}</b>"),
+    ]
+    if an["low_listed"] is not None and an["basis"] == "market":
+        rows.append(("Cheapest listing now", f"{money(an['low_listed'])} CAD"))
+    rows += [
+        ("Profit on eBay (est.)", f"<b style='color:{profit_colour}'>{signed(an['profit'])}</b> "
+                                  f"<span style='color:#777'>({signed_pct(an['roi'])} return)</span>"),
+        ("Selling locally (cash)", f"{signed(an['local_profit'])} <span style='color:#777'>(no fees or shipping)</span>"),
+        ("Break-even sale price", money(an["breakeven"])),
+    ]
+    if an["elsewhere"]:
+        sold_out = " <span style='color:#999'>(sold out)</span>"
+        rows.append(("Your other shops", " · ".join(
+            f"<a href='{e(x['url'])}' style='color:#333'>{e(x['store'])}</a> {money(x['price'])}"
+            + ("" if x["available"] else sold_out) for x in an["elsewhere"])))
+    how_sure = {"exact": "exact match", "close": "closest match", "range": "any version"}[an["confidence"]]
+    rows.append(("Matched to", f"<a href='{e(an['match_url'] or '')}' style='color:#333'>{e(an['match_name'])}</a>"
+                               f" <span style='color:#777'>({how_sure})</span>"))
+    table = "".join(f"<tr><td style='padding:3px 14px 3px 0;color:#555;white-space:nowrap;vertical-align:top'>{k}</td>"
+                    f"<td style='padding:3px 0'>{v}</td></tr>" for k, v in rows)
+    notes = "".join(f"<li>{e(n)}</li>" for n in an["notes"])
+    notes = f"<ul style='margin:8px 0 0;padding-left:18px;color:#444;font-size:13px'>{notes}</ul>" if notes else ""
+    if an["verdict_key"] == "check":
+        headline = an["verdict"]
+    else:
+        amount = f"+{money(an['profit'])} profit" if an["profit"] >= 0 else f"{money(-an['profit'])} loss"
+        headline = f"{an['verdict']} &nbsp;<span style='font-weight:normal'>{amount}</span>"
+    return (f"<div style='margin-top:8px;padding:10px 12px;border-radius:10px;background:{bg}'>"
+            f"<div style='font-size:17px;font-weight:bold;color:{fg}'>{headline}</div>"
+            f"<div style='margin:4px 0 8px;color:#222'>{e(an['summary'])}</div>"
+            f"<table style='font-size:14px;border-collapse:collapse;background:#fff;border-radius:8px;"
+            f"padding:6px 10px;display:block'>{table}</table>{notes}</div>")
+
+
+def how_its_worked_out(alerts):
+    an = next((a["analysis"] for a in alerts if (a.get("analysis") or {}).get("status") == "ok"), None)
+    if not an:
+        return ""
+    f = an["flip"]
+    return ("<p style='color:#777;font-size:12px;line-height:1.5'><b>How the price check works:</b> "
+            "“Avg. recent sale” is TCGplayer's market price, worked out from recent US sales and updated daily, "
+            f"converted to Canadian dollars at {an['fx']:.4f} ({html.escape(an['fx_source'])}). "
+            f"Profit assumes {f['tax_rate_pct']:g}% tax when you buy, eBay fees of {f['selling_fee_pct']:g}% + "
+            f"{money(f['selling_fee_fixed'])}, {money(f['shipping_cost'])} for shipping and supplies, and selling "
+            f"{f['safety_margin_pct']:g}% under the average to be safe. eBay doesn't share sold prices for free, so "
+            "tap “eBay sold” to double-check before buying a lot. You can change these numbers in config.json "
+            "under flip_math.</p>")
+
+
+def send_email(api_key, to, alerts, heading):
+    subject = email_subject(alerts)
     def row(a):
         links = ""
         if a.get("resale"):
-            links = "<br><span style='font-size:13px'>Resale check: " + " · ".join(
-                f"<a href='{html.escape(v)}'>{html.escape(k)}</a>" for k, v in a["resale"].items()) + "</span>"
+            links = "<div style='font-size:13px;margin-top:6px'>Check it yourself: " + " · ".join(
+                f"<a href='{html.escape(v)}'>{html.escape(k)}</a>" for k, v in a["resale"].items()) + "</div>"
         extra = f" · {html.escape(details_line(a))}" if details_line(a) else ""
-        return (f"<li style='margin-bottom:12px'><b>{html.escape(a['label'])}</b> — "
+        return (f"<li style='margin-bottom:22px'><b>{html.escape(a['label'])}</b> — "
                 f"<a href='{html.escape(a['url'])}'>{html.escape(a['title'])}</a><br>"
-                f"<span style='color:#555'>{html.escape(a['store'])}{extra}</span>{links}</li>")
+                f"<span style='color:#555'>{html.escape(a['store'])}{extra}</span>"
+                f"{analysis_html(a)}{links}</li>")
     rows = "".join(row(a) for a in alerts)
-    body = (f"<div style='font-family:Arial,sans-serif;font-size:15px'><p>{html.escape(heading)}</p>"
-            f"<ul style='padding-left:18px'>{rows}</ul>"
+    body = (f"<div style='font-family:Arial,sans-serif;font-size:15px;max-width:640px'><p>{html.escape(heading)}</p>"
+            f"<ul style='padding-left:18px'>{rows}</ul>{how_its_worked_out(alerts)}"
             f"<p style='color:#888;font-size:12px'>Sent by your Pokémon Stock Watcher.</p></div>")
     _post_json("https://api.resend.com/emails", {
         "from": "Pokemon Stock Watcher <onboarding@resend.dev>",
@@ -389,6 +898,8 @@ def send_email(api_key, to, alerts, heading):
 def send_ntfy(topic, alerts, heading):
     for a in alerts[:5]:
         msg = f"{a['label']} at {a['store']} {details_line(a)}".strip()
+        if verdict_line(a):
+            msg += f"\n{verdict_line(a)}"
         headers = {"Title": a["title"][:200].encode("ascii", "ignore").decode() or "Pokemon alert",
                    "Click": a["url"], "Tags": "rotating_light", "User-Agent": USER_AGENT}
         if a.get("resale"):
@@ -484,7 +995,7 @@ def run_check(cfg, state, dry_run=False):
     stores = cfg["stores"]
     keywords = cfg["keywords"]
     state.setdefault("stores", {})
-    alerts, startup = [], []
+    alerts, startup, catalog, dry_in_stock = [], [], [], []
 
     with ThreadPoolExecutor(max_workers=min(6, len(stores))) as pool:
         results = list(pool.map(lambda s: (s, fetch_store(s, keywords)), stores))
@@ -495,6 +1006,7 @@ def run_check(cfg, state, dry_run=False):
         first_run = not st.get("initialized")
         matched = [(p, kw) for p in products.values() if (kw := matches(p, cfg, store))]
         in_stock = [p for p, _ in matched if p["available"]]
+        catalog += [(store["name"], p) for p, _ in matched]
         log(f"{store['name']}: {len(products)} products checked, {len(matched)} match, "
             f"{len(in_stock)} in stock" + (f", {len(errors)} errors" if errors else ""))
         for e in errors[:4]:
@@ -504,6 +1016,7 @@ def run_check(cfg, state, dry_run=False):
             for p, kw in sorted(matched, key=lambda x: (not x[0]["available"], x[0]["title"])):
                 flag = "IN STOCK " if p["available"] else "sold out "
                 log(f"   {flag} {p['title']}  {money(p['price'])}  [{kw}]")
+            dry_in_stock += [make_alert("PREVIEW", store, p) for p in in_stock]
             continue
 
         if ok == 0:
@@ -529,18 +1042,55 @@ def run_check(cfg, state, dry_run=False):
                 a["label"] = "In stock now"
                 startup.append(a)
 
-    if not dry_run:
-        if startup:
-            log(f"First check for some shops — sending a summary of {len(startup)} items in stock now")
-            notify(startup[:30], "✅ Watcher is live. Here's what's in stock right now (you'll only hear about changes from now on):")
-        if alerts:
-            log(f"{len(alerts)} alert(s)!")
-            for a in alerts:
-                log(f"   {a['label']}: {a['title']} @ {a['store']} {details_line(a)}")
-            notify(alerts, "🔔 Pokémon stock alert!")
-        else:
-            log("No changes.")
+    if dry_run:
+        if dry_in_stock:
+            log("Price check for everything in stock:")
+            for a in add_price_analysis(dry_in_stock, cfg, catalog):
+                log(f"   {a['title'][:70]} @ {short_store(a['store'])} {money(a['price'])}")
+                log(f"      {verdict_line(a)}")
+        return alerts
+    if startup:
+        log(f"First check for some shops — sending a summary of {len(startup)} items in stock now")
+        notify(startup[:30], "✅ Watcher is live. Here's what's in stock right now (you'll only hear about changes from now on):")
+    if alerts:
+        log(f"{len(alerts)} alert(s)! Checking prices...")
+        add_price_analysis(alerts, cfg, catalog)
+        for a in alerts:
+            log(f"   {a['label']}: {a['title']} @ {a['store']} {details_line(a)}")
+            if verdict_line(a):
+                log(f"      {verdict_line(a)}")
+        notify(alerts, "🔔 Pokémon stock alert!")
+    else:
+        log("No changes.")
     return alerts
+
+
+def run_preview(cfg, how_many=6):
+    """Email a sample alert built from what's in stock right now, so you can see the price check."""
+    stores = cfg["stores"]
+    with ThreadPoolExecutor(max_workers=min(6, len(stores))) as pool:
+        results = list(pool.map(lambda s: (s, fetch_store(s, cfg["keywords"])), stores))
+    catalog, candidates = [], []
+    for store, (products, errors, ok) in results:
+        for p in products.values():
+            if matches(p, cfg, store):
+                catalog.append((store["name"], p))
+                if p["available"]:
+                    candidates.append(make_alert("PREVIEW", store, p))
+    log(f"Checking prices for {len(candidates)} items in stock...")
+    add_price_analysis(candidates, cfg, catalog)
+    priced = [a for a in candidates if a["analysis"].get("status") == "ok"]
+    # best few plus the worst couple, so you see both ends
+    pick = priced[:how_many - 2] + [a for a in priced[-2:] if a not in priced[:how_many - 2]]
+    if not pick:
+        pick = candidates[:how_many]
+    for a in pick:
+        log(f"   {a['title'][:70]} @ {short_store(a['store'])} {money(a['price'])}")
+        log(f"      {verdict_line(a)}")
+    if pick:
+        notify(pick, "👀 Preview: this is what your alerts look like now. These are real items in stock right now; "
+                     "nothing new came out.")
+    return pick
 
 
 def main():
@@ -548,6 +1098,8 @@ def main():
     ap.add_argument("--loop", type=int, metavar="SECONDS", help="keep checking every N seconds (min 60)")
     ap.add_argument("--dry-run", action="store_true", help="show matches only; no alerts, nothing saved")
     ap.add_argument("--test", action="store_true", help="send a test alert to your channels")
+    ap.add_argument("--preview", action="store_true",
+                    help="send a sample alert with the price check, using what's in stock right now")
     ap.add_argument("--open", action="store_true",
                     help="open new/restocked products in your browser and play a sound (use on your own computer)")
     args = ap.parse_args()
@@ -565,6 +1117,9 @@ def main():
                       "title": "If you can read this, alerts are working!",
                       "url": "https://github.com", "price": None}], "🧪 Test from your Pokémon Stock Watcher")
         sys.exit(0 if ok else 1)
+
+    if args.preview:
+        sys.exit(0 if run_preview(cfg) else 1)
 
     if args.loop:
         log(f"Watching {len(cfg['stores'])} shops every {max(60, args.loop)} seconds."

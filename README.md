@@ -15,7 +15,7 @@ Shops watched (edit `config.json` to change):
 
 Products watched: 30th Celebration, Flowing Fists, Pokémon Day 2027, Wonderful Waters, Mega Greninja, Delta Reign, Ascended Heroes, Perfect Order, Prismatic Evolutions, 151, and any Ultra/Super Premium Collection.
 
-Every alert shows the **price**, any **purchase limit** (e.g. "Limit 1 per customer"), whether it's a **pre-order**, and one-click **eBay sold** and **PriceCharting** links, so you can see what it actually resells for before you buy.
+Every alert shows the **price**, any **purchase limit** (e.g. "Limit 1 per customer"), whether it's a **pre-order**, and one-click **eBay sold** and **PriceCharting** links. It also does a **price check** on each item: what it usually sells for, how the shop's price compares, the same item at your other shops, your profit after tax and fees, and a verdict (🔥 Great flip · ✅ Worth it · 🤔 Thin margin · ❌ Not worth flipping). See [Is it worth it?](#is-it-worth-it-the-price-check) below.
 
 Big chains (Walmart, Costco, EB Games, Best Buy, Pokémon Center) block this kind of tool, so the free **Pokewatch Canada** Discord covers those (Step 1).
 
@@ -92,10 +92,44 @@ Notes:
 
 **Just want a quick look?** Double-click `check-shops-now.bat` to list everything that matches and whether it's in stock. It opens nothing and sends no alerts.
 
+## Is it worth it? (the price check)
+
+Every new or restocked item in an alert gets a box like this:
+
+> **✅ Worth it** +$53.18 profit
+> Priced 46% under what it usually sells for. You'd pay $229.94 with tax and could clear about $53.18 (23% return) selling on eBay.
+> Shop price · Avg. recent sale · Shop vs. market · Cheapest listing now · Profit on eBay · Selling locally (cash) · Break-even sale price · Your other shops · Matched to
+
+Where the numbers come from:
+
+- **Avg. recent sale** is TCGplayer's *market price*, which is worked out from recent sales. It comes from tcgcsv.com, a free daily copy of TCGplayer's prices. It's in US dollars, so it's converted to Canadian dollars at the Bank of Canada's rate for that day.
+- **It's not eBay.** eBay doesn't give out sold prices for free, so tap **eBay sold** in the alert to double-check before buying a lot.
+- **Profit on eBay** = what it usually sells for, minus a 10% safety margin, minus eBay's fees (13.25% + $0.40), minus $5 for shipping and supplies, minus what you pay with 14.975% tax.
+- **Selling locally (cash)** is the same without eBay fees or shipping, like a Facebook Marketplace or Kijiji sale.
+- **Your other shops** lists the same item at the other shops it watches, with prices and whether they're in stock.
+- **French, Japanese and Chinese products** get no verdict, because TCGplayer only tracks English prices.
+- **❓ Check the match** means the shop's price is far off TCGplayer's (for example, a case of 10 vs. one box). Look at it yourself.
+
+The verdicts:
+
+| Verdict | Means |
+|---|---|
+| 🔥 Great flip | at least $25 profit **and** a 40% return on eBay |
+| ✅ Worth it | at least $10 profit **and** a 20% return on eBay |
+| 🤔 Thin margin | a little profit on eBay, or only worth it if you sell locally for cash |
+| ❌ Not worth flipping | you'd lose money after tax and fees |
+
+Alerts are sorted best flip first, and the email subject starts with the best verdict and profit, e.g. `🔥 +$31 · New listing: …`, so you can tell from your inbox whether to rush.
+
+**Change the math** in `config.json` under `flip_math`: tax, eBay fees, shipping cost, the safety margin, and the profit and return needed for each verdict. Set `price_check` to `false` to turn it off.
+
+**See it now:** on GitHub, go to **Actions → Pokemon stock watcher → Run workflow**, choose **preview**, and click **Run workflow**. Within a couple of minutes you get an email with the price check on real items in stock right now (best ones first, plus the worst two). On your computer, `check-shops-now.bat` also prints a verdict for everything in stock.
+
 ## Flipping for profit — read this
 
-- **Check sold prices, not asking prices.** The eBay link shows *sold* listings, newest first. Asking prices on unsold listings are often much higher than what things actually sell for.
-- **Count all your costs:** QC sales tax (14.975%) on what you buy, eBay fees (roughly 13% of the sale), shipping and supplies. Your profit tracker sheet adds all of this up for you.
+- **Check sold prices, not asking prices.** The price check uses recent sales, and the eBay link shows *sold* listings, newest first. Asking prices on unsold listings are often much higher than what things actually sell for.
+- **Retail is where the profit is.** Many local shops price hot items at or above what they resell for, so most of their restocks will say ❌. The good flips are usually at MSRP: big-box drops (the Pokewatch Discord) and pre-orders at normal prices.
+- **Count all your costs:** QC sales tax (14.975%) on what you buy, eBay fees (roughly 13% of the sale), shipping and supplies. The price check counts these for you, and your profit tracker sheet adds them up for what you actually sell.
 - **Respect purchase limits.** Shops cancel orders over the limit, and some (Rémi Card Trader's pre-order policy, for example) say they may cancel orders they think are for resale. Getting banned from a local shop costs you more than one box is worth.
 - **Prices drop after release.** Many products sell above retail for the first few weeks, then fall when reprints arrive. Flipping quickly is usually safer than holding.
 - **Taxes:** buying and reselling for profit regularly counts as business income in Canada, so keep your tracker up to date for tax time.
