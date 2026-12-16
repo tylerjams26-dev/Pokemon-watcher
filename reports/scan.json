@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-16 15:15 UTC",
+ "scanned_at": "2026-12-16 16:07 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 349,
+   "checked": 350,
    "matched": 69,
    "in_stock": 12,
    "errors": [],
@@ -11,9 +11,9 @@
   },
   {
    "name": "Face to Face Games (Montreal store + online)",
-   "checked": 489,
+   "checked": 488,
    "matched": 101,
-   "in_stock": 24,
+   "in_stock": 25,
    "errors": [],
    "ok": 15
   },
@@ -35,8 +35,8 @@
   },
   {
    "name": "401 Games (online, ships to Montreal)",
-   "checked": 111,
-   "matched": 62,
+   "checked": 110,
+   "matched": 61,
    "in_stock": 43,
    "errors": [],
    "ok": 13
@@ -45,7 +45,7 @@
    "name": "Poké Jeux (online, Québec)",
    "checked": 171,
    "matched": 51,
-   "in_stock": 25,
+   "in_stock": 24,
    "errors": [],
    "ok": 15
   },
@@ -85,7 +85,7 @@
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "checked": 69,
    "matched": 68,
-   "in_stock": 44,
+   "in_stock": 43,
    "errors": [],
    "ok": 33
   },
@@ -589,28 +589,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Mega Greninja ex Premium Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
-   "price": 64.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokemon - Mega Evolution - Ascended Heroes 2 Pack Blister - Larry's Komala",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-mega-evolution-ascended-heroes-collection-larrys-komala",
@@ -633,6 +611,17 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - Mega Greninja ex Premium Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
+   "price": 64.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - Charizard ex Super-Premium Collection",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-charizard-ex-super-premium-collection",
@@ -641,6 +630,17 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -663,17 +663,6 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -762,6 +751,17 @@
    "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
+   "price": 39.99,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -3920,6 +3920,26 @@
    "plain": "❌ Not worth flipping: −$19.13 (−48%) on eBay · sells for ~$33.94 CAD"
   },
   {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Leafeon",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-leafeon",
+   "price": 49.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "skip",
+   "market_cad": 56.02,
+   "cost": 57.48,
+   "profit_ebay": -19.14,
+   "profit_local": -7.06,
+   "roi": -0.333,
+   "match": "Prismatic Evolutions Mini Tin [Leafeon]",
+   "confidence": "exact",
+   "low_listed_cad": 50.44
+  },
+  {
    "category": "One Piece",
    "title": "One Piece Card Game - The Time of Battle - Double Pack Set - Vol. 11",
    "store": "401 Games (online, ships to Montreal)",
@@ -4790,26 +4810,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "(Pre-Order WAVE 2 2027-01-04) POKEMON 30TH CELEBRATION BINDER COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-wave-2-2027-01-04-pokemon-30th-celebration-binder-collection-copie",
-   "price": 72.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 70.45,
-   "cost": 83.92,
-   "profit_ebay": -34.32,
-   "profit_local": -20.52,
-   "roi": -0.409,
-   "match": "30th Celebration Binder Collection",
-   "confidence": "exact",
-   "low_listed_cad": 54.77
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokemon TCG - 30th Celebration - Poster Collection (MAX 1 PER CUSTOMER)",
    "store": "Card Brawlers (Montreal, 514-495-7758)",
    "url": "https://cardbrawlers.com/products/30th-celebration-poster-collection",
@@ -5493,34 +5493,6 @@
    "match": "Ascended Heroes Mega Emboar ex Box",
    "confidence": "exact",
    "low_listed_cad": 57.63
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - ST19 - Smoker Starter Deck",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-st19-smoker-starter-deck",
-   "price": 94.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 31,
-   "buy_reasons": [
-    "✗ Profit: −$52.06 (−48% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "• Price trend: tracking started today; the 7-day trend shows up after a week",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 26 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -52.06,
-   "profit_local": -37.12,
-   "roi": -0.477,
-   "market_usd": 55.55,
-   "published": "2024-10-25",
-   "plain": "❌ Not worth flipping: −$52.06 (−48%) on eBay · sells for ~$80.06 CAD"
   },
   {
    "category": "Pokémon",
