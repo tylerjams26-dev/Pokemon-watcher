@@ -1,13 +1,18 @@
 name: Opportunity scan
 
 # Prices everything in stock at your shops (Pokémon, One Piece, LEGO, Pop Mart) and saves the ranking
-# to reports/scan.md. Sends no alerts. Run it from the Actions tab whenever you want a fresh list.
+# to reports/scan.md, plus the buy sheet (reports/buy-sheet.html and .csv) that every alert email includes.
+# Runs every hour and sends no alerts. Run it from the Actions tab whenever you want a fresh list.
 on:
+  schedule:
+    - cron: "26 * * * *"      # every hour, so the "What to buy right now" sheet in your alert emails stays fresh
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "scan.py"
+      - "buy_sheet.py"
+      - "buy_sheet.json"
       - ".github/workflows/scan.yml"
 
 permissions:
@@ -27,12 +32,14 @@ jobs:
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
-        run: python3 scan.py
+        run: |
+          python3 scan.py
+          python3 buy_sheet.py
       - name: Save the report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/scan.json reports/scan.md
+          git add reports/scan.json reports/scan.md reports/buy-sheet.html reports/buy-sheet.csv
           if ! git diff --cached --quiet; then
             git commit -m "Opportunity scan" --quiet
             for i in 1 2 3; do

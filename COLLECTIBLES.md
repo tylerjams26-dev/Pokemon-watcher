@@ -27,6 +27,19 @@ Every alert starts with a verdict: 🟢 **Optimal buy** (with how many to buy), 
 
 🔴 Pass items are never emailed. Each item also shows its photo and a plan for when to sell.
 
+## "What to buy right now" sheet (in every email)
+
+Every alert email, Pokémon and collectibles alike, ends with a buy sheet, and the same list comes attached as
+`buy-sheet.csv` (opens in Numbers, Excel or Google Sheets). It has three parts:
+
+- **Plan**: what to buy, how many, the cash it takes and the profit, to reach your goal ($1,200 by Jan 15).
+- **Grab these at store price**: 30th Celebration products and the most to pay for each at Walmart, Costco,
+  EB Games, Best Buy and others, worked out from the live resale price.
+- **Best buys at your shops**: everything in stock that makes money after tax, cheapest shop first.
+
+The "Opportunity scan" workflow re-prices every shop each hour (`reports/scan.md`, `reports/buy-sheet.html`).
+Change the goal, the targets or the usual store prices in `buy_sheet.json`.
+
 ## Optional: eBay prices (free, about 10 minutes)
 
 Without this, Pop Mart alerts say ⚪ Can't verify. With it, Pop Mart, LEGO sets with no saved value, and Japanese

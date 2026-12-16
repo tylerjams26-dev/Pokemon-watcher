@@ -1,0 +1,17 @@
+{
+  "_help": "Settings for the 'What to buy right now' sheet added to every alert email (buy_sheet.py). goal = the profit you're aiming for and the date (YYYY-MM-DD); set amount to 0 to hide the plan. retail_targets = products worth grabbing at big-box stores: match/exclude are patterns checked against shop product names to find the resale price, store_price is the usual Canadian shelf price (leave null if unknown). max_shop_rows = how many of your shops' best buys to show in the email (the attached sheet lists all of them). plan_max_cost = most a single item in the plan can cost.",
+  "goal": {"amount": 1200, "by": "2027-01-15"},
+  "max_shop_rows": 8,
+  "plan_max_cost": 400,
+  "retail_where": "Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",
+  "retail_targets": [
+    {"name": "30th Celebration Elite Trainer Box", "match": "30th Celebration.*Elite Trainer Box", "exclude": "Pok[eé]mon Center|case|display", "store_price": 69.99},
+    {"name": "30th Celebration Booster Bundle", "match": "30th Celebration.*Booster Bundle", "exclude": "case|display", "store_price": 39.99},
+    {"name": "30th Celebration Ultra-Premium Collection", "match": "30th Celebration.*Ultra.?Premium", "exclude": "case|plush", "store_price": null},
+    {"name": "30th Celebration Ditto Premium Collection", "match": "30th Celebration.*Ditto", "exclude": "case", "store_price": null},
+    {"name": "30th Celebration Binder Collection", "match": "30th Celebration.*Binder", "exclude": "case", "store_price": null},
+    {"name": "30th Celebration ex Tin", "match": "30th Celebration.*\\bTin\\b", "exclude": "mini|display|case", "store_price": null},
+    {"name": "30th Celebration Mini Tin", "match": "30th Celebration.*Mini Tins?\\b", "exclude": "display|case", "store_price": null},
+    {"name": "30th Celebration Poster Collection", "match": "30th Celebration.*Poster", "exclude": "case", "store_price": null}
+  ]
+}

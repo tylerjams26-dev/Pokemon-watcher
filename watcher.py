@@ -938,15 +938,31 @@ def send_email(api_key, to, alerts, heading):
                 f"<span style='color:#555'>{html.escape(a['store'])}{extra}</span>"
                 f"{analysis_html(a)}{links}</li>")
     rows = "".join(row(a) for a in alerts)
+    sheet_html, attachments = buy_sheet_parts(alerts)
     body = (f"<div style='font-family:Arial,sans-serif;font-size:15px;max-width:640px'><p>{html.escape(heading)}</p>"
-            f"<ul style='padding-left:18px'>{rows}</ul>{how_its_worked_out(alerts)}"
+            f"<ul style='padding-left:18px'>{rows}</ul>{sheet_html}{how_its_worked_out(alerts)}"
             f"<p style='color:#888;font-size:12px'>Sent by your Pokémon Stock Watcher.</p></div>")
-    _post_json("https://api.resend.com/emails", {
+    payload = {
         "from": "Pokemon Stock Watcher <onboarding@resend.dev>",
         "to": [to],
         "subject": subject[:200],
         "html": body,
-    }, headers={"Authorization": f"Bearer {api_key}"})
+    }
+    if attachments:
+        payload["attachments"] = attachments
+    _post_json("https://api.resend.com/emails", payload, headers={"Authorization": f"Bearer {api_key}"})
+
+
+def buy_sheet_parts(alerts):
+    """'What to buy right now' table + buy-sheet.csv from buy_sheet.py (skipped if that file isn't here)."""
+    try:
+        import buy_sheet
+        for a in alerts:
+            a.setdefault("category", "Pokémon")
+        return buy_sheet.email_parts(alerts)
+    except Exception as e:
+        log(f"  (buy sheet skipped: {e})")
+        return "", []
 
 
 def send_ntfy(topic, alerts, heading):

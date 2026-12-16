@@ -1529,13 +1529,25 @@ def send_email(api_key, to, alerts, heading, footer=""):
                 f"<a href='{html.escape(a['url'])}'>{html.escape(a['title'])}</a><br>"
                 f"<span style='color:#555'>{html.escape(a['store'])}{extra}</span><div style='clear:both'></div>"
                 f"{buy_html(a)}{analysis_html(a)}{links}</li>")
+    sheet_html, attachments = buy_sheet_parts(alerts)
     body = (f"<div style='font-family:Arial,sans-serif;font-size:15px;max-width:640px'><p>{html.escape(heading)}</p>"
-            f"<ul style='padding-left:0'>{''.join(row(a) for a in alerts)}</ul>{footer}"
+            f"<ul style='padding-left:0'>{''.join(row(a) for a in alerts)}</ul>{sheet_html}{footer}"
             f"<p style='color:#888;font-size:12px'>Sent by your {APP_NAME}.</p></div>")
-    _post_json("https://api.resend.com/emails", {
-        "from": f"{APP_NAME} <onboarding@resend.dev>", "to": [to],
-        "subject": email_subject(alerts)[:200], "html": body,
-    }, headers={"Authorization": f"Bearer {api_key}"})
+    payload = {"from": f"{APP_NAME} <onboarding@resend.dev>", "to": [to],
+               "subject": email_subject(alerts)[:200], "html": body}
+    if attachments:
+        payload["attachments"] = attachments
+    _post_json("https://api.resend.com/emails", payload, headers={"Authorization": f"Bearer {api_key}"})
+
+
+def buy_sheet_parts(alerts):
+    """'What to buy right now' table + buy-sheet.csv from buy_sheet.py (skipped if that file isn't here)."""
+    try:
+        import buy_sheet
+        return buy_sheet.email_parts(alerts)
+    except Exception as e:
+        log(f"  (buy sheet skipped: {e})")
+        return "", []
 
 
 def send_ntfy(topic, alerts, heading):
