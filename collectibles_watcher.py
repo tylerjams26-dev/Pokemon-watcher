@@ -1597,7 +1597,7 @@ def notify(alerts, heading, footer=""):
 
 
 def open_alerts(alerts, max_tabs, with_resale=False):
-    to_open = [a for a in alerts if a["kind"] in ("NEW", "RESTOCK", "PRICEDROP")]
+    to_open = [a for a in alerts if a["kind"] in ("NEW", "RESTOCK", "PRICEDROP") and a.get("worth_opening")]
     if not to_open:
         return 0
     opened = 0
@@ -1770,6 +1770,8 @@ def run_watch(key, watch, cfg, state, dry_run=False):
             if plain_line(a):
                 log(f"      {plain_line(a)}")
         to_send = worth_sending(alerts, cfg, watch)
+        for a in to_send:
+            a["worth_opening"] = True   # the same items get opened in the browser on your computer
         skipped = len(alerts) - len(to_send)
         if skipped:
             log(f"   ({skipped} not worth flipping, not sent; change alert_only_for in the config to get them)")
