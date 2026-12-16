@@ -309,8 +309,10 @@ def fetch_store(store, terms, split=False):
                 continue
             for p in (((data.get("resources") or {}).get("results") or {}).get("products")) or []:
                 item = from_suggest_json(p, base)
+                if split and any(x.get("parent_id") == item["id"] for x in products.values()):
+                    continue   # already split into pack / box / case by an earlier search
                 if split and item["price"] and (item.get("price_max") or 0) > 2.5 * item["price"] \
-                        and item["id"] not in products and not any(x.get("parent_id") == item["id"] for x in products.values()):
+                        and item["id"] not in products:
                     try:   # search results don't list the options, so read them from the product page
                         vs = fetch_variants(base, item["handle"])
                         ok += 1
@@ -486,15 +488,19 @@ def tcg_groups(cat):
         out = []
         for g in http_get_json(f"{TCGCSV}/{cat}/groups").get("results") or []:
             name = g.get("name") or ""
-            m = re.match(r"^[A-Za-z]{1,4}-?\d{1,3}\s*:\s*(.+)$", name)
+            m = re.match(r"^[A-Za-z0-9-]{2,14}\s*:\s*(.+)$", name)
             full = norm(m.group(1) if m else name).strip()
             short = re.sub(r"^(extra booster|premium booster|starter deck \d+|starter deck)\s+", "", full)
             short = re.sub(r"^one piece\s+", "", short).strip()
             names = [n for n in dict.fromkeys([full, short]) if len(n) >= 5]
+            abbr_n = norm(g.get("abbreviation") or "")
+            codes = {f"{a}{int(b):02d}" for a, b in re.findall(r" (op|eb|prb|st|sd) ?0*(\d{1,2})(?= )",
+                                                               abbr_n.replace("-", " ") + " ")}
             out.append({"id": g.get("groupId"), "name": name, "abbr": norm_code(g.get("abbreviation") or ""),
+                        "codes": codes or {norm_code(g.get("abbreviation") or "")},
                         "names": names, "published": (g.get("publishedOn") or "")[:10],
                         "event": bool(re.search(r" (release event|event cards|promotion|promo) ", norm(name)))
-                        or norm_code(g.get("abbreviation") or "").endswith("re")})
+                        or abbr_n.rstrip().endswith(" re")})
         return out
     return cached(f"groups:{cat}", load)
 
@@ -557,7 +563,7 @@ def _match_tcg(cat, title, kind=None):
         return None, "couldn't tell what kind of product this is (box, pack, case, deck...)"
     groups = [g for g in tcg_groups(cat) if not g["event"]]
     code = title_code(t)
-    search_groups = [g for g in groups if code and g["abbr"] == code]
+    search_groups = [g for g in groups if code and code in g["codes"]]
     if not search_groups:
         hits = [(max(len(n) for n in g["names"] if f" {n} " in t), g) for g in groups
                 if any(f" {n} " in t for n in g["names"])]
@@ -566,7 +572,7 @@ def _match_tcg(cat, title, kind=None):
             search_groups = [g for n, g in hits if n == best]
     mode = "set" if search_groups else "search"
     if not search_groups:   # e.g. "Double Pack Set Vol. 13": look through recent sets
-        search_groups = recent_tcg_groups(cat, back_days=400, ahead_days=120)[:14]
+        search_groups = recent_tcg_groups(cat, back_days=450, ahead_days=120)[:30]
 
     drop = [n for g in search_groups for n in g["names"]] if mode == "set" else []
     title_tokens = tcg_tokens(title, drop)
