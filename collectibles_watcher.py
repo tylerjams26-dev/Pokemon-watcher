@@ -549,6 +549,15 @@ def recent_tcg_groups(cat, back_days=150, ahead_days=120):
                   key=lambda g: g["published"], reverse=True)
 
 
+def special_tcg_groups(cat):
+    """Groups that hold one-off sealed products: anniversary sets, special sets, collections, promo packs."""
+    return [g for g in tcg_groups(cat) if not g["event"]
+            and re.search(r" (collection sets|promotion cards|promo cards|gift|premium collection) ", norm(g["name"]))]
+
+
+GENERIC_EXTRA = {"promotional", "bundle", "version", "retail", "sealed", "edition"}
+
+
 def match_tcg(cat, title, kind=None):
     key = (cat, title, kind)
     if key not in _match_memo:
@@ -571,8 +580,10 @@ def _match_tcg(cat, title, kind=None):
             best = max(h[0] for h in hits)
             search_groups = [g for n, g in hits if n == best]
     mode = "set" if search_groups else "search"
-    if not search_groups:   # e.g. "Double Pack Set Vol. 13": look through recent sets
+    if not search_groups:   # e.g. "Double Pack Set Vol. 13" or "1st Anniversary Set": look through recent and special sets
         search_groups = recent_tcg_groups(cat, back_days=450, ahead_days=120)[:30]
+        search_groups += [g for g in special_tcg_groups(cat) if g not in search_groups]
+    japanese = bool(re.search(r" (japanese|japonais|jp|jpn) ", t))
 
     drop = [n for g in search_groups for n in g["names"]] if mode == "set" else []
     title_tokens = tcg_tokens(title, drop)
@@ -581,7 +592,9 @@ def _match_tcg(cat, title, kind=None):
         for it in tcg_items(cat, g):
             if it["kind"] != kind:
                 continue
-            words = it["tokens"] if mode == "set" else it["all_tokens"]
+            if japanese != ("japanese" in it["all_tokens"]):
+                continue   # never price a Japanese product with the English one, or the reverse
+            words = it["tokens"] if mode == "set" else it["all_tokens"] - GENERIC_EXTRA - {"japanese"}
             score = len(words & title_tokens) / len(words) if words else (1.0 if mode == "set" else 0.0)
             scored.append((score, it))
     if not scored:
@@ -620,14 +633,16 @@ def tcg_analysis(watch, alert, cfg, catalog):
     title, price = alert["title"], alert.get("price")
     if not price:
         return {"status": "noprice", "note": "The shop didn't list a price."}
-    if FOREIGN.search(title):
+    foreign = FOREIGN.search(title)
+    if foreign and not re.match(r"jap|jp", foreign.group(0), re.I):
         return tcg_ebay_fallback(watch, alert, flip, "Not the English version, and TCGplayer only tracks English prices.")
     try:
         match, why = match_tcg(watch["tcgcsv_category"], title, alert.get("kind_hint"))
     except Exception as e:
         return tcg_ebay_fallback(watch, alert, flip, f"Couldn't load TCGplayer prices right now ({e}).")
     if not match:
-        return tcg_ebay_fallback(watch, alert, flip, f"No TCGplayer price: {why}.")
+        return tcg_ebay_fallback(watch, alert, flip, "Japanese version: TCGplayer has no price for it." if foreign
+                                 else f"No TCGplayer price: {why}.")
 
     fx, fx_source = usd_to_cad(flip)
     items = match["items"]
