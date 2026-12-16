@@ -711,6 +711,7 @@ def tcg_analysis(watch, alert, cfg, catalog):
         record_market(it["id"], it["market"])
     return {"status": "ok", "verdict_key": key, "verdict": VERDICTS[key], "summary": summary, "rows": rows,
             "notes": notes, "bulk": bulk, "plain": plain, "profit": n["profit"], "roi": n["roi"],
+            "local_profit": n["local_profit"],
             "confidence": match["confidence"], "match_ids": {it["id"] for it in items},
             "market_pid": cheapest["id"], "market_usd": cheapest["market"], "low_usd": cheapest["low"],
             "published": cheapest.get("published"),
@@ -931,7 +932,7 @@ def lego_analysis(watch, alert, cfg, catalog):
         + (f" · {pct(discount)} off" if discount else "")
     return {"status": "ok", "verdict_key": key, "verdict": VERDICTS[key], "summary": summary, "rows": rows,
             "notes": notes, "bulk": None, "plain": plain, "profit": now["profit"], "profit_label": " selling now",
-            "roi": now["roi"], "hold_text": f"{signed(hold['profit'])} ({signed_pct(hold['roi'])})" if hold else "",
+            "roi": now["roi"], "local_profit": now["local_profit"], "hold_text": f"{signed(hold['profit'])} ({signed_pct(hold['roi'])})" if hold else "",
             "how": f"“Sells for now” is BrickEconomy's current value, converted at {fx:.4f} ({fx_source})."}
 
 
@@ -1083,6 +1084,7 @@ def ebay_analysis(alert, est, flip, label_extra=""):
         notes.append(f"Only {est['n']} matching listings, so treat this as a rough guide.")
     return {"status": "ok", "verdict_key": key, "verdict": VERDICTS[key], "summary": summary, "rows": rows,
             "notes": notes, "bulk": None, "profit": n["profit"], "roi": n["roi"], "basis": "ebay", "ebay_n": est["n"],
+            "local_profit": n["local_profit"],
             "plain": f"{VERDICTS[key]}: {signed(n['profit'])} ({signed_pct(n['roi'])}) vs eBay asking ~{money(resale)}"
                      + label_extra,
             "how": "“eBay.ca asking now” is the 25th-percentile asking price of new Buy It Now listings that match."}
