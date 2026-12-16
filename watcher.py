@@ -25,7 +25,8 @@ Where alerts go (set any of these as environment variables or GitHub secrets)
   NTFY_TOPIC                     push notifications through ntfy.sh (no account;
                                  open ntfy.sh/app in a browser and subscribe)
 
-Every new or restocked item gets a price check: what it usually sells for (TCGplayer's market
+By default you only hear about items that are worth flipping (✅ or 🔥); change alert_only_for
+in config.json to hear about more. Every new or restocked item gets a price check: what it usually sells for (TCGplayer's market
 price from recent sales, converted to CAD), how the shop's price compares, the profit after tax,
 fees and shipping (for one, and for 10), the same item at your other shops, and a verdict on whether
 it's worth flipping.
@@ -1118,10 +1119,31 @@ def run_check(cfg, state, dry_run=False):
                 log(f"      {verdict_line(a)}")
             if bulk_line(a):
                 log(f"      {bulk_line(a)}")
-        notify(alerts, "🔔 Pokémon stock alert!")
+        keep = worth_sending(alerts, cfg)
+        if len(keep) < len(alerts):
+            log(f"Not sending {len(alerts) - len(keep)} item(s): their verdict isn't in alert_only_for "
+                "(config.json).")
+        if keep:
+            notify(keep, "🔔 Pokémon stock alert!")
+        alerts = keep
     else:
         log("No changes.")
     return alerts
+
+
+def alert_verdict(a):
+    """great / worth / thin / check / skip, or 'no price' when the price check had nothing to go on."""
+    an = a.get("analysis") or {}
+    return an["verdict_key"] if an.get("status") == "ok" else "no price"
+
+
+def worth_sending(alerts, cfg):
+    """Keep only the alerts whose verdict you asked to hear about (alert_only_for in config.json).
+    Warnings about a shop being unreachable always get through."""
+    wanted = cfg.get("alert_only_for")
+    if not wanted or "all" in wanted or cfg.get("price_check", True) is False:
+        return alerts
+    return [a for a in alerts if a.get("kind") not in ANALYZE_KINDS or alert_verdict(a) in wanted]
 
 
 def run_preview(cfg, how_many=6):

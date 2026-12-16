@@ -17,6 +17,11 @@
   "exclude_words": [],
   "max_tabs": 20,
   "open_ebay_sold_tab": true,
+  "alert_only_for": [
+    "great",
+    "worth"
+  ],
+  "_alert_only_for_help": "Which price-check verdicts get an alert (email, and tabs on your computer): great = 🔥 Great flip, worth = ✅ Worth it, thin = 🤔 Thin margin, check = ❓ Check the match, skip = ❌ Not worth flipping, \"no price\" = no TCGplayer price to compare (e.g. brand-new products). Put [\"all\"] to get every alert again. Warnings about a shop being unreachable always come through.",
   "price_check": true,
   "flip_math": {
     "_help": "Numbers used for the 'is it worth it?' check in every alert. tax_rate_pct = tax you pay buying (Québec 14.975). selling_fee_pct + selling_fee_fixed = eBay.ca's cut. shipping_cost = what shipping and supplies cost YOU per sale. safety_margin_pct = assume you sell this much under the average sale. 'Great flip' needs at least great_min_profit dollars AND great_min_roi_pct percent return; 'Worth it' needs worth_min_profit and worth_min_roi_pct. usd_to_cad_backup is only used if the Bank of Canada rate can't be loaded. bulk_quantity = how many the 'If you buy and sell 10' section in each alert counts.",

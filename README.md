@@ -120,6 +120,8 @@ The verdicts:
 | 🤔 Thin margin | a little profit on eBay, or only worth it if you sell locally for cash |
 | ❌ Not worth flipping | you'd lose money after tax and fees |
 
+**You only get alerts for ✅ and 🔥 items.** Everything else is still checked (and shows up in the GitHub log), but it isn't emailed or opened. To hear about more, edit `alert_only_for` in `config.json`: add `"thin"` for 🤔, `"no price"` for items with no TCGplayer price yet, or set it to `["all"]` for every alert. Warnings about a shop being unreachable always come through.
+
 Alerts are sorted best flip first, and the email subject starts with the best verdict and profit, e.g. `🔥 +$31 · New listing: …`, so you can tell from your inbox whether to rush.
 
 **Change the math** in `config.json` under `flip_math`: tax, eBay fees, shipping cost, the safety margin, and the profit and return needed for each verdict. Set `price_check` to `false` to turn it off.
