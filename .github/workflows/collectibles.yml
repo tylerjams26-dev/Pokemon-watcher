@@ -1,0 +1,67 @@
+name: Collectibles watcher (One Piece, Pop Mart, LEGO)
+
+on:
+  # Runs right after every Pokémon watcher run, so it checks as often as that one does (about every 5 minutes).
+  workflow_run:
+    workflows: ["Pokemon stock watcher"]
+    types: [completed]
+  # Backup timer in case the Pokémon watcher stops running.
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:            # lets you run it by hand from the Actions tab
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        options: [check, preview, test-alert, dry-run]
+        default: check
+      only:
+        description: "Only these watches (optional): one_piece pop_mart lego_retiring"
+        type: string
+        default: ""
+
+permissions:
+  contents: write   # needed to save collectibles_state.json (what it has already seen)
+
+concurrency:
+  group: collectibles-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check the shops
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MODE: ${{ inputs.mode || 'check' }}
+          ONLY: ${{ inputs.only || '' }}
+        run: |
+          EXTRA=""
+          if [ -n "$ONLY" ]; then EXTRA="--only $ONLY"; fi
+          case "$MODE" in
+            test-alert) python3 collectibles_watcher.py --test ;;
+            preview)    python3 collectibles_watcher.py --preview $EXTRA ;;
+            dry-run)    python3 collectibles_watcher.py --dry-run $EXTRA ;;
+            *)          python3 collectibles_watcher.py $EXTRA ;;
+          esac
+
+      - name: Save what was seen
+        if: ${{ (inputs.mode || 'check') == 'check' }}
+        run: |
+          if [ -n "$(git status --porcelain collectibles_state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add collectibles_state.json
+            git commit -m "Update collectibles state" --quiet
+            for i in 1 2 3; do
+              git pull --rebase --quiet && git push --quiet && break
+              sleep 7
+            done
+          fi

@@ -1,0 +1,43 @@
+# Collectibles Watcher: One Piece, Pop Mart, retiring LEGO
+
+An add-on to the Pokémon watcher in this repo. Same alert channels (email, Discord, ntfy), same
+profit math, its own files, so it never touches `watcher.py`, `config.json` or `state.json`.
+
+| Notifier | Shops it watches | Price check |
+|---|---|---|
+| 🏴‍☠️ **One Piece** (sealed only) | Card Brawlers, Face to Face, CardChasers, 401 Games, Rémi Card Trader | TCGplayer market price → profit after tax, eBay fees and shipping, like the Pokémon alerts. Finds the newest sets and pre-orders by itself. Emails only 🔥 Great flip / ✅ Worth it. |
+| 🧸 **Pop Mart** (Labubu / The Monsters, Skullpanda, Crybaby, Hirono, Twinkle Twinkle) | Tiny Boxes (Canada) | None free exists: every hot drop is emailed with eBay sold and StockX links. |
+| 🧱 **Retiring LEGO** (119 sets retiring at the end of 2026) | Card Brawlers, Mastermind Toys | 10 sets have BrickEconomy values ("sell now" and "hold 2 years" profit). The rest alert when 20%+ off the shop's regular price. Checked hourly. |
+
+Each notifier's `alert_only_for` in `collectibles_config.json` decides which verdicts get emailed; set it to
+`["all"]` to get everything. The first run sends one "watcher is live" email per notifier.
+
+## Put it on GitHub (about 2 minutes, on a computer)
+
+1. Open your repo `tylerjams26-dev/Pokemon-watcher` on github.com.
+2. **Add file → Upload files**, drop in `collectibles_watcher.py`, `collectibles_config.json`,
+   `COLLECTIBLES.md` and `start-collectibles-watcher.bat`, then **Commit changes**.
+3. **Add file → Create new file**. Name it `.github/workflows/collectibles.yml` (typing the `/` makes the
+   folders), paste in the contents of `collectibles.yml`, then **Commit changes**.
+4. Go to **Actions → Collectibles watcher → Run workflow**, pick `test-alert`, run it. You should get a
+   test email. Then run it once with `check`: you'll get one "watcher is live" email per notifier.
+
+Nothing else to set up: it uses the same secrets as the Pokémon watcher, and it runs automatically right
+after every Pokémon watcher run (plus a backup timer twice an hour).
+
+## On your own computer (auto-open tabs)
+
+Copy `collectibles_watcher.py`, `collectibles_config.json` and `start-collectibles-watcher.bat` into your
+`poke-watcher` folder. Double-click the `.bat` to start it. To start it with Windows, press Win+R, type
+`shell:startup`, and put a shortcut to the `.bat` in that folder.
+
+## Changing what it watches
+
+Everything is in `collectibles_config.json`:
+- Turn a notifier off: `"enabled": false`.
+- One Piece: add a shop under `stores`. New sets are found automatically (`auto_search_newest_sets`).
+- Pop Mart: `hot_words` decides what alerts you; set `only_hot` to `false` for every Pop Mart item.
+- LEGO: add a set to `sets` as `{"number": "12345", "name": "Name"}` to watch it for discounts, or add
+  `value_usd` / `two_year_usd` from BrickEconomy to get profit estimates. `min_discount_pct` sets the bar (20%).
+
+Run one notifier by hand: Actions → Run workflow → `only`: `one_piece` (or `pop_mart`, `lego_retiring`).
