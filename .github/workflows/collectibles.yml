@@ -8,6 +8,13 @@ on:
   # Backup timer in case the Pokémon watcher stops running.
   schedule:
     - cron: "17,47 * * * *"
+  # Runs right away when you change its code or settings (also gives it its first run).
+  push:
+    branches: [main]
+    paths:
+      - "collectibles_watcher.py"
+      - "collectibles_config.json"
+      - ".github/workflows/collectibles.yml"
   workflow_dispatch:            # lets you run it by hand from the Actions tab
     inputs:
       mode:
