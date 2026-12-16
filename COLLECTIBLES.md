@@ -12,6 +12,38 @@ profit math, its own files, so it never touches `watcher.py`, `config.json` or `
 Each notifier's `alert_only_for` in `collectibles_config.json` decides which verdicts get emailed; set it to
 `["all"]` to get everything. The first run sends one "watcher is live" email per notifier.
 
+## The optimal-buy check
+
+Every alert starts with a verdict: 🟢 **Optimal buy** (with how many to buy), 🟡 **Good buy**, 🟠 **Risky buy**,
+🔴 **Pass** or ⚪ **Can't verify**, plus a score out of 100 and the reasons:
+
+- **Profit** after Québec tax, eBay fees and shipping (TCGplayer for One Piece, BrickEconomy or eBay for LEGO, eBay for Pop Mart).
+- **Cheapest place:** whether another of your shops has it cheaper right now.
+- **Price trend:** the watcher saves TCGplayer prices every day, so after a week alerts show if the market is rising or falling.
+- **Undercutting:** whether TCGplayer's lowest listing is well under the average sale.
+- **Release timing:** pre-orders and sets in their first month usually keep dropping; old sets dry up.
+- **Demand:** how fast the item sold out the last time it was in stock at that shop, and how often it restocks.
+- **Category risk:** hype items (Pop Mart) crash fastest; LEGO the slowest.
+
+🔴 Pass items are never emailed. Each item also shows its photo and a plan for when to sell.
+
+## Optional: eBay prices (free, about 10 minutes)
+
+Without this, Pop Mart alerts say ⚪ Can't verify. With it, Pop Mart, LEGO sets with no saved value, and Japanese
+One Piece boxes get priced from current eBay.ca listings.
+
+1. Go to developer.ebay.com, sign in with your eBay account and join the Developers Program (free).
+2. Under **Application Keys**, create a **Production** keyset. If eBay asks about marketplace account deletion
+   notifications, choose that you're exempt because the app doesn't store eBay user data.
+3. Copy the **App ID (Client ID)** and **Cert ID (Client Secret)**.
+4. In this repo: **Settings → Secrets and variables → Actions → New repository secret**. Add `EBAY_CLIENT_ID` and
+   `EBAY_CLIENT_SECRET`.
+
+## Sample emails
+
+Push any commit with `[preview]` in its message, or run the workflow by hand with mode `preview`, to get sample
+emails built from what's in stock right now.
+
 ## Put it on GitHub (about 2 minutes, on a computer)
 
 1. Open your repo `tylerjams26-dev/Pokemon-watcher` on github.com.

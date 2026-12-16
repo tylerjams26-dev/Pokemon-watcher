@@ -38,6 +38,9 @@ jobs:
   watch:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # a push whose commit message contains [preview] sends sample emails instead of a normal check
+      MODE: ${{ inputs.mode || (github.event_name == 'push' && contains(github.event.head_commit.message, '[preview]') && 'preview') || 'check' }}
     steps:
       - uses: actions/checkout@v6
 
@@ -47,7 +50,8 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          MODE: ${{ inputs.mode || 'check' }}
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}          # optional: eBay prices for Pop Mart, LEGO, Japanese boxes
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           ONLY: ${{ inputs.only || '' }}
         run: |
           EXTRA=""
@@ -60,7 +64,7 @@ jobs:
           esac
 
       - name: Save what was seen
-        if: ${{ (inputs.mode || 'check') == 'check' }}
+        if: ${{ env.MODE == 'check' }}
         run: |
           if [ -n "$(git status --porcelain collectibles_state.json)" ]; then
             git config user.name "github-actions[bot]"
