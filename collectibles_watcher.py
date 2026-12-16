@@ -195,6 +195,40 @@ def from_products_json(p, base):
     }
 
 
+def _money_value(v):
+    """Variant prices come as strings ("11.95") from products.json and as cents (1195) from product .js."""
+    if isinstance(v, bool) or v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return v / 100 if v > 0 else None
+    return _price(v)
+
+
+def fetch_variants(base, handle):
+    data = http_get_json(f"{base}/products/{urllib.parse.quote(handle)}.js")
+    return [{"id": v.get("id"), "title": v.get("title") or v.get("public_title") or "",
+             "price": _money_value(v.get("price")), "compare_at_price": _money_value(v.get("compare_at_price")),
+             "available": bool(v.get("available"))} for v in data.get("variants") or []]
+
+
+def split_by_kind(item, variants):
+    """If a listing's options are different products (pack / box / case), make one item per option."""
+    kinds = [tcg_kind(norm(v.get("title"))) for v in variants]
+    if len(variants) < 2 or len({k for k in kinds if k}) < 2:
+        return [item]
+    out = []
+    for v, k in zip(variants, kinds):
+        price = v["price"] if isinstance(v.get("price"), float) else _money_value(v.get("price"))
+        if not k or price is None:
+            continue
+        compare = _money_value(v.get("compare_at_price")) if not isinstance(v.get("compare_at_price"), float) else v["compare_at_price"]
+        out.append(dict(item, id=f"{item['id']}-{v.get('id')}", parent_id=item["id"], kind_hint=k,
+                        title=f"{item['title']} ({v.get('title')})", price=price, available=bool(v.get("available")),
+                        compare_at=compare if compare and compare > price + 0.01 else None,
+                        url=f"{item['url']}?variant={v.get('id')}"))
+    return out or [item]
+
+
 def from_suggest_json(p, base):
     price, compare = _price(p.get("price")), _price(p.get("compare_at_price_max"))
     return {
@@ -202,12 +236,13 @@ def from_suggest_json(p, base):
         "vendor": p.get("vendor") or "", "type": p.get("type") or "", "tags": _tags(p),
         "available": bool(p.get("available")), "price": price,
         "compare_at": compare if compare and price and compare > price + 0.01 else None,
-        "url": f"{base}/products/{p.get('handle')}",
+        "url": f"{base}/products/{p.get('handle')}", "price_max": _price(p.get("price_max")),
     }
 
 
-def fetch_store(store, terms):
-    """Return (products_by_id, errors, successful_requests) for one shop."""
+def fetch_store(store, terms, split=False):
+    """Return (products_by_id, errors, successful_requests) for one shop.
+    split=True: a listing whose options are different products (pack / box / case) becomes one item per option."""
     base = store["url"].rstrip("/")
     products, errors, ok = {}, [], 0
 
@@ -238,7 +273,15 @@ def fetch_store(store, terms):
                 break
             items = data.get("products") or []
             for p in items:
-                add(from_products_json(p, base))
+                item = from_products_json(p, base)
+                if split:
+                    vs = [{"id": v.get("id"), "title": v.get("title"), "price": _price(v.get("price")),
+                           "compare_at_price": _price(v.get("compare_at_price")), "available": bool(v.get("available"))}
+                          for v in p.get("variants") or []]
+                    for it in split_by_kind(item, vs):
+                        add(it)
+                else:
+                    add(item)
             time.sleep(REQUEST_DELAY)
             if len(items) < PAGE_SIZE:
                 break
@@ -263,7 +306,19 @@ def fetch_store(store, terms):
                 errors.append(f"search '{term}': {e}")
                 continue
             for p in (((data.get("resources") or {}).get("results") or {}).get("products")) or []:
-                add(from_suggest_json(p, base))
+                item = from_suggest_json(p, base)
+                if split and item["price"] and (item.get("price_max") or 0) > 2.5 * item["price"] \
+                        and item["id"] not in products and not any(x.get("parent_id") == item["id"] for x in products.values()):
+                    try:   # search results don't list the options, so read them from the product page
+                        vs = fetch_variants(base, item["handle"])
+                        ok += 1
+                        time.sleep(REQUEST_DELAY)
+                        for it in split_by_kind(item, vs):
+                            add(it)
+                        continue
+                    except Exception as e:
+                        errors.append(f"options for '{item['title'][:40]}': {e}")
+                add(item)
             time.sleep(SEARCH_DELAY)
     return products, errors, ok
 
@@ -387,7 +442,7 @@ TCG_KIND_WORDS = set("""booster boosters box boxes pack packs case cases sleeved
 def tcg_kind(t):
     """t is norm()'d text. 'booster box', 'booster box case', 'starter deck display', etc., or None."""
     t = t.replace(" extra booster ", " ").replace(" premium booster ", " ")
-    if re.search(r" (booster box case|booster case|case of 12|12 (booster )?boxes|sealed case) ", t) or \
+    if re.search(r" (booster box case|booster case|case of 12|12 (booster )?boxes|sealed case|caisse|caisse de 12 boites) ", t) or \
             (re.search(r" (booster box|booster display|display box) ", t) and re.search(r" cases? ", t)):
         return "booster box case"
     if " sleeved " in t:
@@ -398,7 +453,7 @@ def tcg_kind(t):
         return "tin display" if " display " in t else "tin"
     if re.search(r" (starter deck|deck de demarrage|ultra deck|ultimate deck|deck set) ", t):
         return "starter deck display" if " display " in t else "starter deck"
-    if re.search(r" (booster box|booster boxes|booster display|display box|boite de boosters?|24 packs?) ", t):
+    if re.search(r" (booster box|booster boxes|booster display|display box|boite de boosters?|24 packs?|boite de 24( paquets)?|24 paquets) ", t):
         return "booster box"
     if re.search(r" (booster pack|booster packs|single pack|paquet|booster) ", t):
         return "booster pack"
@@ -485,16 +540,16 @@ def recent_tcg_groups(cat, back_days=150, ahead_days=120):
                   key=lambda g: g["published"], reverse=True)
 
 
-def match_tcg(cat, title):
-    key = (cat, title)
+def match_tcg(cat, title, kind=None):
+    key = (cat, title, kind)
     if key not in _match_memo:
-        _match_memo[key] = _match_tcg(cat, title)
+        _match_memo[key] = _match_tcg(cat, title, kind)
     return _match_memo[key]
 
 
-def _match_tcg(cat, title):
+def _match_tcg(cat, title, kind=None):
     t = norm(title).replace(" volume ", " vol ")
-    kind = tcg_kind(t)
+    kind = kind or tcg_kind(t)
     if not kind:
         return None, "couldn't tell what kind of product this is (box, pack, case, deck...)"
     groups = [g for g in tcg_groups(cat) if not g["event"]]
@@ -560,7 +615,7 @@ def tcg_analysis(watch, alert, cfg, catalog):
     if not price:
         return {"status": "noprice", "note": "The shop didn't list a price."}
     try:
-        match, why = match_tcg(watch["tcgcsv_category"], title)
+        match, why = match_tcg(watch["tcgcsv_category"], title, alert.get("kind_hint"))
     except Exception as e:
         return {"status": "noprice", "note": f"Couldn't load TCGplayer prices right now ({e}). Use the eBay sold link."}
     if not match:
@@ -579,7 +634,7 @@ def tcg_analysis(watch, alert, cfg, catalog):
     position = (f"Priced {pct(vs)} {'under' if vs < 0 else 'over'} what it usually sells for" if abs(vs) >= 0.02
                 else "Priced right at what it usually sells for")
     if key == "check":
-        summary = (f"The shop price is {ratio:.1f}× the TCGplayer price for “{cheapest['name']}”. It's probably a "
+        summary = (f"The shop price is {ratio:.2g}× the TCGplayer price for “{cheapest['name']}”. It's probably a "
                    "different product (a case, a bundle or a mistake). Check it by hand.")
     elif key in ("great", "worth"):
         summary = (f"{position}. You'd pay {money(n['cost'])} with tax and could clear about {money(n['profit'])} "
@@ -641,7 +696,7 @@ def tcg_elsewhere(watch, alert, match, catalog):
     for store_name, p in catalog:
         if p["url"] == alert["url"] or p.get("price") is None or FOREIGN.search(p["title"]):
             continue
-        m, _ = match_tcg(watch["tcgcsv_category"], p["title"])
+        m, _ = match_tcg(watch["tcgcsv_category"], p["title"], p.get("kind_hint"))
         if m and ids & {it["id"] for it in m["items"]} and (store_name, p["url"]) not in seen:
             seen.add((store_name, p["url"]))
             out.append({"store": short_store(store_name), "price": p["price"], "available": p["available"],
@@ -827,6 +882,7 @@ def make_alert(kind, watch, store, p):
     lego_set = lego_set_for(watch, p) if watch["type"] == "lego" else None
     a = {"kind": kind, "label": label, "store": store["name"], "title": p["title"], "url": p["url"],
          "price": p["price"], "compare_at": p.get("compare_at"), "limit": buy_limit(p["title"]),
+         "kind_hint": p.get("kind_hint"),
          "resale": resale_links(watch, p, lego_set), "lego_set": lego_set}
     if watch["type"] == "hype":
         a["hot"] = hot_word(watch, p)
@@ -1098,7 +1154,8 @@ def fetch_watch(watch):
     if not stores:
         return []
     with ThreadPoolExecutor(max_workers=min(6, len(stores))) as pool:
-        return list(pool.map(lambda s: (s, fetch_store(s, s.get("search_terms", terms))), stores))
+        split = watch["type"] == "tcg"
+        return list(pool.map(lambda s: (s, fetch_store(s, s.get("search_terms", terms), split=split)), stores))
 
 
 def run_watch(key, watch, cfg, state, dry_run=False):
@@ -1143,6 +1200,8 @@ def run_watch(key, watch, cfg, state, dry_run=False):
         for p in matched:
             prev = seen.get(p["id"])
             now = 1 if p["available"] else 0
+            if prev is None and p.get("parent_id") in seen:
+                prev = now
             if not first_run and now == 1 and prev != 1:
                 alerts.append(make_alert("NEW" if prev is None else "RESTOCK", watch, store, p))
             elif (not first_run and now == 1 and watch["type"] == "lego" and p["price"] and low.get(p["id"])
@@ -1155,6 +1214,8 @@ def run_watch(key, watch, cfg, state, dry_run=False):
                 high[p["id"]] = round(max(high.get(p["id"], p["price"]), p["price"]), 2)
                 if now == 1:
                     low[p["id"]] = round(min(low.get(p["id"], p["price"]), p["price"]), 2)
+        for parent in {p.get("parent_id") for p in matched if p.get("parent_id")}:
+            seen.pop(parent, None)
         if not low:
             st.pop("low", None)
         if watch["type"] == "lego":
