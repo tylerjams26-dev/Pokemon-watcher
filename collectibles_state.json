@@ -414,10 +414,10 @@
  },
  "watches": {
   "lego_retiring": {
-   "last_run": 1797539078,
+   "last_run": 1797543721,
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 1,
+     "fails": 0,
      "high": {
       "10207366119743": 89.99,
       "10317966999871": 119.99,
