@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-17 22:58 UTC)
+# Opportunity scan (2026-12-17 23:56 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -163,7 +163,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: Prismatic Evolutions Elite Trainer Box](https://www.cardchasersmtl.com/products/pokemon-tcg-prismatic-evolutions-elite-trainer-box) | CardChasers | $169.99 | $-65.45 | $-39.37 | -34% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Ditto Premium Collect](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-ditto-premium-collection) | Face to Face Games | $129.99 | $-65.56 | $-46.52 | -44% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Booster Box](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-booster-box) | 401 Games | $219.95 | $-66.64 | $-31.97 | -26% |
-| skip | [One Piece: One Piece The World's Strongest Warriors Booster Box OP-17](https://www.cardchasersmtl.com/products/one-piece-the-worlds-strongest-warriors-booster-box-op-17) | CardChasers | $299.99 | $-69.64 | $-21.37 | -20% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Elite Trainer Box](https://remicardtrader.ca/products/pokemon-30th-celebration-elite-trainer-box) | Rémi Card Trader | $169.95 | $-70.64 | $-45.36 | -36% |
 | skip | [Pokémon: POKEMON 30TH CELEBRATION ELITE TRAINER BOX](https://www.pokejeux.ca/products/pre-order-pokemon-30th-celebration-elite-trainer-box) | Poké Jeux | $169.99 | $-70.69 | $-45.40 | -36% |
 | skip | [Pokémon: Pokémon Scarlet & Violet Prismatic Evolutions Premium Figure Collectio](https://remicardtrader.ca/products/pokemon-prismatic-evolutions-premium-figure-collection) | Rémi Card Trader | $249.95 | $-72.77 | $-33.76 | -25% |
@@ -224,19 +223,19 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 
-159 more items in stock have no price data.
+158 more items in stock have no price data.
 
 ## Shops
 
 - Card Brawlers (Montreal, 514-495-7758): 13 matching items in stock
-- Face to Face Games (Montreal store + online): 26 matching items in stock
+- Face to Face Games (Montreal store + online): 25 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 30 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 61 matching items in stock
 - 401 Games (online, ships to Montreal): 43 matching items in stock
 - Poké Jeux (online, Québec): 23 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 4 matching items in stock
-- One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 12 matching items in stock
+- One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 11 matching items in stock
 - One Piece @ 401 Games (online, ships to Montreal): 33 matching items in stock
 - One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 43 matching items in stock
 - Pop Mart @ Tiny Boxes (online, Canada): 87 matching items in stock
