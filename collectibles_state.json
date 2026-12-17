@@ -656,7 +656,7 @@
      }
     },
     "https://www.cardchasersmtl.com": {
-     "fails": 0,
+     "fails": 1,
      "initialized": true,
      "seen": {
       "10394509476026": 1,
@@ -674,7 +674,7 @@
      }
     },
     "https://www.facetofacegames.com": {
-     "fails": 0,
+     "fails": 1,
      "initialized": true,
      "seen": {
       "14641164058996": 0,
@@ -827,7 +827,7 @@
   "pop_mart": {
    "stores": {
     "https://tinyboxes.ca": {
-     "fails": 0,
+     "fails": 1,
      "hist": {
       "8698888782036": {
        "in": 1797425751,
