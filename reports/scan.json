@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-18 03:14 UTC",
+ "scanned_at": "2026-12-18 04:17 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -12,7 +12,7 @@
   {
    "name": "Face to Face Games (Montreal store + online)",
    "checked": 488,
-   "matched": 102,
+   "matched": 103,
    "in_stock": 25,
    "errors": [],
    "ok": 15
@@ -35,7 +35,7 @@
   },
   {
    "name": "401 Games (online, ships to Montreal)",
-   "checked": 112,
+   "checked": 113,
    "matched": 63,
    "in_stock": 43,
    "errors": [],
@@ -330,17 +330,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Flowing Fists Prerelease - Saturday January 23rd - 12:00 PM - Montreal [2027]",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-flowing-fists-prerelease-saturday-january-23rd-1200-pm-montreal-2027",
-   "price": 45.0,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon TCG: League Battle Deck - Mega Greninja EX",
    "store": "Face to Face Games (Montreal store + online)",
    "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-mega-greninja-ex",
@@ -349,6 +338,17 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Flowing Fists Prerelease - Saturday January 23rd - 12:00 PM - Montreal [2027]",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-flowing-fists-prerelease-saturday-january-23rd-1200-pm-montreal-2027",
+   "price": 45.0,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -693,28 +693,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
-   "price": 7.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "POKEMON ME2.5 ASCENDED HEROES PREMIUM POSTER COLLECTION",
    "store": "Poké Jeux (online, Québec)",
    "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me2-5-ascended-heroes-premium-poster-collection",
@@ -778,6 +756,28 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
+   "price": 7.99,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
+   "price": 39.99,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -1002,6 +1002,91 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece CG - Illustration Box Volume 10",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-illustration-box-volume-10",
+   "price": 59.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126989037",
+   "price": 15.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Boîte de 24 paquets)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126956269",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Caisse de 12 boîtes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=50082228175085",
+   "price": 3999.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - PRB01 - The Best Premium Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-the-best-premium-booster-box",
+   "price": 89.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
@@ -1121,23 +1206,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - PRB01 - The Best Premium Booster Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-the-best-premium-booster-box",
-   "price": 89.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - Premium Card Collection - Best Selection Vol 2",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-best-selection-vol-2",
@@ -1146,74 +1214,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - Illustration Box Volume 10",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-illustration-box-volume-10",
-   "price": 59.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126989037",
-   "price": 15.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126956269",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=50082228175085",
-   "price": 3999.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
