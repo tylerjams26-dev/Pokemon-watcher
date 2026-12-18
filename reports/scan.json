@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-18 06:07 UTC",
+ "scanned_at": "2026-12-18 07:39 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 356,
+   "checked": 354,
    "matched": 70,
    "in_stock": 13,
    "errors": [],
@@ -44,8 +44,8 @@
   {
    "name": "Poké Jeux (online, Québec)",
    "checked": 171,
-   "matched": 53,
-   "in_stock": 24,
+   "matched": 52,
+   "in_stock": 23,
    "errors": [],
    "ok": 15
   },
@@ -616,6 +616,28 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - Mega Greninja ex Premium Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
+   "price": 64.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - Mega Evolution - Ascended Heroes 2 Pack Blister - Larry's Komala",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-mega-evolution-ascended-heroes-collection-larrys-komala",
@@ -649,28 +671,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Mega Greninja ex Premium Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
-   "price": 64.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "POKEMON SV8.5 PRISMATIC EVOLUTIONS BOOSTER BUNDLE",
    "store": "Poké Jeux (online, Québec)",
    "url": "https://www.pokejeux.ca/products/pre-order-pokemon-sv8-5-prismatic-evolutions-booster-bundle",
@@ -693,14 +693,25 @@
   },
   {
    "category": "Pokémon",
-   "title": "POKEMON ME2.5 ASCENDED HEROES PREMIUM POSTER COLLECTION",
+   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
    "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me2-5-ascended-heroes-premium-poster-collection",
-   "price": 249.99,
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
+   "price": 7.99,
    "limit": null,
-   "preorder": false,
+   "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
+   "price": 39.99,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -758,28 +769,6 @@
    "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
   },
   {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
-   "price": 7.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Premium Card Collection Uta",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
@@ -823,23 +812,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -989,6 +961,23 @@
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
    "price": 44.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
+   "price": 349.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
