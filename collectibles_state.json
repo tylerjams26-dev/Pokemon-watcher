@@ -520,10 +520,10 @@
  },
  "watches": {
   "lego_retiring": {
-   "last_run": 1797586160,
+   "last_run": 1797591782,
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 0,
+     "fails": 1,
      "high": {
       "10207366119743": 89.99,
       "10317966999871": 119.99,
@@ -548,7 +548,7 @@
      }
     },
     "https://www.mastermindtoys.com": {
-     "fails": 0,
+     "fails": 1,
      "high": {
       "7211208671365": 299.99
      },
@@ -563,7 +563,7 @@
    "snapshot_day": "2026-12-18",
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 0,
+     "fails": 1,
      "initialized": true,
      "seen": {
       "10510016839999": 0,
@@ -775,7 +775,7 @@
      }
     },
     "https://www.cardchasersmtl.com": {
-     "fails": 0,
+     "fails": 1,
      "hist": {
       "10535566508218": {}
      },
@@ -796,7 +796,7 @@
      }
     },
     "https://www.facetofacegames.com": {
-     "fails": 0,
+     "fails": 1,
      "initialized": true,
      "seen": {
       "14641164058996": 0,
@@ -949,7 +949,7 @@
   "pop_mart": {
    "stores": {
     "https://tinyboxes.ca": {
-     "fails": 0,
+     "fails": 1,
      "hist": {
       "8698888782036": {
        "in": 1797425751,
