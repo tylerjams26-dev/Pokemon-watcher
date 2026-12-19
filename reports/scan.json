@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-19 17:54 UTC",
+ "scanned_at": "2026-12-19 19:12 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -11,9 +11,9 @@
   },
   {
    "name": "Face to Face Games (Montreal store + online)",
-   "checked": 488,
-   "matched": 103,
-   "in_stock": 25,
+   "checked": 489,
+   "matched": 102,
+   "in_stock": 24,
    "errors": [],
    "ok": 15
   },
@@ -43,9 +43,9 @@
   },
   {
    "name": "Poké Jeux (online, Québec)",
-   "checked": 171,
-   "matched": 52,
-   "in_stock": 21,
+   "checked": 172,
+   "matched": 53,
+   "in_stock": 22,
    "errors": [],
    "ok": 15
   },
@@ -75,9 +75,9 @@
   },
   {
    "name": "One Piece @ 401 Games (online, ships to Montreal)",
-   "checked": 119,
+   "checked": 120,
    "matched": 46,
-   "in_stock": 32,
+   "in_stock": 31,
    "errors": [],
    "ok": 13
   },
@@ -85,7 +85,7 @@
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "checked": 72,
    "matched": 70,
-   "in_stock": 42,
+   "in_stock": 41,
    "errors": [],
    "ok": 34
   },
@@ -115,32 +115,6 @@
   }
  ],
  "items": [
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653",
-   "price": 2699.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 36,
-   "buy_reasons": [
-    "⚠ Profit: +$142.09 (+5% return) after tax, fees and shipping",
-    "• Price trend: tracking started 2 days ago; the 7-day trend shows up after a week",
-    "⚠ Lowest TCGplayer listing is 10% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": 142.09,
-   "profit_local": 644.16,
-   "roi": 0.046,
-   "market_usd": 2887.09,
-   "published": "2026-04-03",
-   "plain": "🤔 Thin margin: +$142.09 (+5%) on eBay · sells for ~$4,164.92 CAD"
-  },
   {
    "category": "One Piece",
    "title": "One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box",
@@ -654,6 +628,17 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - Mega Greninja ex Premium Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
+   "price": 64.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - Charizard ex Super-Premium Collection",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-charizard-ex-super-premium-collection",
@@ -676,17 +661,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Mega Greninja ex Premium Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
-   "price": 64.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokemon - League Battle Deck - Mega Greninja ex",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
@@ -706,28 +680,6 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON ME2.5 ASCENDED HEROES PREMIUM POSTER COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me2-5-ascended-heroes-premium-poster-collection",
-   "price": 249.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Scarlet & Violet: 151 - Mini Tin Displa",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/scarlet-violet-151-mini-tin-display",
-   "price": 599.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -794,6 +746,28 @@
    "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "POKEMON ME2.5 ASCENDED HEROES PREMIUM POSTER COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me2-5-ascended-heroes-premium-poster-collection",
+   "price": 249.99,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Scarlet & Violet: 151 - Mini Tin Displa",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/scarlet-violet-151-mini-tin-display",
+   "price": 599.99,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -933,10 +907,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Best Selection Vol. 4",
+   "title": "One Piece Card Game -  Premium Card Collection Card Fest",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-best-selection-vol-4",
-   "price": 189.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-cardfest",
+   "price": 164.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -950,10 +924,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game -  Premium Card Collection Card Fest",
+   "title": "One Piece Card Game - Premium Card Collection - Best Selection Vol. 4",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-cardfest",
-   "price": 164.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-best-selection-vol-4",
+   "price": 189.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -984,10 +958,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection Set 25th Edition",
+   "title": "One Piece Card Game - Premium Card Collection - Best Selection Vol 1",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-set-25th-edition",
-   "price": 499.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-best-selection-vol-1",
+   "price": 169.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -4050,26 +4024,6 @@
    "low_listed_cad": 49.03
   },
   {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Leafeon",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-leafeon",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 56.07,
-   "cost": 57.48,
-   "profit_ebay": -19.1,
-   "profit_local": -7.01,
-   "roi": -0.332,
-   "match": "Prismatic Evolutions Mini Tin [Leafeon]",
-   "confidence": "exact",
-   "low_listed_cad": 50.49
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Card Game - The Time of Battle - Double Pack Set - Vol. 11",
    "store": "401 Games (online, ships to Montreal)",
@@ -5450,33 +5404,6 @@
    "match": "30th Celebration Figure Collection [Mew]",
    "confidence": "exact",
    "low_listed_cad": 21.55
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Emperors in the New World - Double Pack Set - Vol.6",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-emperors-in-the-new-world-double-pack-set-vol-6",
-   "price": 129.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 15,
-   "buy_reasons": [
-    "✗ Profit: −$49.91 (−33% return) after tax, fees and shipping",
-    "• Price trend: tracking started 2 days ago; the 7-day trend shows up after a week",
-    "⚠ Lowest TCGplayer listing is 42% under the average sale: sellers are undercutting",
-    "✓ Set is 24 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -49.91,
-   "profit_local": -28.48,
-   "roi": -0.334,
-   "market_usd": 93.14,
-   "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$49.91 (−33%) on eBay · sells for ~$134.36 CAD"
   },
   {
    "category": "Pokémon",
@@ -7143,6 +7070,26 @@
    "market_usd": 5040.75,
    "published": "2025-11-07",
    "plain": "❌ Not worth flipping: −$996.45 (−15%) on eBay · sells for ~$7,271.79 CAD"
+  },
+  {
+   "category": "Pokémon",
+   "title": "POKEMON CELEBRATIONS ULTRA-PREMIUM COLLECTION (Special Order)",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pokemon-celebrations-ultra-premium-collection-special-order",
+   "price": 1937.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "skip",
+   "market_cad": 1395.01,
+   "cost": 2228.2,
+   "profit_ebay": -1144.45,
+   "profit_local": -972.7,
+   "roi": -0.514,
+   "match": "Celebrations Ultra-Premium Collection",
+   "confidence": "exact",
+   "low_listed_cad": 1529.16
   },
   {
    "category": "Pokémon",
