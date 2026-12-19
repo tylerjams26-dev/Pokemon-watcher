@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-19 14:59 UTC)
+# Opportunity scan (2026-12-19 15:59 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -72,6 +72,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece Starter Deck Egghead ST-29](https://www.cardchasersmtl.com/products/one-piece-starter-deck-egghead-st-29) | CardChasers | $43.99 | $-18.36 | $-7.21 | -36% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign 3-Pack Blister](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-3-pack-blister) | CardChasers | $29.99 | $-18.44 | $-9.76 | -54% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Pokemon EX Box](https://remicardtrader.ca/products/pokemon-30th-celebration-pokemon-ex-box) | Rémi Card Trader | $54.95 | $-18.68 | $-5.66 | -30% |
+| skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Leaf](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-leafeon) | Face to Face Games | $49.99 | $-19.10 | $-7.01 | -33% |
 | skip | [One Piece: One Piece Card Game - The Time of Battle - Double Pack Set - Vol. 11](https://store.401games.ca/products/one-piece-card-game-the-time-of-battle-double-pack-set-vol-11) | 401 Games | $39.95 | $-19.50 | $-9.24 | -42% |
 | skip | [One Piece: One Piece CG - DP13 - Double Pack Vol 13 Box](https://remicardtrader.ca/products/one-piece-cg-dp13-double-pack-vol-13-box) | Rémi Card Trader | $36.95 | $-19.61 | $-9.89 | -46% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Espe](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-espeon) | Face to Face Games | $49.99 | $-19.66 | $-7.66 | -34% |
@@ -215,12 +216,12 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 
-158 more items in stock have no price data.
+157 more items in stock have no price data.
 
 ## Shops
 
 - Card Brawlers (Montreal, 514-495-7758): 13 matching items in stock
-- Face to Face Games (Montreal store + online): 24 matching items in stock
+- Face to Face Games (Montreal store + online): 25 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 60 matching items in stock
 - 401 Games (online, ships to Montreal): 42 matching items in stock
@@ -229,7 +230,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - One Piece @ Face to Face Games (Montreal store + online): 5 matching items in stock
 - One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 10 matching items in stock
 - One Piece @ 401 Games (online, ships to Montreal): 31 matching items in stock
-- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 43 matching items in stock
+- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 42 matching items in stock
 - Pop Mart @ Tiny Boxes (online, Canada): 88 matching items in stock
 - Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758): 3 matching items in stock
 - Retiring LEGO @ Mastermind Toys (online + stores): 0 matching items in stock
