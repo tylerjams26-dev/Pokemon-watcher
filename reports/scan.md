@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-19 07:24 UTC)
+# Opportunity scan (2026-12-19 08:09 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -108,7 +108,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Tin](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-tin) | CardChasers | $54.99 | $-29.27 | $-17.86 | -46% |
 | skip | [Pokémon: (PRE-ORDER) POKEMON ME06 DELTA REIGN BOOSTER BUNDLE (WAVE 2: 2026-12-0](https://www.pokejeux.ca/products/pre-order-pokemon-me06-delta-reign-booster-bundle-wave-2-2026-12-06) | Poké Jeux | $59.95 | $-30.15 | $-18.01 | -44% |
 | skip | [Pokémon: Scarlet & Violet: 151 - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-151-booster-pack) | Poké Jeux | $49.99 | $-31.06 | $-20.80 | -54% |
-| skip | [One Piece: One Piece Card Game - Starter Deck - ST23 Red Shanks](https://store.401games.ca/products/one-piece-card-game-starter-deck-st23) | 401 Games | $69.95 | $-31.32 | $-17.60 | -39% |
 | skip | [One Piece: One Piece CG - ST23 - Shanks Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st23-starter-deck) | Rémi Card Trader | $69.95 | $-31.32 | $-17.60 | -39% |
 | skip | [Pokémon: Pokémon Scarlet & Violet Prismatic Evolutions 2-Pack Blister](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-2-pack-blister) | Rémi Card Trader | $56.95 | $-31.45 | $-20.02 | -48% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Poster Collection (MAX 1 PER CUSTOMER](https://cardbrawlers.com/products/30th-celebration-poster-collection) | Card Brawlers | $49.99 | $-31.89 | $-21.76 | -56% |
@@ -228,7 +227,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 5 matching items in stock
 - One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 10 matching items in stock
-- One Piece @ 401 Games (online, ships to Montreal): 32 matching items in stock
+- One Piece @ 401 Games (online, ships to Montreal): 31 matching items in stock
 - One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 43 matching items in stock
 - Pop Mart @ Tiny Boxes (online, Canada): 88 matching items in stock
 - Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758): 3 matching items in stock
