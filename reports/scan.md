@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-20 18:12 UTC)
+# Opportunity scan (2026-12-20 19:15 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -113,7 +113,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece CG - ST23 - Shanks Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st23-starter-deck) | Rémi Card Trader | $69.95 | $-32.84 | $-19.35 | -41% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Poster Collection (MAX 1 PER CUSTOMER](https://cardbrawlers.com/products/30th-celebration-poster-collection) | Card Brawlers | $49.99 | $-33.03 | $-23.07 | -57% |
 | skip | [One Piece: One Piece Starter Deck Buggy ST-25](https://www.cardchasersmtl.com/products/one-piece-starter-deck-buggy-st-25) | CardChasers | $69.99 | $-33.48 | $-20.07 | -42% |
-| skip | [Pokémon: (Pre-Order WAVE 2 2027-01-04) POKEMON 30TH CELEBRATION BINDER COLLECTI](https://www.pokejeux.ca/products/pre-order-wave-2-2027-01-04-pokemon-30th-celebration-binder-collection-copie) | Poké Jeux | $72.99 | $-33.94 | $-20.08 | -40% |
 | skip | [One Piece: One Piece Card Game - Adventure on Kami's Island - Double Pack Set - V](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-10) | 401 Games | $59.95 | $-35.26 | $-23.89 | -51% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Perfect Order - Booster Bundle](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-bundle) | Face to Face Games | $59.99 | $-35.45 | $-24.10 | -51% |
 | skip | [One Piece: One Piece Card Game - Kingdoms of Intrigue - Double Pack Set - Vol.1](https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-1) | 401 Games | $99.95 | $-35.48 | $-17.13 | -31% |
@@ -209,7 +208,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece CG - OP12 - Legacy Of the Master Booster Box (Caisse de 12 b](https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=49418775986413) | Rémi Card Trader | $3,499.95 | $-710.12 | $-197.73 | -18% |
 | skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Caisse de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=50599132823789) | Rémi Card Trader | $3,499.95 | $-803.20 | $-305.02 | -20% |
 | skip | [Pokémon: Pokémon TCG: Celebrations Ultra Premium Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-celebrations-ultra-premium-collection) | CardChasers | $1,799.99 | $-982.41 | $-810.14 | -48% |
-| skip | [One Piece: One Piece CG - OP13 - Carrying On His Will Booster Box (Caisse de 12 b](https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=50081568719085) | Rémi Card Trader | $5,799.95 | $-996.45 | $-123.89 | -15% |
 | skip | [Pokémon: POKEMON CELEBRATIONS ULTRA-PREMIUM COLLECTION (Special Order)](https://www.pokejeux.ca/products/pokemon-celebrations-ultra-premium-collection-special-order) | Poké Jeux | $1,937.99 | $-1,141.07 | $-968.80 | -51% |
 | skip | [Pokémon: Pokémon Ultra Premium Collection Celebrations 25](https://remicardtrader.ca/products/pokemon-ultra-premium-collection-celebrations-25) | Rémi Card Trader | $2,499.95 | $-1,787.19 | $-1,614.91 | -62% |
 | skip | [Retiring LEGO: LEGO® - Icons - Transformers: Bumblebee - Building Kit - 10338](https://cardbrawlers.com/products/lego-icons-transformers-bumblebee-building-kit-10338) | Card Brawlers | $119.99 | $0.00 |  | 0% |
@@ -225,12 +223,12 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 60 matching items in stock
 - 401 Games (online, ships to Montreal): 43 matching items in stock
-- Poké Jeux (online, Québec): 23 matching items in stock
+- Poké Jeux (online, Québec): 22 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 5 matching items in stock
 - One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 10 matching items in stock
 - One Piece @ 401 Games (online, ships to Montreal): 33 matching items in stock
-- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 41 matching items in stock
+- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 40 matching items in stock
 - Pop Mart @ Tiny Boxes (online, Canada): 88 matching items in stock
 - Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758): 3 matching items in stock
 - Retiring LEGO @ Mastermind Toys (online + stores): 0 matching items in stock
