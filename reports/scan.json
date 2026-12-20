@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-20 21:21 UTC",
+ "scanned_at": "2026-12-20 22:10 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 353,
+   "checked": 351,
    "matched": 70,
    "in_stock": 13,
    "errors": [],
@@ -12,7 +12,7 @@
   {
    "name": "Face to Face Games (Montreal store + online)",
    "checked": 488,
-   "matched": 102,
+   "matched": 101,
    "in_stock": 23,
    "errors": [],
    "ok": 15
@@ -44,8 +44,8 @@
   {
    "name": "Poké Jeux (online, Québec)",
    "checked": 172,
-   "matched": 54,
-   "in_stock": 23,
+   "matched": 53,
+   "in_stock": 22,
    "errors": [],
    "ok": 15
   },
@@ -91,7 +91,7 @@
   },
   {
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
-   "checked": 444,
+   "checked": 446,
    "matched": 131,
    "in_stock": 88,
    "errors": [],
@@ -4972,26 +4972,6 @@
    "market_usd": 46.92,
    "published": "2025-06-06",
    "plain": "❌ Not worth flipping: −$33.02 (−41%) on eBay · sells for ~$67.69 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order WAVE 2 2027-01-04) POKEMON 30TH CELEBRATION BINDER COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-wave-2-2027-01-04-pokemon-30th-celebration-binder-collection-copie",
-   "price": 72.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 69.62,
-   "cost": 83.92,
-   "profit_ebay": -34.96,
-   "profit_local": -21.26,
-   "roi": -0.417,
-   "match": "30th Celebration Binder Collection",
-   "confidence": "exact",
-   "low_listed_cad": 36.05
   },
   {
    "category": "One Piece",
