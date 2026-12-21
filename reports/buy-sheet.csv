@@ -1,12 +1,10 @@
 ﻿Section,Item,Where,Shelf price,You pay (tax in),Resells for,Profit selling locally,Profit on eBay,Worth it up to,Qty,Total profit (local),Link
-"Plan: $1,200 by 2027-01-15",30th Celebration Elite Trainer Box,at store price ($69.99),,80.47,,66.67,41.77,,11,733.37,
+"Plan: $1,200 by 2027-01-15",30th Celebration Elite Trainer Box,at store price ($69.99),,80.47,,66.67,41.77,,14,933.38,
 "Plan: $1,200 by 2027-01-15",Pokemon - Mega Evolution - Perfect Order - Checklane Blister,401 Games,,7.99,,10.56,2.7,,5,52.8,https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister
 "Plan: $1,200 by 2027-01-15",Pokémon TCG: Mega Evolution Delta Reign Checklane Blister,CardChasers,,11.49,,13.01,4.37,,5,65.05,https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister
-"Plan: $1,200 by 2027-01-15",One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box,Rémi Card Trader,,68.93,,30.99,12.35,,4,123.96,https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box
-"Plan: $1,200 by 2027-01-15",One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box,Rémi Card Trader,,45.93,,15.13,1.64,,4,60.52,https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box
-"Plan: $1,200 by 2027-01-15",One Piece Card Game - Adventure on Kami's Island Booster Box,401 Games,,287.38,,41.4,-7.56,,2,82.8,https://store.401games.ca/products/one-piece-card-game-set-15-booster-box
-"Plan: $1,200 by 2027-01-15",One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de 24 paquets),Rémi Card Trader,,287.38,,41.4,-7.56,,2,82.8,https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117
-Plan total,,,,2591.54,,,520.58,,,1201.3,
+"Plan: $1,200 by 2027-01-15",One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box,Rémi Card Trader,,68.93,,32.29,13.48,,4,129.16,https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box
+"Plan: $1,200 by 2027-01-15",One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box,Rémi Card Trader,,45.93,,16.06,2.45,,4,64.24,https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box
+Plan total,,,,1683.43,,,683.9,,,1244.63,
 Store price targets,30th Celebration Elite Trainer Box,"Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",69.99,80.47,147.14,66.67,41.77,88.6,,,
 Store price targets,30th Celebration Booster Bundle,"Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",39.99,45.98,79.59,33.61,17.66,46.13,,,
 Store price targets,30th Celebration Ultra-Premium Collection,"Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",,,403.56,,,249.83,,,
@@ -18,7 +16,5 @@ Store price targets,30th Celebration Mini Tin,"Walmart, Costco, EB Games, Best B
 Your shops,Pokemon - Mega Evolution - Perfect Order - Checklane Blister,401 Games,6.95,7.99,,10.56,2.7,,,,https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister
 Your shops,Pokémon TCG: Mega Evolution Delta Reign Checklane Blister,CardChasers,9.99,11.49,,13.01,4.37,,,,https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister
 Your shops (pre-order),Pokemon - Mega Evolution - Flowing Fists - 3 Pack Blister (Pre-Order),401 Games,19.95,22.94,,19.71,8.66,,,,https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister
-Your shops,One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box,Rémi Card Trader,59.95,68.93,,30.99,12.35,,,,https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box
-Your shops,One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box,Rémi Card Trader,39.95,45.93,,15.13,1.64,,,,https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box
-Your shops,One Piece Card Game - Adventure on Kami's Island Booster Box,401 Games,249.95,287.38,,41.4,-7.56,,,,https://store.401games.ca/products/one-piece-card-game-set-15-booster-box
-Your shops,One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de 24 paquets),Rémi Card Trader,249.95,287.38,,41.4,-7.56,,,,https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117
+Your shops,One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box,Rémi Card Trader,59.95,68.93,,32.29,13.48,,,,https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box
+Your shops,One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box,Rémi Card Trader,39.95,45.93,,16.06,2.45,,,,https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box
