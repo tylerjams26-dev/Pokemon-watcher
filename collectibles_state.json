@@ -990,7 +990,7 @@
    "snapshot_day": "2026-12-22",
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 1,
+     "fails": 0,
      "initialized": true,
      "seen": {
       "10510016839999": 0,
@@ -1270,7 +1270,7 @@
      }
     },
     "https://www.cardchasersmtl.com": {
-     "fails": 1,
+     "fails": 0,
      "hist": {
       "10394509476026": {},
       "10535566508218": {}
@@ -1292,7 +1292,7 @@
      }
     },
     "https://www.facetofacegames.com": {
-     "fails": 1,
+     "fails": 0,
      "hist": {
       "15120809787764": {
        "outs": [
