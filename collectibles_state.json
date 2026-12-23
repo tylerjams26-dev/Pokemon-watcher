@@ -1096,7 +1096,7 @@
    "snapshot_day": "2026-12-23",
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 1,
+     "fails": 0,
      "initialized": true,
      "seen": {
       "10510016839999": 0,
@@ -1401,7 +1401,7 @@
      }
     },
     "https://www.facetofacegames.com": {
-     "fails": 1,
+     "fails": 0,
      "hist": {
       "14878652498292": {},
       "15120809787764": {
@@ -1567,7 +1567,7 @@
   "pop_mart": {
    "stores": {
     "https://tinyboxes.ca": {
-     "fails": 1,
+     "fails": 0,
      "hist": {
       "8698888782036": {
        "in": 1797425751,
