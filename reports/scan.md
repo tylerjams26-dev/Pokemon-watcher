@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-23 03:15 UTC)
+# Opportunity scan (2026-12-23 04:21 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -20,7 +20,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Checklane Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | Rémi Card Trader | $10.95 | $-1.98 | $5.86 | -16% |
 | skip | [Pokémon: (Pre-Order) POKEMON ME07 FLOWING FISTS 3PK BLISTER](https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-3pk-blister) | Poké Jeux | $29.99 | $-3.22 | $7.78 | -9% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Checklane Blister - Spritzee](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-checklane-blister-spritzee) | 401 Games | $6.95 | $-5.26 | $1.38 | -66% |
-| skip | [One Piece: One Piece Card Game - Starter Deck - ST25 Blue Buggy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st25) | 401 Games | $44.95 | $-5.36 | $7.93 | -10% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Sleeved Booster Pack](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-sleeved-booster-pack) | 401 Games | $6.95 | $-5.45 | $1.16 | -68% |
 | skip | [Pokémon: Pokémon - Mega Evolution Delta Reign - Sleeved Pack](https://remicardtrader.ca/products/pokemon-mega-evolution-delta-reign-sleeved-pack) | Rémi Card Trader | $6.95 | $-6.04 | $0.48 | -76% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Sleeved Booster Pack](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-sleeved-booster-pack) | 401 Games | $6.95 | $-6.04 | $0.48 | -76% |
@@ -166,6 +165,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - 30th Celebration - Day and Night Mini Tin Display](https://store.401games.ca/products/pokemon-30th-celebration-day-and-night-mini-tin-display) | 401 Games | $269.95 | $-132.12 | $-98.66 | -43% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Elite Trainer Box (Pokémon Ce](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-elite-trainer-box-pokemon-center) | Rémi Card Trader | $169.95 | $-132.70 | $-116.89 | -68% |
 | skip | [One Piece: One Piece Card Game - The Dominance of God Booster Box](https://store.401games.ca/products/one-piece-card-game-set-18-booster-box) | 401 Games | $269.95 | $-136.89 | $-104.17 | -44% |
+| skip | [One Piece: One Piece Card Game - Royal Blood Booster Box](https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order) | 401 Games | $349.95 | $-137.89 | $-91.27 | -34% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Booster Box](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box) | CardChasers | $289.99 | $-146.13 | $-111.30 | -44% |
 | skip | [Pokémon: Pokemon TCG - Perfect Order - Booster Display (MAX 1 PER CUSTOMER)](https://cardbrawlers.com/products/pokemon-tcg-perfect-order-booster-display-max-1-per-customer-preorder-wave-1-march-27-2026) | Card Brawlers | $299.99 | $-160.49 | $-126.10 | -46% |
 | skip | [One Piece: One Piece CG - OP10 - Royal Blood Booster Box (Boîte de 24 paquets)](https://remicardtrader.ca/products/one-piece-op-10-royal-blood-booster-box?variant=47888523722989) | Rémi Card Trader | $369.95 | $-160.89 | $-114.27 | -38% |
