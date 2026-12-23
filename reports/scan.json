@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-23 21:09 UTC",
+ "scanned_at": "2026-12-23 22:07 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -27,7 +27,7 @@
   },
   {
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 621,
+   "checked": 610,
    "matched": 92,
    "in_stock": 62,
    "errors": [],
@@ -35,8 +35,8 @@
   },
   {
    "name": "401 Games (online, ships to Montreal)",
-   "checked": 116,
-   "matched": 60,
+   "checked": 117,
+   "matched": 62,
    "in_stock": 44,
    "errors": [],
    "ok": 13
@@ -83,11 +83,11 @@
   },
   {
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 71,
-   "matched": 69,
-   "in_stock": 38,
+   "checked": 67,
+   "matched": 66,
+   "in_stock": 40,
    "errors": [],
-   "ok": 35
+   "ok": 34
   },
   {
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
@@ -117,34 +117,6 @@
  "items": [
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy",
-   "price": 119.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "optimal",
-   "buy_score": 76,
-   "buy_reasons": [
-    "✓ Profit: +$36.39 (+26% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−3% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
-    "✓ Set is 26 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "worth",
-   "profit_ebay": 36.39,
-   "profit_local": 69.24,
-   "roi": 0.264,
-   "market_usd": 160.43,
-   "published": "2024-10-25",
-   "plain": "✅ Worth it: +$36.39 (+26%) on eBay · sells for ~$230.17 CAD"
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box",
@@ -156,7 +128,7 @@
    "buy_grade": "optimal",
    "buy_score": 86,
    "buy_reasons": [
-    "✓ Profit: +$18.55 (+29% return) after tax, fees and shipping",
+    "✓ Profit: +$18.73 (+30% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $89.95)",
     "✓ Market price steady (+1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -164,12 +136,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "worth",
-   "profit_ebay": 18.55,
-   "profit_local": 37.25,
-   "roi": 0.294,
+   "profit_ebay": 18.73,
+   "profit_local": 37.46,
+   "roi": 0.296,
    "market_usd": 77.78,
    "published": "2024-03-15",
-   "plain": "✅ Worth it: +$18.55 (+29%) on eBay · sells for ~$111.59 CAD"
+   "plain": "✅ Worth it: +$18.73 (+30%) on eBay · sells for ~$111.82 CAD"
   },
   {
    "category": "Pokémon",
@@ -182,14 +154,14 @@
    "status": "ok",
    "note": null,
    "verdict": "worth",
-   "market_cad": 46.84,
+   "market_cad": 46.94,
    "cost": 20.64,
-   "profit_ebay": 10.53,
-   "profit_local": 21.52,
-   "roi": 0.51,
+   "profit_ebay": 10.61,
+   "profit_local": 21.61,
+   "roi": 0.514,
    "match": "Flowing Fists 3-Pack Blister [Wimpod]",
    "confidence": "close",
-   "low_listed_cad": 39.58
+   "low_listed_cad": 39.67
   },
   {
    "category": "Pokémon",
@@ -202,14 +174,14 @@
    "status": "ok",
    "note": null,
    "verdict": "thin",
-   "market_cad": 46.84,
+   "market_cad": 46.94,
    "cost": 22.94,
-   "profit_ebay": 8.24,
-   "profit_local": 19.22,
-   "roi": 0.359,
+   "profit_ebay": 8.31,
+   "profit_local": 19.31,
+   "roi": 0.362,
    "match": "Flowing Fists 3-Pack Blister [Wimpod]",
    "confidence": "close",
-   "low_listed_cad": 39.58
+   "low_listed_cad": 39.67
   },
   {
    "category": "Pokémon",
@@ -222,14 +194,14 @@
    "status": "ok",
    "note": null,
    "verdict": "thin",
-   "market_cad": 26.4,
+   "market_cad": 26.45,
    "cost": 9.19,
-   "profit_ebay": 6.02,
-   "profit_local": 14.57,
-   "roi": 0.656,
+   "profit_ebay": 6.07,
+   "profit_local": 14.62,
+   "roi": 0.66,
    "match": "Flowing Fists Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 26.4
+   "low_listed_cad": 26.45
   },
   {
    "category": "Pokémon",
@@ -242,14 +214,14 @@
    "status": "ok",
    "note": null,
    "verdict": "thin",
-   "market_cad": 27.32,
+   "market_cad": 27.37,
    "cost": 11.49,
-   "profit_ebay": 4.44,
-   "profit_local": 13.1,
-   "roi": 0.387,
+   "profit_ebay": 4.49,
+   "profit_local": 13.15,
+   "roi": 0.391,
    "match": "Delta Reign Premium Checklane Blister [Ampharos Line] / Delta Reign Premium Checklane Blister [Delphox Line]",
    "confidence": "range",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -262,14 +234,14 @@
    "status": "ok",
    "note": null,
    "verdict": "thin",
-   "market_cad": 20.5,
+   "market_cad": 20.54,
    "cost": 7.99,
-   "profit_ebay": 2.62,
-   "profit_local": 10.46,
-   "roi": 0.327,
+   "profit_ebay": 2.65,
+   "profit_local": 10.5,
+   "roi": 0.332,
    "match": "Perfect Order Premium Checklane Blister [Cinderace Line] / Perfect Order Premium Checklane Blister [Clawitzer Line] / Perfect Order Premium Checklane Blister [Meganium Line]",
    "confidence": "range",
-   "low_listed_cad": 18.81
+   "low_listed_cad": 18.85
   },
   {
    "category": "One Piece",
@@ -284,7 +256,7 @@
    "buy_grade": "risky",
    "buy_score": 50,
    "buy_reasons": [
-    "⚠ Profit: +$2.15 (+5% return) after tax, fees and shipping",
+    "⚠ Profit: +$2.27 (+5% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
@@ -292,12 +264,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": 2.15,
-   "profit_local": 15.72,
-   "roi": 0.047,
+   "profit_ebay": 2.27,
+   "profit_local": 15.85,
+   "roi": 0.049,
    "market_usd": 47.75,
    "published": "2024-09-13",
-   "plain": "🤔 Thin margin: +$2.15 (+5%) on eBay · sells for ~$68.51 CAD"
+   "plain": "🤔 Thin margin: +$2.27 (+5%) on eBay · sells for ~$68.65 CAD"
   },
   {
    "category": "One Piece",
@@ -312,19 +284,19 @@
    "buy_grade": "risky",
    "buy_score": 60,
    "buy_reasons": [
-    "⚠ Profit: −$12.59 (−4% return) after tax, fees and shipping",
+    "⚠ Profit: −$12.00 (−4% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $249.95)",
     "✓ Market price rising: +15% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -12.59,
-   "profit_local": 35.61,
-   "roi": -0.044,
+   "profit_ebay": -12.0,
+   "profit_local": 36.28,
+   "roi": -0.042,
    "market_usd": 250.14,
    "published": "2026-04-03",
-   "plain": "🤔 Thin margin: −$12.59 (−4%) on eBay · sells for ~$358.88 CAD"
+   "plain": "🤔 Thin margin: −$12.00 (−4%) on eBay · sells for ~$359.63 CAD"
   },
   {
    "category": "One Piece",
@@ -339,19 +311,19 @@
    "buy_grade": "risky",
    "buy_score": 60,
    "buy_reasons": [
-    "⚠ Profit: −$12.59 (−4% return) after tax, fees and shipping",
+    "⚠ Profit: −$12.00 (−4% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $249.95)",
     "✓ Market price rising: +15% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -12.59,
-   "profit_local": 35.61,
-   "roi": -0.044,
+   "profit_ebay": -12.0,
+   "profit_local": 36.28,
+   "roi": -0.042,
    "market_usd": 250.14,
    "published": "2026-04-03",
-   "plain": "🤔 Thin margin: −$12.59 (−4%) on eBay · sells for ~$358.88 CAD"
+   "plain": "🤔 Thin margin: −$12.00 (−4%) on eBay · sells for ~$359.63 CAD"
   },
   {
    "category": "One Piece",
@@ -366,7 +338,7 @@
    "buy_grade": "risky",
    "buy_score": 60,
    "buy_reasons": [
-    "⚠ Profit: −$52.11 (−11% return) after tax, fees and shipping",
+    "⚠ Profit: −$51.25 (−11% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -374,12 +346,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -52.11,
-   "profit_local": 16.39,
-   "roi": -0.113,
+   "profit_ebay": -51.25,
+   "profit_local": 17.38,
+   "roi": -0.111,
    "market_usd": 368.82,
    "published": "2024-03-15",
-   "plain": "🤔 Thin margin: −$52.11 (−11%) on eBay · sells for ~$529.15 CAD"
+   "plain": "🤔 Thin margin: −$51.25 (−11%) on eBay · sells for ~$530.25 CAD"
   },
   {
    "category": "Pokémon",
@@ -973,14 +945,14 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
+   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
-   "price": 1299.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
+   "price": 39.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -998,6 +970,40 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
+   "price": 1299.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1126,74 +1132,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
-   "price": 49.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - TS01 - Tin Pack Set Vol 01",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-ts01-tin-pack-set-vol-01",
-   "price": 49.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
@@ -1202,6 +1140,23 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
+   "price": 49.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1245,14 +1200,31 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
+   "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
    "price": 49.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - TS01 - Tin Pack Set Vol 01",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-ts01-tin-pack-set-vol-01",
+   "price": 49.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -2886,14 +2858,14 @@
    "status": "ok",
    "note": null,
    "verdict": "check",
-   "market_cad": 26.4,
+   "market_cad": 26.45,
    "cost": 6.84,
-   "profit_ebay": 8.37,
-   "profit_local": 16.92,
-   "roi": 1.223,
+   "profit_ebay": 8.41,
+   "profit_local": 16.97,
+   "roi": 1.23,
    "match": "Flowing Fists Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 26.4
+   "low_listed_cad": 26.45
   },
   {
    "category": "Pokémon",
@@ -2906,14 +2878,14 @@
    "status": "ok",
    "note": null,
    "verdict": "check",
-   "market_cad": 27.32,
+   "market_cad": 27.37,
    "cost": 7.99,
-   "profit_ebay": 7.94,
-   "profit_local": 16.59,
-   "roi": 0.993,
+   "profit_ebay": 7.98,
+   "profit_local": 16.65,
+   "roi": 0.999,
    "match": "Delta Reign Premium Checklane Blister [Ampharos Line] / Delta Reign Premium Checklane Blister [Delphox Line]",
    "confidence": "range",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -2926,14 +2898,14 @@
    "status": "ok",
    "note": null,
    "verdict": "check",
-   "market_cad": 27.23,
+   "market_cad": 27.29,
    "cost": 7.99,
-   "profit_ebay": 7.87,
-   "profit_local": 16.52,
-   "roi": 0.985,
+   "profit_ebay": 7.91,
+   "profit_local": 16.57,
+   "roi": 0.99,
    "match": "Flowing Fists Single Pack Blister [Tynamo]",
    "confidence": "close",
-   "low_listed_cad": 22.94
+   "low_listed_cad": 22.99
   },
   {
    "category": "Pokémon",
@@ -2946,14 +2918,14 @@
    "status": "ok",
    "note": null,
    "verdict": "check",
-   "market_cad": 32.73,
+   "market_cad": 32.79,
    "cost": 149.41,
-   "profit_ebay": -129.26,
-   "profit_local": -119.96,
+   "profit_ebay": -129.21,
+   "profit_local": -119.9,
    "roi": -0.865,
    "match": "30th Celebration Mini Tin [Mew]",
    "confidence": "exact",
-   "low_listed_cad": 15.57
+   "low_listed_cad": 15.6
   },
   {
    "category": "Pokémon",
@@ -2966,14 +2938,14 @@
    "status": "ok",
    "note": null,
    "verdict": "check",
-   "market_cad": 26.4,
+   "market_cad": 26.45,
    "cost": 183.9,
-   "profit_ebay": -168.69,
-   "profit_local": -160.14,
+   "profit_ebay": -168.65,
+   "profit_local": -160.09,
    "roi": -0.917,
    "match": "Flowing Fists Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 26.4
+   "low_listed_cad": 26.45
   },
   {
    "category": "Pokémon",
@@ -2986,14 +2958,14 @@
    "status": "ok",
    "note": null,
    "verdict": "check",
-   "market_cad": 9.41,
+   "market_cad": 9.43,
    "cost": 183.9,
-   "profit_ebay": -181.95,
-   "profit_local": -175.43,
+   "profit_ebay": -181.94,
+   "profit_local": -175.41,
    "roi": -0.989,
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.17
+   "low_listed_cad": 7.19
   },
   {
    "category": "Pokémon",
@@ -3006,14 +2978,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 20.5,
+   "market_cad": 20.54,
    "cost": 12.59,
-   "profit_ebay": -1.98,
-   "profit_local": 5.86,
-   "roi": -0.158,
+   "profit_ebay": -1.95,
+   "profit_local": 5.9,
+   "roi": -0.155,
    "match": "Perfect Order Premium Checklane Blister [Cinderace Line] / Perfect Order Premium Checklane Blister [Clawitzer Line] / Perfect Order Premium Checklane Blister [Meganium Line]",
    "confidence": "range",
-   "low_listed_cad": 18.81
+   "low_listed_cad": 18.85
   },
   {
    "category": "Pokémon",
@@ -3026,14 +2998,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 46.84,
+   "market_cad": 46.94,
    "cost": 34.48,
-   "profit_ebay": -3.31,
-   "profit_local": 7.68,
-   "roi": -0.096,
+   "profit_ebay": -3.23,
+   "profit_local": 7.77,
+   "roi": -0.094,
    "match": "Flowing Fists 3-Pack Blister [Wimpod]",
    "confidence": "close",
-   "low_listed_cad": 39.58
+   "low_listed_cad": 39.67
   },
   {
    "category": "Pokémon",
@@ -3046,14 +3018,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 10.44,
+   "market_cad": 10.47,
    "cost": 7.99,
-   "profit_ebay": -5.24,
-   "profit_local": 1.41,
-   "roi": -0.655,
+   "profit_ebay": -5.22,
+   "profit_local": 1.43,
+   "roi": -0.653,
    "match": "Delta Reign Single Pack Blister [Spritzee]",
    "confidence": "close",
-   "low_listed_cad": 8.59
+   "low_listed_cad": 8.61
   },
   {
    "category": "Pokémon",
@@ -3066,14 +3038,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.94,
+   "market_cad": 9.96,
    "cost": 7.99,
-   "profit_ebay": -5.63,
-   "profit_local": 0.96,
-   "roi": -0.704,
+   "profit_ebay": -5.61,
+   "profit_local": 0.98,
+   "roi": -0.702,
    "match": "Perfect Order Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.88
+   "low_listed_cad": 7.89
   },
   {
    "category": "Pokémon",
@@ -3086,14 +3058,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.41,
+   "market_cad": 9.43,
    "cost": 7.99,
-   "profit_ebay": -6.04,
-   "profit_local": 0.48,
-   "roi": -0.756,
+   "profit_ebay": -6.03,
+   "profit_local": 0.5,
+   "roi": -0.754,
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.17
+   "low_listed_cad": 7.19
   },
   {
    "category": "Pokémon",
@@ -3106,14 +3078,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.41,
+   "market_cad": 9.43,
    "cost": 7.99,
-   "profit_ebay": -6.04,
-   "profit_local": 0.48,
-   "roi": -0.756,
+   "profit_ebay": -6.03,
+   "profit_local": 0.5,
+   "roi": -0.754,
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.17
+   "low_listed_cad": 7.19
   },
   {
    "category": "Pokémon",
@@ -3126,14 +3098,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.41,
+   "market_cad": 9.43,
    "cost": 8.04,
-   "profit_ebay": -6.09,
-   "profit_local": 0.43,
-   "roi": -0.758,
+   "profit_ebay": -6.07,
+   "profit_local": 0.45,
+   "roi": -0.756,
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.17
+   "low_listed_cad": 7.19
   },
   {
    "category": "One Piece",
@@ -3148,7 +3120,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$6.73 (−39% return) after tax, fees and shipping",
+    "✗ Profit: −$6.69 (−39% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -3156,12 +3128,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -6.73,
-   "profit_local": 1.1,
-   "roi": -0.391,
+   "profit_ebay": -6.69,
+   "profit_local": 1.13,
+   "roi": -0.389,
    "market_usd": 14.16,
    "published": "2023-08-11",
-   "plain": "❌ Not worth flipping: −$6.73 (−39%) on eBay · sells for ~$20.32 CAD"
+   "plain": "❌ Not worth flipping: −$6.69 (−39%) on eBay · sells for ~$20.36 CAD"
   },
   {
    "category": "Pokémon",
@@ -3174,14 +3146,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 8.31,
+   "market_cad": 8.32,
    "cost": 7.99,
-   "profit_ebay": -6.91,
-   "profit_local": -0.51,
-   "roi": -0.864,
+   "profit_ebay": -6.89,
+   "profit_local": -0.5,
+   "roi": -0.862,
    "match": "Perfect Order Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 6.86
+   "low_listed_cad": 6.87
   },
   {
    "category": "Pokémon",
@@ -3194,14 +3166,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 8.31,
+   "market_cad": 8.32,
    "cost": 8.04,
-   "profit_ebay": -6.95,
-   "profit_local": -0.56,
-   "roi": -0.865,
+   "profit_ebay": -6.94,
+   "profit_local": -0.54,
+   "roi": -0.863,
    "match": "Perfect Order Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 6.86
+   "low_listed_cad": 6.87
   },
   {
    "category": "Pokémon",
@@ -3214,14 +3186,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 8.15,
+   "market_cad": 8.17,
    "cost": 7.99,
-   "profit_ebay": -7.03,
-   "profit_local": -0.66,
-   "roi": -0.88,
+   "profit_ebay": -7.02,
+   "profit_local": -0.64,
+   "roi": -0.878,
    "match": "Delta Reign Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 2.15
+   "low_listed_cad": 2.16
   },
   {
    "category": "Pokémon",
@@ -3234,14 +3206,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 8.15,
+   "market_cad": 8.17,
    "cost": 8.04,
-   "profit_ebay": -7.07,
-   "profit_local": -0.7,
-   "roi": -0.88,
+   "profit_ebay": -7.06,
+   "profit_local": -0.69,
+   "roi": -0.879,
    "match": "Delta Reign Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 2.15
+   "low_listed_cad": 2.16
   },
   {
    "category": "Pokémon",
@@ -3254,14 +3226,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 26.71,
+   "market_cad": 26.77,
    "cost": 22.94,
-   "profit_ebay": -7.48,
-   "profit_local": 1.11,
-   "roi": -0.326,
+   "profit_ebay": -7.44,
+   "profit_local": 1.16,
+   "roi": -0.324,
    "match": "Delta Reign 3 Pack Blister [Seel]",
    "confidence": "close",
-   "low_listed_cad": 21.52
+   "low_listed_cad": 21.57
   },
   {
    "category": "Pokémon",
@@ -3274,14 +3246,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 26.71,
+   "market_cad": 26.77,
    "cost": 22.94,
-   "profit_ebay": -7.48,
-   "profit_local": 1.11,
-   "roi": -0.326,
+   "profit_ebay": -7.44,
+   "profit_local": 1.16,
+   "roi": -0.324,
    "match": "Delta Reign 3 Pack Blister [Seel]",
    "confidence": "close",
-   "low_listed_cad": 21.52
+   "low_listed_cad": 21.57
   },
   {
    "category": "Pokémon",
@@ -3294,14 +3266,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.14,
+   "market_cad": 53.25,
    "cost": 43.63,
-   "profit_ebay": -7.54,
-   "profit_local": 4.19,
-   "roi": -0.173,
+   "profit_ebay": -7.46,
+   "profit_local": 4.29,
+   "roi": -0.171,
    "match": "Flowing Fists Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 48.44
+   "low_listed_cad": 48.54
   },
   {
    "category": "Pokémon",
@@ -3314,14 +3286,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 10.44,
+   "market_cad": 10.47,
    "cost": 10.34,
-   "profit_ebay": -7.58,
-   "profit_local": -0.94,
-   "roi": -0.733,
+   "profit_ebay": -7.56,
+   "profit_local": -0.92,
+   "roi": -0.732,
    "match": "Delta Reign Single Pack Blister (Target Exclusive) [Keldeo] / Delta Reign Single Pack Blister (Target Exclusive) [Xerneas] / Delta Reign Single Pack Blister [Spritzee]",
    "confidence": "range",
-   "low_listed_cad": 7.7
+   "low_listed_cad": 7.72
   },
   {
    "category": "Pokémon",
@@ -3334,14 +3306,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 10.44,
+   "market_cad": 10.47,
    "cost": 10.34,
-   "profit_ebay": -7.58,
-   "profit_local": -0.94,
-   "roi": -0.733,
+   "profit_ebay": -7.56,
+   "profit_local": -0.92,
+   "roi": -0.732,
    "match": "Delta Reign Single Pack Blister [Spritzee]",
    "confidence": "close",
-   "low_listed_cad": 8.59
+   "low_listed_cad": 8.61
   },
   {
    "category": "Pokémon",
@@ -3354,14 +3326,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.94,
+   "market_cad": 9.96,
    "cost": 10.29,
-   "profit_ebay": -7.93,
-   "profit_local": -1.34,
-   "roi": -0.77,
+   "profit_ebay": -7.91,
+   "profit_local": -1.32,
+   "roi": -0.769,
    "match": "Perfect Order Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.88
+   "low_listed_cad": 7.89
   },
   {
    "category": "One Piece",
@@ -3376,19 +3348,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$8.03 (−64% return) after tax, fees and shipping",
+    "✗ Profit: −$8.01 (−64% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+4% in 7 days)",
     "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -8.03,
-   "profit_local": -1.11,
-   "roi": -0.638,
+   "profit_ebay": -8.01,
+   "profit_local": -1.09,
+   "roi": -0.636,
    "market_usd": 8.89,
    "published": "2026-04-03",
-   "plain": "❌ Not worth flipping: −$8.03 (−64%) on eBay · sells for ~$12.75 CAD"
+   "plain": "❌ Not worth flipping: −$8.01 (−64%) on eBay · sells for ~$12.78 CAD"
   },
   {
    "category": "One Piece",
@@ -3403,19 +3375,19 @@
    "buy_grade": "pass",
    "buy_score": 27,
    "buy_reasons": [
-    "✗ Profit: −$8.13 (−24% return) after tax, fees and shipping",
+    "✗ Profit: −$8.07 (−23% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $39.95)",
     "✓ Market price steady (+0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -8.13,
-   "profit_local": 2.11,
-   "roi": -0.236,
+   "profit_ebay": -8.07,
+   "profit_local": 2.18,
+   "roi": -0.234,
    "market_usd": 28.3,
    "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$8.13 (−24%) on eBay · sells for ~$40.60 CAD"
+   "plain": "❌ Not worth flipping: −$8.07 (−23%) on eBay · sells for ~$40.69 CAD"
   },
   {
    "category": "Pokémon",
@@ -3428,14 +3400,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.41,
+   "market_cad": 9.43,
    "cost": 10.34,
-   "profit_ebay": -8.39,
-   "profit_local": -1.87,
-   "roi": -0.812,
+   "profit_ebay": -8.37,
+   "profit_local": -1.85,
+   "roi": -0.81,
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.17
+   "low_listed_cad": 7.19
   },
   {
    "category": "Pokémon",
@@ -3448,14 +3420,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 9.41,
+   "market_cad": 9.43,
    "cost": 10.34,
-   "profit_ebay": -8.39,
-   "profit_local": -1.87,
-   "roi": -0.812,
+   "profit_ebay": -8.37,
+   "profit_local": -1.85,
+   "roi": -0.81,
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 7.17
+   "low_listed_cad": 7.19
   },
   {
    "category": "One Piece",
@@ -3470,19 +3442,19 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$9.09 (−26% return) after tax, fees and shipping",
+    "✗ Profit: −$9.02 (−26% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Face to Face Games $34.99)",
     "✓ Market price rising: +17% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -9.09,
-   "profit_local": 1.01,
-   "roi": -0.264,
+   "profit_ebay": -9.02,
+   "profit_local": 1.08,
+   "roi": -0.262,
    "market_usd": 27.45,
    "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$9.09 (−26%) on eBay · sells for ~$39.38 CAD"
+   "plain": "❌ Not worth flipping: −$9.02 (−26%) on eBay · sells for ~$39.46 CAD"
   },
   {
    "category": "Pokémon",
@@ -3495,14 +3467,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.14,
+   "market_cad": 53.25,
    "cost": 45.93,
-   "profit_ebay": -9.84,
-   "profit_local": 1.89,
-   "roi": -0.214,
+   "profit_ebay": -9.76,
+   "profit_local": 1.99,
+   "roi": -0.212,
    "match": "Flowing Fists Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 48.44
+   "low_listed_cad": 48.54
   },
   {
    "category": "Pokémon",
@@ -3515,14 +3487,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 8.31,
+   "market_cad": 8.32,
    "cost": 11.49,
-   "profit_ebay": -10.4,
-   "profit_local": -4.01,
-   "roi": -0.905,
+   "profit_ebay": -10.39,
+   "profit_local": -3.99,
+   "roi": -0.904,
    "match": "Perfect Order Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 6.86
+   "low_listed_cad": 6.87
   },
   {
    "category": "Pokémon",
@@ -3535,14 +3507,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 19.96,
+   "market_cad": 20.0,
    "cost": 20.64,
-   "profit_ebay": -10.46,
-   "profit_local": -2.68,
-   "roi": -0.507,
+   "profit_ebay": -10.42,
+   "profit_local": -2.64,
+   "roi": -0.505,
    "match": "Prismatic Evolutions Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 17.17
+   "low_listed_cad": 17.21
   },
   {
    "category": "One Piece",
@@ -3557,7 +3529,7 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$10.48 (−51% return) after tax, fees and shipping",
+    "✗ Profit: −$10.45 (−51% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 32% under the average sale: sellers are undercutting",
@@ -3565,12 +3537,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -10.48,
-   "profit_local": -2.7,
-   "roi": -0.508,
+   "profit_ebay": -10.45,
+   "profit_local": -2.67,
+   "roi": -0.506,
    "market_usd": 13.89,
    "published": "2024-03-15",
-   "plain": "❌ Not worth flipping: −$10.48 (−51%) on eBay · sells for ~$19.93 CAD"
+   "plain": "❌ Not worth flipping: −$10.45 (−51%) on eBay · sells for ~$19.97 CAD"
   },
   {
    "category": "One Piece",
@@ -3585,19 +3557,19 @@
    "buy_grade": "pass",
    "buy_score": 3,
    "buy_reasons": [
-    "✗ Profit: −$12.55 (−78% return) after tax, fees and shipping",
+    "✗ Profit: −$12.53 (−78% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $19.95)",
     "✗ Market price falling: −6% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -12.55,
-   "profit_local": -5.78,
-   "roi": -0.78,
+   "profit_ebay": -12.53,
+   "profit_local": -5.76,
+   "roi": -0.779,
    "market_usd": 7.98,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$12.55 (−78%) on eBay · sells for ~$11.45 CAD"
+   "plain": "❌ Not worth flipping: −$12.53 (−78%) on eBay · sells for ~$11.47 CAD"
   },
   {
    "category": "Pokémon",
@@ -3610,14 +3582,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 34.82,
+   "market_cad": 34.89,
    "cost": 34.44,
-   "profit_ebay": -12.65,
-   "profit_local": -3.1,
-   "roi": -0.367,
+   "profit_ebay": -12.59,
+   "profit_local": -3.03,
+   "roi": -0.366,
    "match": "30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -3630,14 +3602,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.27,
+   "market_cad": 53.38,
    "cost": 49.38,
-   "profit_ebay": -13.19,
-   "profit_local": -1.44,
-   "roi": -0.267,
+   "profit_ebay": -13.1,
+   "profit_local": -1.34,
+   "roi": -0.265,
    "match": "Delta Reign Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 34.42
+   "low_listed_cad": 34.49
   },
   {
    "category": "Pokémon",
@@ -3650,14 +3622,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 26.71,
+   "market_cad": 26.77,
    "cost": 28.73,
-   "profit_ebay": -13.28,
-   "profit_local": -4.69,
-   "roi": -0.462,
+   "profit_ebay": -13.23,
+   "profit_local": -4.64,
+   "roi": -0.461,
    "match": "Delta Reign 3 Pack Blister [Seel]",
    "confidence": "close",
-   "low_listed_cad": 21.52
+   "low_listed_cad": 21.57
   },
   {
    "category": "One Piece",
@@ -3672,7 +3644,7 @@
    "buy_grade": "pass",
    "buy_score": 0,
    "buy_reasons": [
-    "✗ Profit: −$13.33 (−90% return) after tax, fees and shipping",
+    "✗ Profit: −$13.32 (−89% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −9% in 7 days",
     "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
@@ -3680,12 +3652,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -13.33,
-   "profit_local": -6.87,
+   "profit_ebay": -13.32,
+   "profit_local": -6.85,
    "roi": -0.895,
    "market_usd": 6.21,
    "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$13.33 (−90%) on eBay · sells for ~$8.91 CAD"
+   "plain": "❌ Not worth flipping: −$13.32 (−89%) on eBay · sells for ~$8.93 CAD"
   },
   {
    "category": "One Piece",
@@ -3700,7 +3672,7 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$13.73 (−70% return) after tax, fees and shipping",
+    "✗ Profit: −$13.71 (−70% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 25% under the average sale: sellers are undercutting",
@@ -3708,12 +3680,39 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -13.73,
-   "profit_local": -6.63,
-   "roi": -0.705,
+   "profit_ebay": -13.71,
+   "profit_local": -6.6,
+   "roi": -0.703,
    "market_usd": 9.96,
    "published": "2025-03-21",
-   "plain": "❌ Not worth flipping: −$13.73 (−70%) on eBay · sells for ~$14.29 CAD"
+   "plain": "❌ Not worth flipping: −$13.71 (−70%) on eBay · sells for ~$14.32 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - ST29 - Egghead Starter Deck",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-st29-egghead-starter-deck",
+   "price": 39.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 17,
+   "buy_reasons": [
+    "✗ Profit: −$13.71 (−30% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: CardChasers $43.99)",
+    "✓ Market price steady (+1% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -13.71,
+   "profit_local": -2.56,
+   "roi": -0.298,
+   "market_usd": 33.52,
+   "published": "2026-01-16",
+   "plain": "❌ Not worth flipping: −$13.71 (−30%) on eBay · sells for ~$48.19 CAD"
   },
   {
    "category": "Pokémon",
@@ -3726,14 +3725,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 15.25,
+   "market_cad": 15.28,
    "cost": 20.64,
-   "profit_ebay": -14.13,
-   "profit_local": -6.91,
-   "roi": -0.685,
+   "profit_ebay": -14.11,
+   "profit_local": -6.88,
+   "roi": -0.683,
    "match": "Ascended Heroes Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 10.04
+   "low_listed_cad": 10.06
   },
   {
    "category": "One Piece",
@@ -3748,19 +3747,19 @@
    "buy_grade": "pass",
    "buy_score": 13,
    "buy_reasons": [
-    "✗ Profit: −$14.14 (−82% return) after tax, fees and shipping",
+    "✗ Profit: −$14.13 (−82% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −5% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -14.14,
-   "profit_local": -7.45,
-   "roi": -0.823,
+   "profit_ebay": -14.13,
+   "profit_local": -7.43,
+   "roi": -0.822,
    "market_usd": 7.54,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$14.14 (−82%) on eBay · sells for ~$10.82 CAD"
+   "plain": "❌ Not worth flipping: −$14.13 (−82%) on eBay · sells for ~$10.84 CAD"
   },
   {
    "category": "Pokémon",
@@ -3773,14 +3772,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 32.73,
+   "market_cad": 32.79,
    "cost": 34.44,
-   "profit_ebay": -14.28,
-   "profit_local": -4.98,
-   "roi": -0.415,
+   "profit_ebay": -14.23,
+   "profit_local": -4.92,
+   "roi": -0.413,
    "match": "30th Celebration Mini Tin [Mew]",
    "confidence": "exact",
-   "low_listed_cad": 15.57
+   "low_listed_cad": 15.6
   },
   {
    "category": "One Piece",
@@ -3795,19 +3794,19 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$14.88 (−37% return) after tax, fees and shipping",
+    "✗ Profit: −$14.82 (−37% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($29.95)",
     "✓ Market price rising: +17% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -14.88,
-   "profit_local": -4.79,
-   "roi": -0.37,
+   "profit_ebay": -14.82,
+   "profit_local": -4.71,
+   "roi": -0.368,
    "market_usd": 27.45,
    "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$14.88 (−37%) on eBay · sells for ~$39.38 CAD"
+   "plain": "❌ Not worth flipping: −$14.82 (−37%) on eBay · sells for ~$39.46 CAD"
   },
   {
    "category": "Pokémon",
@@ -3820,14 +3819,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 31.46,
+   "market_cad": 31.53,
    "cost": 34.44,
-   "profit_ebay": -15.27,
-   "profit_local": -6.12,
-   "roi": -0.443,
+   "profit_ebay": -15.22,
+   "profit_local": -6.06,
+   "roi": -0.442,
    "match": "30th Celebration Knock Out Collection",
    "confidence": "exact",
-   "low_listed_cad": 14.33
+   "low_listed_cad": 14.36
   },
   {
    "category": "Pokémon",
@@ -3840,14 +3839,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.27,
+   "market_cad": 53.38,
    "cost": 51.73,
-   "profit_ebay": -15.54,
-   "profit_local": -3.78,
-   "roi": -0.3,
+   "profit_ebay": -15.45,
+   "profit_local": -3.68,
+   "roi": -0.299,
    "match": "Delta Reign Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 34.42
+   "low_listed_cad": 34.49
   },
   {
    "category": "Pokémon",
@@ -3860,14 +3859,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.27,
+   "market_cad": 53.38,
    "cost": 51.73,
-   "profit_ebay": -15.54,
-   "profit_local": -3.78,
-   "roi": -0.3,
+   "profit_ebay": -15.45,
+   "profit_local": -3.68,
+   "roi": -0.299,
    "match": "Delta Reign Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 34.42
+   "low_listed_cad": 34.49
   },
   {
    "category": "Pokémon",
@@ -3880,14 +3879,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 67.06,
+   "market_cad": 67.2,
    "cost": 63.18,
-   "profit_ebay": -16.22,
-   "profit_local": -2.83,
-   "roi": -0.257,
+   "profit_ebay": -16.11,
+   "profit_local": -2.7,
+   "roi": -0.255,
    "match": "30th Celebration Greninja ex Box / 30th Celebration Sylveon ex Box",
    "confidence": "range",
-   "low_listed_cad": 48.77
+   "low_listed_cad": 48.87
   },
   {
    "category": "Pokémon",
@@ -3900,14 +3899,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 15.25,
+   "market_cad": 15.28,
    "cost": 22.94,
-   "profit_ebay": -16.43,
-   "profit_local": -9.21,
-   "roi": -0.716,
+   "profit_ebay": -16.41,
+   "profit_local": -9.18,
+   "roi": -0.715,
    "match": "Ascended Heroes Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 10.04
+   "low_listed_cad": 10.06
   },
   {
    "category": "One Piece",
@@ -3922,19 +3921,19 @@
    "buy_grade": "pass",
    "buy_score": 3,
    "buy_reasons": [
-    "✗ Profit: −$16.84 (−56% return) after tax, fees and shipping",
+    "✗ Profit: −$16.80 (−56% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −17% in 7 days",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -16.84,
-   "profit_local": -8.63,
-   "roi": -0.565,
+   "profit_ebay": -16.8,
+   "profit_local": -8.59,
+   "roi": -0.563,
    "market_usd": 16.42,
    "published": "2026-09-18",
-   "plain": "❌ Not worth flipping: −$16.84 (−56%) on eBay · sells for ~$23.56 CAD"
+   "plain": "❌ Not worth flipping: −$16.80 (−56%) on eBay · sells for ~$23.61 CAD"
   },
   {
    "category": "Pokémon",
@@ -3947,14 +3946,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 30.34,
+   "market_cad": 30.41,
    "cost": 35.58,
-   "profit_ebay": -17.29,
-   "profit_local": -8.28,
-   "roi": -0.486,
+   "profit_ebay": -17.24,
+   "profit_local": -8.22,
+   "roi": -0.485,
    "match": "30th Celebration Battle Deck [Espeon ex] / 30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "range",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "One Piece",
@@ -3969,7 +3968,7 @@
    "buy_grade": "pass",
    "buy_score": 19,
    "buy_reasons": [
-    "✗ Profit: −$18.33 (−46% return) after tax, fees and shipping",
+    "✗ Profit: −$18.27 (−45% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Face to Face Games $39.99)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -3977,12 +3976,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -18.33,
-   "profit_local": -8.77,
-   "roi": -0.456,
+   "profit_ebay": -18.27,
+   "profit_local": -8.7,
+   "roi": -0.455,
    "market_usd": 24.33,
    "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$18.33 (−46%) on eBay · sells for ~$34.91 CAD"
+   "plain": "❌ Not worth flipping: −$18.27 (−45%) on eBay · sells for ~$34.98 CAD"
   },
   {
    "category": "One Piece",
@@ -3995,21 +3994,21 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 17,
+   "buy_score": 0,
    "buy_reasons": [
-    "✗ Profit: −$18.43 (−36% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✗ Profit: −$18.35 (−36% return) after tax, fees and shipping",
+    "✗ Cheaper right now at Rémi Card Trader ($39.95)",
     "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -18.43,
-   "profit_local": -7.3,
-   "roi": -0.364,
+   "profit_ebay": -18.35,
+   "profit_local": -7.2,
+   "roi": -0.363,
    "market_usd": 33.52,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$18.43 (−36%) on eBay · sells for ~$48.09 CAD"
+   "plain": "❌ Not worth flipping: −$18.35 (−36%) on eBay · sells for ~$48.19 CAD"
   },
   {
    "category": "Pokémon",
@@ -4022,14 +4021,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 46.51,
+   "market_cad": 46.61,
    "cost": 49.38,
-   "profit_ebay": -18.47,
-   "profit_local": -7.52,
-   "roi": -0.374,
+   "profit_ebay": -18.39,
+   "profit_local": -7.43,
+   "roi": -0.372,
    "match": "Prismatic Evolutions Mini Tin [Espeon] / Prismatic Evolutions Mini Tin [Flareon] / Prismatic Evolutions Mini Tin [Glaceon]",
    "confidence": "range",
-   "low_listed_cad": 39.83
+   "low_listed_cad": 39.91
   },
   {
    "category": "Pokémon",
@@ -4042,14 +4041,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 26.71,
+   "market_cad": 26.77,
    "cost": 34.48,
-   "profit_ebay": -19.02,
-   "profit_local": -10.44,
-   "roi": -0.552,
+   "profit_ebay": -18.98,
+   "profit_local": -10.39,
+   "roi": -0.55,
    "match": "Delta Reign 3 Pack Blister [Seel]",
    "confidence": "close",
-   "low_listed_cad": 21.52
+   "low_listed_cad": 21.57
   },
   {
    "category": "Pokémon",
@@ -4062,14 +4061,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 85.28,
+   "market_cad": 85.46,
    "cost": 80.43,
-   "profit_ebay": -19.24,
-   "profit_local": -3.67,
-   "roi": -0.239,
+   "profit_ebay": -19.1,
+   "profit_local": -3.51,
+   "roi": -0.238,
    "match": "Ascended Heroes First Partners Deluxe Pin Collection",
    "confidence": "exact",
-   "low_listed_cad": 65.98
+   "low_listed_cad": 66.12
   },
   {
    "category": "One Piece",
@@ -4084,19 +4083,19 @@
    "buy_grade": "pass",
    "buy_score": 0,
    "buy_reasons": [
-    "✗ Profit: −$19.40 (−85% return) after tax, fees and shipping",
+    "✗ Profit: −$19.38 (−84% return) after tax, fees and shipping",
     "✗ Cheaper right now at Face to Face Games ($13.99)",
     "✗ Market price falling: −6% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -19.4,
-   "profit_local": -12.63,
-   "roi": -0.846,
+   "profit_ebay": -19.38,
+   "profit_local": -12.61,
+   "roi": -0.845,
    "market_usd": 7.98,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$19.40 (−85%) on eBay · sells for ~$11.45 CAD"
+   "plain": "❌ Not worth flipping: −$19.38 (−84%) on eBay · sells for ~$11.47 CAD"
   },
   {
    "category": "One Piece",
@@ -4111,19 +4110,19 @@
    "buy_grade": "pass",
    "buy_score": 9,
    "buy_reasons": [
-    "✗ Profit: −$19.63 (−43% return) after tax, fees and shipping",
+    "✗ Profit: −$19.57 (−43% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($29.95)",
     "✓ Market price steady (+0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -19.63,
-   "profit_local": -9.39,
-   "roi": -0.427,
+   "profit_ebay": -19.57,
+   "profit_local": -9.31,
+   "roi": -0.426,
    "market_usd": 28.3,
    "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$19.63 (−43%) on eBay · sells for ~$40.60 CAD"
+   "plain": "❌ Not worth flipping: −$19.57 (−43%) on eBay · sells for ~$40.69 CAD"
   },
   {
    "category": "Pokémon",
@@ -4136,14 +4135,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 40.3,
+   "market_cad": 40.38,
    "cost": 45.93,
-   "profit_ebay": -19.87,
-   "profit_local": -9.66,
-   "roi": -0.433,
+   "profit_ebay": -19.8,
+   "profit_local": -9.59,
+   "roi": -0.431,
    "match": "Delta Reign Build & Battle Box",
    "confidence": "exact",
-   "low_listed_cad": 31.56
+   "low_listed_cad": 31.63
   },
   {
    "category": "Pokémon",
@@ -4156,14 +4155,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 40.3,
+   "market_cad": 40.38,
    "cost": 45.98,
-   "profit_ebay": -19.91,
-   "profit_local": -9.71,
-   "roi": -0.433,
+   "profit_ebay": -19.85,
+   "profit_local": -9.63,
+   "roi": -0.432,
    "match": "Delta Reign Build & Battle Box",
    "confidence": "exact",
-   "low_listed_cad": 31.56
+   "low_listed_cad": 31.63
   },
   {
    "category": "Pokémon",
@@ -4176,14 +4175,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 32.73,
+   "market_cad": 32.79,
    "cost": 40.23,
-   "profit_ebay": -20.08,
-   "profit_local": -10.78,
-   "roi": -0.499,
+   "profit_ebay": -20.03,
+   "profit_local": -10.72,
+   "roi": -0.498,
    "match": "30th Celebration Mini Tin [Mew]",
    "confidence": "exact",
-   "low_listed_cad": 15.57
+   "low_listed_cad": 15.6
   },
   {
    "category": "Pokémon",
@@ -4196,42 +4195,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.14,
+   "market_cad": 53.25,
    "cost": 57.48,
-   "profit_ebay": -21.39,
-   "profit_local": -9.65,
-   "roi": -0.372,
+   "profit_ebay": -21.3,
+   "profit_local": -9.55,
+   "roi": -0.371,
    "match": "Flowing Fists Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 48.44
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP13 - Carrying On His Will Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166241517",
-   "price": 24.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 29,
-   "buy_reasons": [
-    "✗ Profit: −$21.55 (−75% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +6% in 7 days",
-    "⚠ Lowest TCGplayer listing is 29% under the average sale: sellers are undercutting",
-    "✓ Set is 13 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -21.55,
-   "profit_local": -14.24,
-   "roi": -0.751,
-   "market_usd": 11.19,
-   "published": "2025-11-07",
-   "plain": "❌ Not worth flipping: −$21.55 (−75%) on eBay · sells for ~$16.05 CAD"
+   "low_listed_cad": 48.54
   },
   {
    "category": "One Piece",
@@ -4246,7 +4217,7 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$21.70 (−21% return) after tax, fees and shipping",
+    "✗ Profit: −$21.51 (−21% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($54.95)",
     "✓ Market price steady (+1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -4254,12 +4225,40 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -21.7,
-   "profit_local": -2.99,
-   "roi": -0.21,
+   "profit_ebay": -21.51,
+   "profit_local": -2.78,
+   "roi": -0.208,
    "market_usd": 77.78,
    "published": "2024-03-15",
-   "plain": "❌ Not worth flipping: −$21.70 (−21%) on eBay · sells for ~$111.59 CAD"
+   "plain": "❌ Not worth flipping: −$21.51 (−21%) on eBay · sells for ~$111.82 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP13 - Carrying On His Will Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166241517",
+   "price": 24.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 29,
+   "buy_reasons": [
+    "✗ Profit: −$21.53 (−75% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price rising: +6% in 7 days",
+    "⚠ Lowest TCGplayer listing is 29% under the average sale: sellers are undercutting",
+    "✓ Set is 13 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -21.53,
+   "profit_local": -14.21,
+   "roi": -0.75,
+   "market_usd": 11.19,
+   "published": "2025-11-07",
+   "plain": "❌ Not worth flipping: −$21.53 (−75%) on eBay · sells for ~$16.09 CAD"
   },
   {
    "category": "Pokémon",
@@ -4272,14 +4271,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 30.34,
+   "market_cad": 30.41,
    "cost": 40.23,
-   "profit_ebay": -21.94,
-   "profit_local": -12.92,
-   "roi": -0.545,
+   "profit_ebay": -21.89,
+   "profit_local": -12.86,
+   "roi": -0.544,
    "match": "30th Celebration Battle Deck [Espeon ex]",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -4292,14 +4291,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 41.65,
+   "market_cad": 41.74,
    "cost": 49.38,
-   "profit_ebay": -22.26,
-   "profit_local": -11.9,
-   "roi": -0.451,
+   "profit_ebay": -22.2,
+   "profit_local": -11.82,
+   "roi": -0.449,
    "match": "30th Celebration Poster Collection",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -4312,14 +4311,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 66.43,
+   "market_cad": 66.57,
    "cost": 68.93,
-   "profit_ebay": -22.46,
-   "profit_local": -9.14,
-   "roi": -0.326,
+   "profit_ebay": -22.36,
+   "profit_local": -9.02,
+   "roi": -0.324,
    "match": "30th Celebration Binder Collection",
    "confidence": "exact",
-   "low_listed_cad": 53.08
+   "low_listed_cad": 53.19
   },
   {
    "category": "One Piece",
@@ -4334,19 +4333,19 @@
    "buy_grade": "pass",
    "buy_score": 3,
    "buy_reasons": [
-    "✗ Profit: −$22.80 (−79% return) after tax, fees and shipping",
+    "✗ Profit: −$22.77 (−79% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −26% in 7 days",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -22.8,
-   "profit_local": -15.67,
-   "roi": -0.795,
+   "profit_ebay": -22.77,
+   "profit_local": -15.64,
+   "roi": -0.794,
    "market_usd": 10.08,
    "published": "2026-07-31",
-   "plain": "❌ Not worth flipping: −$22.80 (−79%) on eBay · sells for ~$14.46 CAD"
+   "plain": "❌ Not worth flipping: −$22.77 (−79%) on eBay · sells for ~$14.49 CAD"
   },
   {
    "category": "One Piece",
@@ -4361,7 +4360,7 @@
    "buy_grade": "pass",
    "buy_score": 1,
    "buy_reasons": [
-    "✗ Profit: −$24.13 (−52% return) after tax, fees and shipping",
+    "✗ Profit: −$24.07 (−52% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($34.95)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -4369,12 +4368,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -24.13,
-   "profit_local": -14.56,
-   "roi": -0.525,
+   "profit_ebay": -24.07,
+   "profit_local": -14.5,
+   "roi": -0.523,
    "market_usd": 24.33,
    "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$24.13 (−52%) on eBay · sells for ~$34.91 CAD"
+   "plain": "❌ Not worth flipping: −$24.07 (−52%) on eBay · sells for ~$34.98 CAD"
   },
   {
    "category": "Pokémon",
@@ -4387,14 +4386,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 34.82,
+   "market_cad": 34.89,
    "cost": 45.98,
-   "profit_ebay": -24.19,
-   "profit_local": -14.64,
-   "roi": -0.526,
+   "profit_ebay": -24.14,
+   "profit_local": -14.57,
+   "roi": -0.525,
    "match": "30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -4407,14 +4406,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 34.82,
+   "market_cad": 34.89,
    "cost": 45.98,
-   "profit_ebay": -24.19,
-   "profit_local": -14.64,
-   "roi": -0.526,
+   "profit_ebay": -24.14,
+   "profit_local": -14.57,
+   "roi": -0.525,
    "match": "30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -4427,14 +4426,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 27.26,
+   "market_cad": 27.32,
    "cost": 40.23,
-   "profit_ebay": -24.35,
-   "profit_local": -15.7,
-   "roi": -0.605,
+   "profit_ebay": -24.3,
+   "profit_local": -15.65,
+   "roi": -0.604,
    "match": "Perfect Order 3 Pack Blister [Chikorita]",
    "confidence": "close",
-   "low_listed_cad": 21.52
+   "low_listed_cad": 21.57
   },
   {
    "category": "Pokémon",
@@ -4447,14 +4446,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 56.43,
+   "market_cad": 56.54,
    "cost": 63.18,
-   "profit_ebay": -24.52,
-   "profit_local": -12.39,
-   "roi": -0.388,
+   "profit_ebay": -24.43,
+   "profit_local": -12.29,
+   "roi": -0.387,
    "match": "Ascended Heroes Tin [Mega Meganium ex]",
    "confidence": "exact",
-   "low_listed_cad": 54.1
+   "low_listed_cad": 54.22
   },
   {
    "category": "Pokémon",
@@ -4467,14 +4466,41 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 56.28,
+   "market_cad": 56.4,
    "cost": 63.18,
-   "profit_ebay": -24.64,
-   "profit_local": -12.52,
-   "roi": -0.39,
+   "profit_ebay": -24.54,
+   "profit_local": -12.42,
+   "roi": -0.388,
    "match": "Ascended Heroes Tin [Mega Emboar ex]",
    "confidence": "exact",
-   "low_listed_cad": 55.38
+   "low_listed_cad": 55.5
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Starter Deck - ST33 BLUE Kuzan",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-st33-blue-kuzan",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 23,
+   "buy_reasons": [
+    "✗ Profit: −$24.91 (−72% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price rising: +17% in 7 days",
+    "⚠ Lowest TCGplayer listing is 19% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -24.91,
+   "profit_local": -17.23,
+   "roi": -0.723,
+   "market_usd": 13.3,
+   "published": "2026-07-31",
+   "plain": "❌ Not worth flipping: −$24.91 (−72%) on eBay · sells for ~$19.12 CAD"
   },
   {
    "category": "Pokémon",
@@ -4487,14 +4513,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 76.93,
+   "market_cad": 77.09,
    "cost": 80.43,
-   "profit_ebay": -25.76,
-   "profit_local": -11.19,
-   "roi": -0.32,
+   "profit_ebay": -25.64,
+   "profit_local": -11.04,
+   "roi": -0.319,
    "match": "30th Celebration Figure Collection [Mew]",
    "confidence": "exact",
-   "low_listed_cad": 14.32
+   "low_listed_cad": 14.35
   },
   {
    "category": "One Piece",
@@ -4509,19 +4535,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$26.44 (−46% return) after tax, fees and shipping",
+    "✗ Profit: −$26.36 (−46% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 26% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -26.44,
-   "profit_local": -15.48,
-   "roi": -0.46,
+   "profit_ebay": -26.36,
+   "profit_local": -15.39,
+   "roi": -0.459,
    "market_usd": 32.49,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$26.44 (−46%) on eBay · sells for ~$46.61 CAD"
+   "plain": "❌ Not worth flipping: −$26.36 (−46%) on eBay · sells for ~$46.71 CAD"
   },
   {
    "category": "Pokémon",
@@ -4534,14 +4560,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 105.03,
+   "market_cad": 105.25,
    "cost": 103.42,
-   "profit_ebay": -26.81,
-   "profit_local": -8.89,
-   "roi": -0.259,
+   "profit_ebay": -26.64,
+   "profit_local": -8.69,
+   "roi": -0.258,
    "match": "Flowing Fists Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 88.29
+   "low_listed_cad": 88.48
   },
   {
    "category": "One Piece",
@@ -4556,7 +4582,7 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$26.83 (−33% return) after tax, fees and shipping",
+    "✗ Profit: −$26.70 (−33% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
@@ -4564,12 +4590,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -26.83,
-   "profit_local": -12.42,
-   "roi": -0.334,
+   "profit_ebay": -26.7,
+   "profit_local": -12.27,
+   "roi": -0.332,
    "market_usd": 52.67,
    "published": "2022-12-02",
-   "plain": "❌ Not worth flipping: −$26.83 (−33%) on eBay · sells for ~$75.57 CAD"
+   "plain": "❌ Not worth flipping: −$26.70 (−33%) on eBay · sells for ~$75.72 CAD"
   },
   {
    "category": "Pokémon",
@@ -4582,14 +4608,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.27,
+   "market_cad": 53.38,
    "cost": 63.22,
-   "profit_ebay": -27.03,
-   "profit_local": -15.28,
-   "roi": -0.428,
+   "profit_ebay": -26.95,
+   "profit_local": -15.18,
+   "roi": -0.426,
    "match": "Delta Reign Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 34.42
+   "low_listed_cad": 34.49
   },
   {
    "category": "Pokémon",
@@ -4602,14 +4628,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 66.43,
+   "market_cad": 66.57,
    "cost": 73.57,
-   "profit_ebay": -27.11,
-   "profit_local": -13.79,
-   "roi": -0.368,
+   "profit_ebay": -27.0,
+   "profit_local": -13.66,
+   "roi": -0.367,
    "match": "30th Celebration Binder Collection",
    "confidence": "exact",
-   "low_listed_cad": 53.08
+   "low_listed_cad": 53.19
   },
   {
    "category": "Pokémon",
@@ -4622,14 +4648,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 52.7,
+   "market_cad": 52.81,
    "cost": 63.18,
-   "profit_ebay": -27.44,
-   "profit_local": -15.75,
-   "roi": -0.434,
+   "profit_ebay": -27.35,
+   "profit_local": -15.65,
+   "roi": -0.433,
    "match": "Prismatic Evolutions Poster Collection",
    "confidence": "exact",
-   "low_listed_cad": 48.78
+   "low_listed_cad": 48.88
   },
   {
    "category": "Pokémon",
@@ -4642,14 +4668,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 52.7,
+   "market_cad": 52.81,
    "cost": 63.18,
-   "profit_ebay": -27.44,
-   "profit_local": -15.75,
-   "roi": -0.434,
+   "profit_ebay": -27.35,
+   "profit_local": -15.65,
+   "roi": -0.433,
    "match": "Prismatic Evolutions Poster Collection",
    "confidence": "exact",
-   "low_listed_cad": 48.78
+   "low_listed_cad": 48.88
   },
   {
    "category": "Pokémon",
@@ -4662,14 +4688,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 30.34,
+   "market_cad": 30.41,
    "cost": 45.98,
-   "profit_ebay": -27.69,
-   "profit_local": -18.67,
-   "roi": -0.602,
+   "profit_ebay": -27.64,
+   "profit_local": -18.61,
+   "roi": -0.601,
    "match": "30th Celebration Battle Deck [Espeon ex]",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "One Piece",
@@ -4684,19 +4710,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$27.81 (−40% return) after tax, fees and shipping",
+    "✗ Profit: −$27.71 (−40% return) after tax, fees and shipping",
     "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 23% under the average sale: sellers are undercutting",
     "✓ Set is 16 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -27.81,
-   "profit_local": -15.3,
-   "roi": -0.403,
+   "profit_ebay": -27.71,
+   "profit_local": -15.19,
+   "roi": -0.402,
    "market_usd": 41.53,
    "published": "2025-08-22",
-   "plain": "❌ Not worth flipping: −$27.81 (−40%) on eBay · sells for ~$59.58 CAD"
+   "plain": "❌ Not worth flipping: −$27.71 (−40%) on eBay · sells for ~$59.71 CAD"
   },
   {
    "category": "Pokémon",
@@ -4709,14 +4735,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 52.17,
+   "market_cad": 52.27,
    "cost": 63.18,
-   "profit_ebay": -27.85,
-   "profit_local": -16.23,
-   "roi": -0.441,
+   "profit_ebay": -27.77,
+   "profit_local": -16.13,
+   "roi": -0.439,
    "match": "30th Celebration ex Tin [Sylveon ex] (International Version)",
    "confidence": "exact",
-   "low_listed_cad": 43.89
+   "low_listed_cad": 43.98
   },
   {
    "category": "Pokémon",
@@ -4729,14 +4755,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 59.32,
+   "market_cad": 59.45,
    "cost": 68.97,
-   "profit_ebay": -28.06,
-   "profit_local": -15.58,
-   "roi": -0.407,
+   "profit_ebay": -27.96,
+   "profit_local": -15.47,
+   "roi": -0.405,
    "match": "Prismatic Evolutions Mini Tin [Sylveon]",
    "confidence": "exact",
-   "low_listed_cad": 53.08
+   "low_listed_cad": 53.19
   },
   {
    "category": "Pokémon",
@@ -4749,14 +4775,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 66.43,
+   "market_cad": 66.57,
    "cost": 74.72,
-   "profit_ebay": -28.26,
-   "profit_local": -14.94,
-   "roi": -0.378,
+   "profit_ebay": -28.15,
+   "profit_local": -14.81,
+   "roi": -0.377,
    "match": "30th Celebration Binder Collection",
    "confidence": "exact",
-   "low_listed_cad": 53.08
+   "low_listed_cad": 53.19
   },
   {
    "category": "Pokémon",
@@ -4769,14 +4795,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 35.87,
+   "market_cad": 35.94,
    "cost": 51.68,
-   "profit_ebay": -29.08,
-   "profit_local": -19.4,
-   "roi": -0.563,
+   "profit_ebay": -29.02,
+   "profit_local": -19.33,
+   "roi": -0.562,
    "match": "30th Celebration Tech Sticker Collection [Alolan Exeggutor] / 30th Celebration Tech Sticker Collection [Lucario]",
    "confidence": "range",
-   "low_listed_cad": 32.94
+   "low_listed_cad": 33.01
   },
   {
    "category": "Pokémon",
@@ -4789,14 +4815,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 41.65,
+   "market_cad": 41.74,
    "cost": 57.48,
-   "profit_ebay": -30.36,
-   "profit_local": -19.99,
-   "roi": -0.528,
+   "profit_ebay": -30.29,
+   "profit_local": -19.91,
+   "roi": -0.527,
    "match": "30th Celebration Poster Collection",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "Pokémon",
@@ -4809,14 +4835,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 48.48,
+   "market_cad": 48.58,
    "cost": 63.18,
-   "profit_ebay": -30.73,
-   "profit_local": -19.55,
-   "roi": -0.486,
+   "profit_ebay": -30.65,
+   "profit_local": -19.46,
+   "roi": -0.485,
    "match": "30th Celebration ex Tin [Greninja ex] (International Version) / 30th Celebration ex Tin [Greninja ex] (Retail Version) / 30th Celebration ex Tin [Sylveon ex] (International Version)",
    "confidence": "range",
-   "low_listed_cad": 35.87
+   "low_listed_cad": 35.94
   },
   {
    "category": "Pokémon",
@@ -4829,14 +4855,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 48.48,
+   "market_cad": 48.58,
    "cost": 63.18,
-   "profit_ebay": -30.73,
-   "profit_local": -19.55,
-   "roi": -0.486,
+   "profit_ebay": -30.65,
+   "profit_local": -19.46,
+   "roi": -0.485,
    "match": "30th Celebration ex Tin [Greninja ex] (International Version)",
    "confidence": "exact",
-   "low_listed_cad": 35.87
+   "low_listed_cad": 35.94
   },
   {
    "category": "Pokémon",
@@ -4849,14 +4875,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 40.3,
+   "market_cad": 40.38,
    "cost": 57.48,
-   "profit_ebay": -31.41,
-   "profit_local": -21.21,
-   "roi": -0.547,
+   "profit_ebay": -31.35,
+   "profit_local": -21.13,
+   "roi": -0.545,
    "match": "Delta Reign Build & Battle Box",
    "confidence": "exact",
-   "low_listed_cad": 31.56
+   "low_listed_cad": 31.63
   },
   {
    "category": "Pokémon",
@@ -4869,14 +4895,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 50.2,
+   "market_cad": 50.31,
    "cost": 65.48,
-   "profit_ebay": -31.68,
-   "profit_local": -20.3,
-   "roi": -0.484,
+   "profit_ebay": -31.6,
+   "profit_local": -20.2,
+   "roi": -0.483,
    "match": "Prismatic Evolutions 2-Pack Blister [Eevee]",
    "confidence": "close",
-   "low_listed_cad": 42.12
+   "low_listed_cad": 42.21
   },
   {
    "category": "Pokémon",
@@ -4889,14 +4915,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 39.84,
+   "market_cad": 39.92,
    "cost": 57.48,
-   "profit_ebay": -31.77,
-   "profit_local": -21.62,
-   "roi": -0.553,
+   "profit_ebay": -31.7,
+   "profit_local": -21.54,
+   "roi": -0.552,
    "match": "151 Booster Pack",
    "confidence": "exact",
-   "low_listed_cad": 35.87
+   "low_listed_cad": 35.94
   },
   {
    "category": "Pokémon",
@@ -4909,14 +4935,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 53.27,
+   "market_cad": 53.38,
    "cost": 68.93,
-   "profit_ebay": -32.74,
-   "profit_local": -20.98,
-   "roi": -0.475,
+   "profit_ebay": -32.65,
+   "profit_local": -20.88,
+   "roi": -0.474,
    "match": "Delta Reign Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 34.42
+   "low_listed_cad": 34.49
   },
   {
    "category": "One Piece",
@@ -4931,7 +4957,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$32.86 (−72% return) after tax, fees and shipping",
+    "✗ Profit: −$32.82 (−71% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $44.95)",
     "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -4939,12 +4965,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -32.86,
-   "profit_local": -24.64,
+   "profit_ebay": -32.82,
+   "profit_local": -24.6,
    "roi": -0.715,
    "market_usd": 16.49,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$32.86 (−72%) on eBay · sells for ~$23.66 CAD"
+   "plain": "❌ Not worth flipping: −$32.82 (−71%) on eBay · sells for ~$23.71 CAD"
   },
   {
    "category": "Pokémon",
@@ -4957,14 +4983,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 66.43,
+   "market_cad": 66.57,
    "cost": 80.47,
-   "profit_ebay": -34.01,
-   "profit_local": -20.69,
-   "roi": -0.423,
+   "profit_ebay": -33.9,
+   "profit_local": -20.56,
+   "roi": -0.421,
    "match": "30th Celebration Binder Collection",
    "confidence": "exact",
-   "low_listed_cad": 53.08
+   "low_listed_cad": 53.19
   },
   {
    "category": "One Piece",
@@ -4979,7 +5005,7 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$34.18 (−42% return) after tax, fees and shipping",
+    "✗ Profit: −$34.07 (−42% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $79.95)",
     "✓ Market price steady (+2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 15% under the average sale: sellers are undercutting",
@@ -4987,12 +5013,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -34.18,
-   "profit_local": -20.88,
-   "roi": -0.425,
+   "profit_ebay": -34.07,
+   "profit_local": -20.76,
+   "roi": -0.423,
    "market_usd": 46.15,
    "published": "2025-06-06",
-   "plain": "❌ Not worth flipping: −$34.18 (−42%) on eBay · sells for ~$66.21 CAD"
+   "plain": "❌ Not worth flipping: −$34.07 (−42%) on eBay · sells for ~$66.35 CAD"
   },
   {
    "category": "One Piece",
@@ -5007,7 +5033,7 @@
    "buy_grade": "pass",
    "buy_score": 9,
    "buy_reasons": [
-    "✗ Profit: −$34.81 (−43% return) after tax, fees and shipping",
+    "✗ Profit: −$34.71 (−43% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −9% in 7 days",
     "⚠ Lowest TCGplayer listing is 24% under the average sale: sellers are undercutting",
@@ -5015,12 +5041,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -34.81,
-   "profit_local": -21.62,
-   "roi": -0.433,
+   "profit_ebay": -34.71,
+   "profit_local": -21.5,
+   "roi": -0.432,
    "market_usd": 45.54,
    "published": "2025-06-06",
-   "plain": "❌ Not worth flipping: −$34.81 (−43%) on eBay · sells for ~$65.34 CAD"
+   "plain": "❌ Not worth flipping: −$34.71 (−43%) on eBay · sells for ~$65.47 CAD"
   },
   {
    "category": "One Piece",
@@ -5035,19 +5061,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$35.47 (−51% return) after tax, fees and shipping",
+    "✗ Profit: −$35.39 (−51% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -35.47,
-   "profit_local": -24.13,
-   "roi": -0.515,
+   "profit_ebay": -35.39,
+   "profit_local": -24.04,
+   "roi": -0.513,
    "market_usd": 34.69,
    "published": "2026-04-03",
-   "plain": "❌ Not worth flipping: −$35.47 (−51%) on eBay · sells for ~$49.77 CAD"
+   "plain": "❌ Not worth flipping: −$35.39 (−51%) on eBay · sells for ~$49.87 CAD"
   },
   {
    "category": "One Piece",
@@ -5062,19 +5088,19 @@
    "buy_grade": "pass",
    "buy_score": 27,
    "buy_reasons": [
-    "✗ Profit: −$36.18 (−31% return) after tax, fees and shipping",
+    "✗ Profit: −$36.01 (−31% return) after tax, fees and shipping",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 39 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -36.18,
-   "profit_local": -17.93,
-   "roi": -0.315,
+   "profit_ebay": -36.01,
+   "profit_local": -17.73,
+   "roi": -0.313,
    "market_usd": 75.11,
    "published": "2023-09-22",
-   "plain": "❌ Not worth flipping: −$36.18 (−31%) on eBay · sells for ~$107.76 CAD"
+   "plain": "❌ Not worth flipping: −$36.01 (−31%) on eBay · sells for ~$107.99 CAD"
   },
   {
    "category": "Pokémon",
@@ -5087,14 +5113,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 48.74,
+   "market_cad": 48.84,
    "cost": 68.97,
-   "profit_ebay": -36.32,
-   "profit_local": -25.11,
-   "roi": -0.527,
+   "profit_ebay": -36.24,
+   "profit_local": -25.02,
+   "roi": -0.525,
    "match": "Perfect Order Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 15.78
+   "low_listed_cad": 15.81
   },
   {
    "category": "Pokémon",
@@ -5107,14 +5133,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 66.43,
+   "market_cad": 66.57,
    "cost": 83.92,
-   "profit_ebay": -37.46,
-   "profit_local": -24.14,
-   "roi": -0.446,
+   "profit_ebay": -37.35,
+   "profit_local": -24.01,
+   "roi": -0.445,
    "match": "30th Celebration Binder Collection",
    "confidence": "exact",
-   "low_listed_cad": 53.08
+   "low_listed_cad": 53.19
   },
   {
    "category": "Pokémon",
@@ -5127,14 +5153,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 41.65,
+   "market_cad": 41.74,
    "cost": 65.52,
-   "profit_ebay": -38.41,
-   "profit_local": -28.04,
-   "roi": -0.586,
+   "profit_ebay": -38.34,
+   "profit_local": -27.96,
+   "roi": -0.585,
    "match": "30th Celebration Poster Collection",
    "confidence": "exact",
-   "low_listed_cad": 24.39
+   "low_listed_cad": 24.44
   },
   {
    "category": "One Piece",
@@ -5149,7 +5175,7 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$38.61 (−75% return) after tax, fees and shipping",
+    "✗ Profit: −$38.57 (−75% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($39.95)",
     "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -5157,12 +5183,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -38.61,
-   "profit_local": -30.39,
-   "roi": -0.747,
+   "profit_ebay": -38.57,
+   "profit_local": -30.34,
+   "roi": -0.746,
    "market_usd": 16.49,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$38.61 (−75%) on eBay · sells for ~$23.66 CAD"
+   "plain": "❌ Not worth flipping: −$38.57 (−75%) on eBay · sells for ~$23.71 CAD"
   },
   {
    "category": "One Piece",
@@ -5177,19 +5203,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$39.98 (−50% return) after tax, fees and shipping",
+    "✗ Profit: −$39.88 (−50% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -39.98,
-   "profit_local": -27.57,
-   "roi": -0.497,
+   "profit_ebay": -39.88,
+   "profit_local": -27.46,
+   "roi": -0.496,
    "market_usd": 40.93,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$39.98 (−50%) on eBay · sells for ~$58.72 CAD"
+   "plain": "❌ Not worth flipping: −$39.88 (−50%) on eBay · sells for ~$58.85 CAD"
   },
   {
    "category": "Pokémon",
@@ -5202,14 +5228,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 365.85,
+   "market_cad": 366.61,
    "cost": 321.87,
-   "profit_ebay": -41.64,
-   "profit_local": 7.39,
-   "roi": -0.129,
+   "profit_ebay": -41.04,
+   "profit_local": 8.08,
+   "roi": -0.128,
    "match": "Prismatic Evolutions Super-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 332.84
+   "low_listed_cad": 333.53
   },
   {
    "category": "Pokémon",
@@ -5222,34 +5248,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 56.28,
+   "market_cad": 56.4,
    "cost": 80.43,
-   "profit_ebay": -41.88,
-   "profit_local": -29.77,
-   "roi": -0.521,
+   "profit_ebay": -41.79,
+   "profit_local": -29.66,
+   "roi": -0.52,
    "match": "Ascended Heroes Tin [Mega Emboar ex] / Ascended Heroes Tin [Mega Feraligatr ex] / Ascended Heroes Tin [Mega Meganium ex]",
    "confidence": "range",
-   "low_listed_cad": 52.19
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Scarlet & Violet Prismatic Evolutions Tech Sticker Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-tech-sticker-collection",
-   "price": 69.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 56.2,
-   "cost": 80.43,
-   "profit_ebay": -41.95,
-   "profit_local": -29.85,
-   "roi": -0.522,
-   "match": "Prismatic Evolutions Tech Sticker Collection [Glaceon] / Prismatic Evolutions Tech Sticker Collection [Leafeon] / Prismatic Evolutions Tech Sticker Collection [Sylveon]",
-   "confidence": "range",
-   "low_listed_cad": 43.03
+   "low_listed_cad": 52.3
   },
   {
    "category": "Pokémon",
@@ -5262,14 +5268,34 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 85.64,
+   "market_cad": 85.82,
    "cost": 103.42,
-   "profit_ebay": -41.96,
-   "profit_local": -26.35,
-   "roi": -0.406,
+   "profit_ebay": -41.82,
+   "profit_local": -26.19,
+   "roi": -0.404,
    "match": "30th Celebration Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 78.91
+   "low_listed_cad": 79.07
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon Scarlet & Violet Prismatic Evolutions Tech Sticker Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-tech-sticker-collection",
+   "price": 69.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "skip",
+   "market_cad": 56.31,
+   "cost": 80.43,
+   "profit_ebay": -41.86,
+   "profit_local": -29.74,
+   "roi": -0.52,
+   "match": "Prismatic Evolutions Tech Sticker Collection [Glaceon] / Prismatic Evolutions Tech Sticker Collection [Leafeon] / Prismatic Evolutions Tech Sticker Collection [Sylveon]",
+   "confidence": "range",
+   "low_listed_cad": 43.12
   },
   {
    "category": "Pokémon",
@@ -5282,14 +5308,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 38.41,
+   "market_cad": 38.49,
    "cost": 68.97,
-   "profit_ebay": -44.39,
-   "profit_local": -34.41,
-   "roi": -0.644,
+   "profit_ebay": -44.32,
+   "profit_local": -34.33,
+   "roi": -0.643,
    "match": "30th Celebration Tech Sticker Collection [Alolan Exeggutor]",
    "confidence": "exact",
-   "low_listed_cad": 33.0
+   "low_listed_cad": 33.07
   },
   {
    "category": "One Piece",
@@ -5304,19 +5330,19 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$44.78 (−64% return) after tax, fees and shipping",
+    "✗ Profit: −$44.71 (−64% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($29.95)",
     "✓ Market price rising: +17% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -44.78,
-   "profit_local": -34.68,
-   "roi": -0.639,
+   "profit_ebay": -44.71,
+   "profit_local": -34.6,
+   "roi": -0.638,
    "market_usd": 27.45,
    "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$44.78 (−64%) on eBay · sells for ~$39.38 CAD"
+   "plain": "❌ Not worth flipping: −$44.71 (−64%) on eBay · sells for ~$39.46 CAD"
   },
   {
    "category": "One Piece",
@@ -5331,7 +5357,7 @@
    "buy_grade": "pass",
    "buy_score": 5,
    "buy_reasons": [
-    "✗ Profit: −$45.63 (−50% return) after tax, fees and shipping",
+    "✗ Profit: −$45.52 (−50% return) after tax, fees and shipping",
     "✗ Cheaper right now at CardChasers ($69.99)",
     "✓ Market price steady (+2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 15% under the average sale: sellers are undercutting",
@@ -5339,12 +5365,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -45.63,
-   "profit_local": -32.33,
-   "roi": -0.496,
+   "profit_ebay": -45.52,
+   "profit_local": -32.21,
+   "roi": -0.495,
    "market_usd": 46.15,
    "published": "2025-06-06",
-   "plain": "❌ Not worth flipping: −$45.63 (−50%) on eBay · sells for ~$66.21 CAD"
+   "plain": "❌ Not worth flipping: −$45.52 (−50%) on eBay · sells for ~$66.35 CAD"
   },
   {
    "category": "Pokémon",
@@ -5357,14 +5383,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 35.87,
+   "market_cad": 35.94,
    "cost": 68.97,
-   "profit_ebay": -46.37,
-   "profit_local": -36.69,
-   "roi": -0.672,
+   "profit_ebay": -46.31,
+   "profit_local": -36.63,
+   "roi": -0.671,
    "match": "30th Celebration Tech Sticker Collection [Lucario]",
    "confidence": "exact",
-   "low_listed_cad": 32.94
+   "low_listed_cad": 33.01
   },
   {
    "category": "Pokémon",
@@ -5377,14 +5403,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 48.74,
+   "market_cad": 48.84,
    "cost": 80.43,
-   "profit_ebay": -47.77,
-   "profit_local": -36.56,
-   "roi": -0.594,
+   "profit_ebay": -47.69,
+   "profit_local": -36.47,
+   "roi": -0.593,
    "match": "Perfect Order Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 15.78
+   "low_listed_cad": 15.81
   },
   {
    "category": "Pokémon",
@@ -5397,14 +5423,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 76.93,
+   "market_cad": 77.09,
    "cost": 103.47,
-   "profit_ebay": -48.8,
-   "profit_local": -34.23,
-   "roi": -0.472,
+   "profit_ebay": -48.68,
+   "profit_local": -34.09,
+   "roi": -0.47,
    "match": "30th Celebration Figure Collection [Mew]",
    "confidence": "exact",
-   "low_listed_cad": 14.32
+   "low_listed_cad": 14.35
   },
   {
    "category": "Pokémon",
@@ -5417,14 +5443,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 104.37,
+   "market_cad": 104.59,
    "cost": 126.42,
-   "profit_ebay": -50.32,
-   "profit_local": -32.48,
-   "roi": -0.398,
+   "profit_ebay": -50.15,
+   "profit_local": -32.28,
+   "roi": -0.397,
    "match": "30th Celebration Ditto Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 93.27
+   "low_listed_cad": 93.46
   },
   {
    "category": "Pokémon",
@@ -5437,14 +5463,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 104.37,
+   "market_cad": 104.59,
    "cost": 126.42,
-   "profit_ebay": -50.32,
-   "profit_local": -32.48,
-   "roi": -0.398,
+   "profit_ebay": -50.15,
+   "profit_local": -32.28,
+   "roi": -0.397,
    "match": "30th Celebration Ditto Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 93.27
+   "low_listed_cad": 93.46
   },
   {
    "category": "One Piece",
@@ -5459,19 +5485,47 @@
    "buy_grade": "pass",
    "buy_score": 27,
    "buy_reasons": [
-    "✗ Profit: −$52.78 (−18% return) after tax, fees and shipping",
+    "✗ Profit: −$52.28 (−18% return) after tax, fees and shipping",
     "✓ Market price steady (−3% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 37 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -52.78,
-   "profit_local": -10.72,
-   "roi": -0.184,
+   "profit_ebay": -52.28,
+   "profit_local": -10.14,
+   "roi": -0.182,
    "market_usd": 214.26,
    "published": "2023-12-08",
-   "plain": "❌ Not worth flipping: −$52.78 (−18%) on eBay · sells for ~$307.40 CAD"
+   "plain": "❌ Not worth flipping: −$52.28 (−18%) on eBay · sells for ~$308.04 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - ST19 - Smoker Starter Deck",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-st19-smoker-starter-deck",
+   "price": 94.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 33,
+   "buy_reasons": [
+    "✗ Profit: −$52.78 (−48% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−1% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 26 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -52.78,
+   "profit_local": -37.94,
+   "roi": -0.483,
+   "market_usd": 55.05,
+   "published": "2024-10-25",
+   "plain": "❌ Not worth flipping: −$52.78 (−48%) on eBay · sells for ~$79.15 CAD"
   },
   {
    "category": "Pokémon",
@@ -5484,34 +5538,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 85.94,
+   "market_cad": 86.12,
    "cost": 114.92,
-   "profit_ebay": -53.22,
-   "profit_local": -37.57,
-   "roi": -0.463,
+   "profit_ebay": -53.08,
+   "profit_local": -37.41,
+   "roi": -0.462,
    "match": "Perfect Order Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 70.3
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Ascended Heroes Mega EX Tins",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-ex-tins",
-   "price": 79.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 56.28,
-   "cost": 91.97,
-   "profit_ebay": -53.43,
-   "profit_local": -41.31,
-   "roi": -0.581,
-   "match": "Ascended Heroes Tin [Mega Emboar ex] / Ascended Heroes Tin [Mega Feraligatr ex] / Ascended Heroes Tin [Mega Meganium ex]",
-   "confidence": "range",
-   "low_listed_cad": 52.19
+   "low_listed_cad": 70.45
   },
   {
    "category": "Pokémon",
@@ -5524,14 +5558,34 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 85.64,
+   "market_cad": 85.82,
    "cost": 114.92,
-   "profit_ebay": -53.46,
-   "profit_local": -37.84,
-   "roi": -0.465,
+   "profit_ebay": -53.32,
+   "profit_local": -37.68,
+   "roi": -0.464,
    "match": "30th Celebration Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 78.91
+   "low_listed_cad": 79.07
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: Ascended Heroes Mega EX Tins",
+   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
+   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-ex-tins",
+   "price": 79.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "skip",
+   "market_cad": 56.4,
+   "cost": 91.97,
+   "profit_ebay": -53.33,
+   "profit_local": -41.21,
+   "roi": -0.58,
+   "match": "Ascended Heroes Tin [Mega Emboar ex] / Ascended Heroes Tin [Mega Feraligatr ex] / Ascended Heroes Tin [Mega Meganium ex]",
+   "confidence": "range",
+   "low_listed_cad": 52.3
   },
   {
    "category": "Pokémon",
@@ -5544,14 +5598,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 85.64,
+   "market_cad": 85.82,
    "cost": 114.96,
-   "profit_ebay": -53.5,
-   "profit_local": -37.89,
-   "roi": -0.465,
+   "profit_ebay": -53.36,
+   "profit_local": -37.73,
+   "roi": -0.464,
    "match": "30th Celebration Booster Bundle",
    "confidence": "exact",
-   "low_listed_cad": 78.91
+   "low_listed_cad": 79.07
   },
   {
    "category": "One Piece",
@@ -5566,19 +5620,19 @@
    "buy_grade": "pass",
    "buy_score": 25,
    "buy_reasons": [
-    "✗ Profit: −$54.47 (−20% return) after tax, fees and shipping",
+    "✗ Profit: −$54.00 (−20% return) after tax, fees and shipping",
     "• Price trend: tracking started today; the 7-day trend shows up after a week",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 38 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -54.47,
-   "profit_local": -14.94,
-   "roi": -0.2,
+   "profit_ebay": -54.0,
+   "profit_local": -14.4,
+   "roi": -0.198,
    "market_usd": 199.45,
    "published": "2023-11-03",
-   "plain": "❌ Not worth flipping: −$54.47 (−20%) on eBay · sells for ~$286.15 CAD"
+   "plain": "❌ Not worth flipping: −$54.00 (−20%) on eBay · sells for ~$286.75 CAD"
   },
   {
    "category": "Pokémon",
@@ -5591,14 +5645,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 76.93,
+   "market_cad": 77.09,
    "cost": 109.21,
-   "profit_ebay": -54.55,
-   "profit_local": -39.98,
-   "roi": -0.499,
+   "profit_ebay": -54.43,
+   "profit_local": -39.83,
+   "roi": -0.498,
    "match": "30th Celebration Figure Collection [Mew]",
    "confidence": "exact",
-   "low_listed_cad": 14.32
+   "low_listed_cad": 14.35
   },
   {
    "category": "Pokémon",
@@ -5611,14 +5665,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 39.31,
+   "market_cad": 39.39,
    "cost": 80.43,
-   "profit_ebay": -55.13,
-   "profit_local": -45.05,
-   "roi": -0.686,
+   "profit_ebay": -55.07,
+   "profit_local": -44.97,
+   "roi": -0.685,
    "match": "Mega Evolution: Ascended Heroes Tech Sticker Collection - Charmander / Mega Evolution: Ascended Heroes Tech Sticker Collection - Gastly",
    "confidence": "range",
-   "low_listed_cad": 35.22
+   "low_listed_cad": 35.3
   },
   {
    "category": "Pokémon",
@@ -5631,14 +5685,34 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 67.45,
+   "market_cad": 67.59,
    "cost": 103.47,
-   "profit_ebay": -56.21,
-   "profit_local": -42.77,
-   "roi": -0.543,
+   "profit_ebay": -56.1,
+   "profit_local": -42.64,
+   "roi": -0.542,
    "match": "30th Celebration Figure Collection [Mew] / 30th Celebration Figure Collection [Mewtwo]",
    "confidence": "range",
-   "low_listed_cad": 14.32
+   "low_listed_cad": 14.35
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - Scarlet and Violet - Prismatic Evolutions - Binder Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-scarlet-violet-prismatic-evolutions-binder-collection",
+   "price": 149.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "skip",
+   "market_cad": 154.11,
+   "cost": 172.41,
+   "profit_ebay": -57.49,
+   "profit_local": -33.71,
+   "roi": -0.333,
+   "match": "Prismatic Evolutions Binder Collection",
+   "confidence": "exact",
+   "low_listed_cad": 150.79
   },
   {
    "category": "One Piece",
@@ -5653,39 +5727,19 @@
    "buy_grade": "pass",
    "buy_score": 3,
    "buy_reasons": [
-    "✗ Profit: −$57.70 (−39% return) after tax, fees and shipping",
+    "✗ Profit: −$57.50 (−38% return) after tax, fees and shipping",
     "✗ Market price falling: −8% in 7 days",
     "⚠ Lowest TCGplayer listing is 31% under the average sale: sellers are undercutting",
     "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -57.7,
-   "profit_local": -37.47,
-   "roi": -0.386,
+   "profit_ebay": -57.5,
+   "profit_local": -37.24,
+   "roi": -0.385,
    "market_usd": 86.69,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$57.70 (−39%) on eBay · sells for ~$124.37 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - Scarlet and Violet - Prismatic Evolutions - Binder Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-scarlet-violet-prismatic-evolutions-binder-collection",
-   "price": 149.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 153.79,
-   "cost": 172.41,
-   "profit_ebay": -57.74,
-   "profit_local": -34.0,
-   "roi": -0.335,
-   "match": "Prismatic Evolutions Binder Collection",
-   "confidence": "exact",
-   "low_listed_cad": 150.47
+   "plain": "❌ Not worth flipping: −$57.50 (−38%) on eBay · sells for ~$124.63 CAD"
   },
   {
    "category": "One Piece",
@@ -5700,7 +5754,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$60.08 (−17% return) after tax, fees and shipping",
+    "✗ Profit: −$59.48 (−17% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -5708,12 +5762,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -60.08,
-   "profit_local": -10.36,
-   "roi": -0.174,
+   "profit_ebay": -59.48,
+   "profit_local": -9.66,
+   "roi": -0.172,
    "market_usd": 259.06,
    "published": "2025-08-22",
-   "plain": "❌ Not worth flipping: −$60.08 (−17%) on eBay · sells for ~$371.67 CAD"
+   "plain": "❌ Not worth flipping: −$59.48 (−17%) on eBay · sells for ~$372.45 CAD"
   },
   {
    "category": "Pokémon",
@@ -5726,14 +5780,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 194.47,
+   "market_cad": 194.88,
    "cost": 206.94,
-   "profit_ebay": -60.51,
-   "profit_local": -31.92,
-   "roi": -0.292,
+   "profit_ebay": -60.19,
+   "profit_local": -31.55,
+   "roi": -0.291,
    "match": "Prismatic Evolutions Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 160.67
+   "low_listed_cad": 161.01
   },
   {
    "category": "Pokémon",
@@ -5746,14 +5800,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 237.34,
+   "market_cad": 237.84,
    "cost": 241.39,
-   "profit_ebay": -61.48,
-   "profit_local": -27.78,
-   "roi": -0.255,
+   "profit_ebay": -61.1,
+   "profit_local": -27.34,
+   "roi": -0.253,
    "match": "Flowing Fists Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 231.7
+   "low_listed_cad": 232.19
   },
   {
    "category": "Pokémon",
@@ -5766,14 +5820,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 67.45,
+   "market_cad": 67.59,
    "cost": 109.21,
-   "profit_ebay": -61.96,
-   "profit_local": -48.51,
-   "roi": -0.567,
+   "profit_ebay": -61.85,
+   "profit_local": -48.39,
+   "roi": -0.566,
    "match": "30th Celebration Figure Collection [Mew] / 30th Celebration Figure Collection [Mewtwo]",
    "confidence": "range",
-   "low_listed_cad": 14.32
+   "low_listed_cad": 14.35
   },
   {
    "category": "Pokémon",
@@ -5786,14 +5840,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 109.12,
+   "market_cad": 109.35,
    "cost": 143.66,
-   "profit_ebay": -63.86,
-   "profit_local": -45.45,
-   "roi": -0.445,
+   "profit_ebay": -63.69,
+   "profit_local": -45.24,
+   "roi": -0.443,
    "match": "151 Poster Collection",
    "confidence": "exact",
-   "low_listed_cad": 97.47
+   "low_listed_cad": 97.68
   },
   {
    "category": "Pokémon",
@@ -5806,14 +5860,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 64.52,
+   "market_cad": 64.65,
    "cost": 109.21,
-   "profit_ebay": -64.24,
-   "profit_local": -51.15,
-   "roi": -0.588,
+   "profit_ebay": -64.14,
+   "profit_local": -51.03,
+   "roi": -0.587,
    "match": "Ascended Heroes Mega Feraligatr ex Box",
    "confidence": "exact",
-   "low_listed_cad": 50.2
+   "low_listed_cad": 50.31
   },
   {
    "category": "Pokémon",
@@ -5826,14 +5880,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 63.73,
+   "market_cad": 63.86,
    "cost": 109.21,
-   "profit_ebay": -64.86,
-   "profit_local": -51.86,
-   "roi": -0.594,
+   "profit_ebay": -64.75,
+   "profit_local": -51.74,
+   "roi": -0.593,
    "match": "Ascended Heroes Mega Meganium ex Box",
    "confidence": "exact",
-   "low_listed_cad": 52.57
+   "low_listed_cad": 52.68
   },
   {
    "category": "Pokémon",
@@ -5846,14 +5900,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 173.13,
+   "market_cad": 173.49,
    "cost": 195.4,
-   "profit_ebay": -65.63,
-   "profit_local": -39.59,
-   "roi": -0.336,
+   "profit_ebay": -65.35,
+   "profit_local": -39.26,
+   "roi": -0.334,
    "match": "30th Celebration Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 107.6
+   "low_listed_cad": 107.83
   },
   {
    "category": "Pokémon",
@@ -5866,14 +5920,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 61.72,
+   "market_cad": 61.85,
    "cost": 109.21,
-   "profit_ebay": -66.43,
-   "profit_local": -53.67,
-   "roi": -0.608,
+   "profit_ebay": -66.33,
+   "profit_local": -53.55,
+   "roi": -0.607,
    "match": "Ascended Heroes Mega Emboar ex Box",
    "confidence": "exact",
-   "low_listed_cad": 57.37
+   "low_listed_cad": 57.49
   },
   {
    "category": "Pokémon",
@@ -5886,14 +5940,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 242.72,
+   "market_cad": 243.23,
    "cost": 252.89,
-   "profit_ebay": -68.78,
-   "profit_local": -34.44,
-   "roi": -0.272,
+   "profit_ebay": -68.39,
+   "profit_local": -33.98,
+   "roi": -0.27,
    "match": "Perfect Order Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 237.87
+   "low_listed_cad": 238.37
   },
   {
    "category": "Pokémon",
@@ -5906,14 +5960,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 90.44,
+   "market_cad": 90.63,
    "cost": 137.96,
-   "profit_ebay": -72.74,
-   "profit_local": -56.56,
-   "roi": -0.527,
+   "profit_ebay": -72.6,
+   "profit_local": -56.39,
+   "roi": -0.526,
    "match": "Delta Reign Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 78.19
+   "low_listed_cad": 78.35
   },
   {
    "category": "Pokémon",
@@ -5926,14 +5980,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 104.37,
+   "market_cad": 104.59,
    "cost": 149.46,
-   "profit_ebay": -73.37,
-   "profit_local": -55.52,
-   "roi": -0.491,
+   "profit_ebay": -73.2,
+   "profit_local": -55.32,
+   "roi": -0.49,
    "match": "30th Celebration Ditto Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 93.27
+   "low_listed_cad": 93.46
   },
   {
    "category": "Pokémon",
@@ -5946,14 +6000,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 112.18,
+   "market_cad": 112.41,
    "cost": 160.91,
-   "profit_ebay": -78.72,
-   "profit_local": -59.95,
-   "roi": -0.489,
+   "profit_ebay": -78.54,
+   "profit_local": -59.74,
+   "roi": -0.488,
    "match": "Prismatic Evolutions Accessory Pouch Special Collection",
    "confidence": "exact",
-   "low_listed_cad": 71.72
+   "low_listed_cad": 71.87
   },
   {
    "category": "Pokémon",
@@ -5966,14 +6020,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 243.71,
+   "market_cad": 244.22,
    "cost": 264.39,
-   "profit_ebay": -79.51,
-   "profit_local": -45.04,
-   "roi": -0.301,
+   "profit_ebay": -79.11,
+   "profit_local": -44.59,
+   "roi": -0.299,
    "match": "Delta Reign Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 233.35
+   "low_listed_cad": 233.84
   },
   {
    "category": "Pokémon",
@@ -5986,14 +6040,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 243.71,
+   "market_cad": 244.22,
    "cost": 264.39,
-   "profit_ebay": -79.51,
-   "profit_local": -45.04,
-   "roi": -0.301,
+   "profit_ebay": -79.11,
+   "profit_local": -44.59,
+   "roi": -0.299,
    "match": "Delta Reign Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 233.35
+   "low_listed_cad": 233.84
   },
   {
    "category": "Pokémon",
@@ -6006,14 +6060,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 194.47,
+   "market_cad": 194.88,
    "cost": 229.89,
-   "profit_ebay": -83.46,
-   "profit_local": -54.87,
-   "roi": -0.363,
+   "profit_ebay": -83.14,
+   "profit_local": -54.5,
+   "roi": -0.362,
    "match": "Prismatic Evolutions Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 160.67
+   "low_listed_cad": 161.01
   },
   {
    "category": "Pokémon",
@@ -6026,14 +6080,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 90.44,
+   "market_cad": 90.63,
    "cost": 149.46,
-   "profit_ebay": -84.24,
-   "profit_local": -68.06,
-   "roi": -0.564,
+   "profit_ebay": -84.09,
+   "profit_local": -67.89,
+   "roi": -0.563,
    "match": "Delta Reign Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 78.19
+   "low_listed_cad": 78.35
   },
   {
    "category": "Pokémon",
@@ -6046,14 +6100,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 243.71,
+   "market_cad": 244.22,
    "cost": 275.93,
-   "profit_ebay": -91.05,
-   "profit_local": -56.59,
-   "roi": -0.33,
+   "profit_ebay": -90.65,
+   "profit_local": -56.13,
+   "roi": -0.329,
    "match": "Delta Reign Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 233.35
+   "low_listed_cad": 233.84
   },
   {
    "category": "One Piece",
@@ -6068,19 +6122,19 @@
    "buy_grade": "pass",
    "buy_score": 27,
    "buy_reasons": [
-    "✗ Profit: −$93.34 (−27% return) after tax, fees and shipping",
+    "✗ Profit: −$92.80 (−27% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $399.95)",
     "✓ Market price steady (+1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -93.34,
-   "profit_local": -48.7,
-   "roi": -0.271,
+   "profit_ebay": -92.8,
+   "profit_local": -48.08,
+   "roi": -0.269,
    "market_usd": 229.37,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$93.34 (−27%) on eBay · sells for ~$329.08 CAD"
+   "plain": "❌ Not worth flipping: −$92.80 (−27%) on eBay · sells for ~$329.77 CAD"
   },
   {
    "category": "One Piece",
@@ -6095,19 +6149,19 @@
    "buy_grade": "pass",
    "buy_score": 13,
    "buy_reasons": [
-    "✗ Profit: −$93.56 (−33% return) after tax, fees and shipping",
+    "✗ Profit: −$93.15 (−32% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $259.95)",
     "✗ Market price falling: −8% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -93.56,
-   "profit_local": -57.73,
-   "roi": -0.326,
+   "profit_ebay": -93.15,
+   "profit_local": -57.25,
+   "roi": -0.324,
    "market_usd": 177.85,
    "published": "2026-10-30",
-   "plain": "❌ Not worth flipping: −$93.56 (−33%) on eBay · sells for ~$255.16 CAD"
+   "plain": "❌ Not worth flipping: −$93.15 (−32%) on eBay · sells for ~$255.69 CAD"
   },
   {
    "category": "Pokémon",
@@ -6120,14 +6174,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 193.2,
+   "market_cad": 193.6,
    "cost": 241.39,
-   "profit_ebay": -95.95,
-   "profit_local": -67.51,
-   "roi": -0.397,
+   "profit_ebay": -95.64,
+   "profit_local": -67.15,
+   "roi": -0.396,
    "match": "Ascended Heroes Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 164.96
+   "low_listed_cad": 165.31
   },
   {
    "category": "Pokémon",
@@ -6140,14 +6194,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 243.71,
+   "market_cad": 244.22,
    "cost": 287.43,
-   "profit_ebay": -102.55,
-   "profit_local": -68.08,
-   "roi": -0.357,
+   "profit_ebay": -102.15,
+   "profit_local": -67.63,
+   "roi": -0.355,
    "match": "Delta Reign Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 233.35
+   "low_listed_cad": 233.84
   },
   {
    "category": "Pokémon",
@@ -6160,14 +6214,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 242.72,
+   "market_cad": 243.23,
    "cost": 287.38,
-   "profit_ebay": -103.27,
-   "profit_local": -68.93,
-   "roi": -0.359,
+   "profit_ebay": -102.88,
+   "profit_local": -68.47,
+   "roi": -0.358,
    "match": "Perfect Order Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 237.87
+   "low_listed_cad": 238.37
   },
   {
    "category": "Pokémon",
@@ -6180,14 +6234,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 461.33,
+   "market_cad": 462.29,
    "cost": 459.84,
-   "profit_ebay": -105.06,
-   "profit_local": -44.65,
-   "roi": -0.228,
+   "profit_ebay": -104.31,
+   "profit_local": -43.78,
+   "roi": -0.227,
    "match": "30th Celebration Ultra-Premium Collection Set [Day & Night] / 30th Celebration Ultra-Premium Collection [Day] / 30th Celebration Ultra-Premium Collection [Night]",
    "confidence": "range",
-   "low_listed_cad": 400.28
+   "low_listed_cad": 401.12
   },
   {
    "category": "One Piece",
@@ -6202,19 +6256,19 @@
    "buy_grade": "pass",
    "buy_score": 0,
    "buy_reasons": [
-    "✗ Profit: −$105.06 (−35% return) after tax, fees and shipping",
+    "✗ Profit: −$104.64 (−35% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($249.95)",
     "✗ Market price falling: −8% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -105.06,
-   "profit_local": -69.23,
-   "roi": -0.352,
+   "profit_ebay": -104.64,
+   "profit_local": -68.75,
+   "roi": -0.35,
    "market_usd": 177.85,
    "published": "2026-10-30",
-   "plain": "❌ Not worth flipping: −$105.06 (−35%) on eBay · sells for ~$255.16 CAD"
+   "plain": "❌ Not worth flipping: −$104.64 (−35%) on eBay · sells for ~$255.69 CAD"
   },
   {
    "category": "One Piece",
@@ -6229,19 +6283,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$106.15 (−34% return) after tax, fees and shipping",
+    "✗ Profit: −$105.71 (−34% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 15% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -106.15,
-   "profit_local": -68.73,
-   "roi": -0.342,
+   "profit_ebay": -105.71,
+   "profit_local": -68.23,
+   "roi": -0.341,
    "market_usd": 187.14,
    "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$106.15 (−34%) on eBay · sells for ~$268.49 CAD"
+   "plain": "❌ Not worth flipping: −$105.71 (−34%) on eBay · sells for ~$269.05 CAD"
   },
   {
    "category": "Pokémon",
@@ -6254,14 +6308,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 238.78,
+   "market_cad": 239.28,
    "cost": 287.38,
-   "profit_ebay": -106.35,
-   "profit_local": -72.48,
-   "roi": -0.37,
+   "profit_ebay": -105.96,
+   "profit_local": -72.03,
+   "roi": -0.369,
    "match": "30th Celebration Mini Tin Display",
    "confidence": "exact",
-   "low_listed_cad": 243.55
+   "low_listed_cad": 244.06
   },
   {
    "category": "Pokémon",
@@ -6274,14 +6328,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 237.34,
+   "market_cad": 237.84,
    "cost": 287.43,
-   "profit_ebay": -107.52,
-   "profit_local": -73.82,
-   "roi": -0.374,
+   "profit_ebay": -107.13,
+   "profit_local": -73.37,
+   "roi": -0.373,
    "match": "Flowing Fists Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 231.7
+   "low_listed_cad": 232.19
   },
   {
    "category": "Pokémon",
@@ -6294,14 +6348,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 365.85,
+   "market_cad": 366.61,
    "cost": 390.9,
-   "profit_ebay": -110.67,
-   "profit_local": -61.64,
-   "roi": -0.283,
+   "profit_ebay": -110.07,
+   "profit_local": -60.95,
+   "roi": -0.282,
    "match": "Prismatic Evolutions Super-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 332.84
+   "low_listed_cad": 333.53
   },
   {
    "category": "Pokémon",
@@ -6314,14 +6368,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 163.94,
+   "market_cad": 164.29,
    "cost": 241.39,
-   "profit_ebay": -118.79,
-   "profit_local": -93.84,
-   "roi": -0.492,
+   "profit_ebay": -118.52,
+   "profit_local": -93.53,
+   "roi": -0.491,
    "match": "Premium Poster Collection: Mega Gardevoir / Premium Poster Collection: Mega Lucario",
    "confidence": "range",
-   "low_listed_cad": 154.95
+   "low_listed_cad": 155.27
   },
   {
    "category": "Pokémon",
@@ -6334,14 +6388,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 365.85,
+   "market_cad": 366.61,
    "cost": 402.4,
-   "profit_ebay": -122.16,
-   "profit_local": -73.14,
-   "roi": -0.304,
+   "profit_ebay": -121.57,
+   "profit_local": -72.45,
+   "roi": -0.302,
    "match": "Prismatic Evolutions Super-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 332.84
+   "low_listed_cad": 333.53
   },
   {
    "category": "One Piece",
@@ -6356,7 +6410,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$131.80 (−23% return) after tax, fees and shipping",
+    "✗ Profit: −$130.86 (−23% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $599.95)",
     "✓ Market price steady (+2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6364,12 +6418,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -131.8,
-   "profit_local": -57.91,
-   "roi": -0.229,
+   "profit_ebay": -130.86,
+   "profit_local": -56.83,
+   "roi": -0.228,
    "market_usd": 400.32,
    "published": "2025-11-07",
-   "plain": "❌ Not worth flipping: −$131.80 (−23%) on eBay · sells for ~$574.34 CAD"
+   "plain": "❌ Not worth flipping: −$130.86 (−23%) on eBay · sells for ~$575.54 CAD"
   },
   {
    "category": "Pokémon",
@@ -6382,14 +6436,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 85.94,
+   "market_cad": 86.12,
    "cost": 195.4,
-   "profit_ebay": -133.7,
-   "profit_local": -118.06,
+   "profit_ebay": -133.56,
+   "profit_local": -117.89,
    "roi": -0.684,
    "match": "Perfect Order Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 70.3
+   "low_listed_cad": 70.45
   },
   {
    "category": "Pokémon",
@@ -6402,14 +6456,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 497.24,
+   "market_cad": 498.28,
    "cost": 517.38,
-   "profit_ebay": -134.56,
-   "profit_local": -69.86,
-   "roi": -0.26,
+   "profit_ebay": -133.75,
+   "profit_local": -68.93,
+   "roi": -0.259,
    "match": "30th Celebration Ultra-Premium Collection [Night]",
    "confidence": "exact",
-   "low_listed_cad": 451.93
+   "low_listed_cad": 452.88
   },
   {
    "category": "One Piece",
@@ -6424,7 +6478,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$137.89 (−34% return) after tax, fees and shipping",
+    "✗ Profit: −$137.33 (−34% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $369.95)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6432,12 +6486,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -137.89,
-   "profit_local": -91.27,
-   "roi": -0.343,
+   "profit_ebay": -137.33,
+   "profit_local": -90.62,
+   "roi": -0.341,
    "market_usd": 240.92,
    "published": "2025-03-21",
-   "plain": "❌ Not worth flipping: −$137.89 (−34%) on eBay · sells for ~$345.65 CAD"
+   "plain": "❌ Not worth flipping: −$137.33 (−34%) on eBay · sells for ~$346.37 CAD"
   },
   {
    "category": "One Piece",
@@ -6452,7 +6506,7 @@
    "buy_grade": "pass",
    "buy_score": 5,
    "buy_reasons": [
-    "✗ Profit: −$138.40 (−45% return) after tax, fees and shipping",
+    "✗ Profit: −$138.03 (−44% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −14% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6460,12 +6514,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -138.4,
-   "profit_local": -105.91,
-   "roi": -0.446,
+   "profit_ebay": -138.03,
+   "profit_local": -105.48,
+   "roi": -0.445,
    "market_usd": 158.35,
    "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$138.40 (−45%) on eBay · sells for ~$227.18 CAD"
+   "plain": "❌ Not worth flipping: −$138.03 (−44%) on eBay · sells for ~$227.66 CAD"
   },
   {
    "category": "Pokémon",
@@ -6478,14 +6532,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 461.33,
+   "market_cad": 462.29,
    "cost": 494.38,
-   "profit_ebay": -139.6,
-   "profit_local": -79.19,
-   "roi": -0.282,
+   "profit_ebay": -138.85,
+   "profit_local": -78.32,
+   "roi": -0.281,
    "match": "30th Celebration Ultra-Premium Collection [Day]",
    "confidence": "exact",
-   "low_listed_cad": 400.28
+   "low_listed_cad": 401.12
   },
   {
    "category": "Pokémon",
@@ -6498,14 +6552,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 365.85,
+   "market_cad": 366.61,
    "cost": 425.35,
-   "profit_ebay": -145.11,
-   "profit_local": -96.09,
-   "roi": -0.341,
+   "profit_ebay": -144.52,
+   "profit_local": -95.4,
+   "roi": -0.34,
    "match": "Prismatic Evolutions Super-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 332.84
+   "low_listed_cad": 333.53
   },
   {
    "category": "Pokémon",
@@ -6518,34 +6572,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 243.71,
+   "market_cad": 244.22,
    "cost": 333.42,
-   "profit_ebay": -148.54,
-   "profit_local": -114.07,
-   "roi": -0.446,
+   "profit_ebay": -148.14,
+   "profit_local": -113.62,
+   "roi": -0.444,
    "match": "Delta Reign Booster Box",
    "confidence": "exact",
-   "low_listed_cad": 233.35
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon TCG - Perfect Order - Booster Display (MAX 1 PER CUSTOMER)",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/pokemon-tcg-perfect-order-booster-display-max-1-per-customer-preorder-wave-1-march-27-2026",
-   "price": 299.99,
-   "limit": "Limit 1 per customer",
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 242.72,
-   "cost": 344.91,
-   "profit_ebay": -160.81,
-   "profit_local": -126.46,
-   "roi": -0.466,
-   "match": "Perfect Order Booster Box",
-   "confidence": "exact",
-   "low_listed_cad": 237.87
+   "low_listed_cad": 233.84
   },
   {
    "category": "One Piece",
@@ -6560,7 +6594,7 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$160.89 (−38% return) after tax, fees and shipping",
+    "✗ Profit: −$160.32 (−38% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($349.95)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6568,12 +6602,32 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -160.89,
-   "profit_local": -114.27,
-   "roi": -0.378,
+   "profit_ebay": -160.32,
+   "profit_local": -113.62,
+   "roi": -0.377,
    "market_usd": 240.92,
    "published": "2025-03-21",
-   "plain": "❌ Not worth flipping: −$160.89 (−38%) on eBay · sells for ~$345.65 CAD"
+   "plain": "❌ Not worth flipping: −$160.32 (−38%) on eBay · sells for ~$346.37 CAD"
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon TCG - Perfect Order - Booster Display (MAX 1 PER CUSTOMER)",
+   "store": "Card Brawlers (Montreal, 514-495-7758)",
+   "url": "https://cardbrawlers.com/products/pokemon-tcg-perfect-order-booster-display-max-1-per-customer-preorder-wave-1-march-27-2026",
+   "price": 299.99,
+   "limit": "Limit 1 per customer",
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "skip",
+   "market_cad": 243.23,
+   "cost": 344.91,
+   "profit_ebay": -160.41,
+   "profit_local": -126.01,
+   "roi": -0.465,
+   "match": "Perfect Order Booster Box",
+   "confidence": "exact",
+   "low_listed_cad": 238.37
   },
   {
    "category": "Pokémon",
@@ -6586,14 +6640,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 461.33,
+   "market_cad": 462.29,
    "cost": 517.33,
-   "profit_ebay": -162.55,
-   "profit_local": -102.14,
-   "roi": -0.314,
+   "profit_ebay": -161.8,
+   "profit_local": -101.27,
+   "roi": -0.313,
    "match": "30th Celebration Ultra-Premium Collection [Day]",
    "confidence": "exact",
-   "low_listed_cad": 400.28
+   "low_listed_cad": 401.12
   },
   {
    "category": "Pokémon",
@@ -6606,14 +6660,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 461.33,
+   "market_cad": 462.29,
    "cost": 517.38,
-   "profit_ebay": -162.59,
-   "profit_local": -102.18,
-   "roi": -0.314,
+   "profit_ebay": -161.84,
+   "profit_local": -101.31,
+   "roi": -0.313,
    "match": "30th Celebration Ultra-Premium Collection [Day]",
    "confidence": "exact",
-   "low_listed_cad": 400.28
+   "low_listed_cad": 401.12
   },
   {
    "category": "One Piece",
@@ -6628,7 +6682,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$183.30 (−25% return) after tax, fees and shipping",
+    "✗ Profit: −$182.13 (−25% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6636,12 +6690,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -183.3,
-   "profit_local": -92.69,
-   "roi": -0.249,
+   "profit_ebay": -182.13,
+   "profit_local": -91.34,
+   "roi": -0.248,
    "market_usd": 498.05,
    "published": "2025-06-06",
-   "plain": "❌ Not worth flipping: −$183.30 (−25%) on eBay · sells for ~$714.55 CAD"
+   "plain": "❌ Not worth flipping: −$182.13 (−25%) on eBay · sells for ~$716.05 CAD"
   },
   {
    "category": "Pokémon",
@@ -6654,14 +6708,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 497.24,
+   "market_cad": 498.28,
    "cost": 574.82,
-   "profit_ebay": -192.0,
-   "profit_local": -127.3,
-   "roi": -0.334,
+   "profit_ebay": -191.19,
+   "profit_local": -126.37,
+   "roi": -0.333,
    "match": "30th Celebration Ultra-Premium Collection [Night]",
    "confidence": "exact",
-   "low_listed_cad": 451.93
+   "low_listed_cad": 452.88
   },
   {
    "category": "Pokémon",
@@ -6674,14 +6728,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 497.24,
+   "market_cad": 498.28,
    "cost": 574.86,
-   "profit_ebay": -192.04,
-   "profit_local": -127.35,
-   "roi": -0.334,
+   "profit_ebay": -191.23,
+   "profit_local": -126.41,
+   "roi": -0.333,
    "match": "30th Celebration Ultra-Premium Collection [Night]",
    "confidence": "exact",
-   "low_listed_cad": 451.93
+   "low_listed_cad": 452.88
   },
   {
    "category": "One Piece",
@@ -6696,19 +6750,19 @@
    "buy_grade": "pass",
    "buy_score": 9,
    "buy_reasons": [
-    "✗ Profit: −$208.32 (−45% return) after tax, fees and shipping",
+    "✗ Profit: −$207.78 (−45% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($299.95)",
     "✓ Market price steady (+1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -208.32,
-   "profit_local": -163.67,
-   "roi": -0.453,
+   "profit_ebay": -207.78,
+   "profit_local": -163.05,
+   "roi": -0.452,
    "market_usd": 229.37,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$208.32 (−45%) on eBay · sells for ~$329.08 CAD"
+   "plain": "❌ Not worth flipping: −$207.78 (−45%) on eBay · sells for ~$329.77 CAD"
   },
   {
    "category": "One Piece",
@@ -6723,19 +6777,19 @@
    "buy_grade": "pass",
    "buy_score": 13,
    "buy_reasons": [
-    "✗ Profit: −$227.02 (−49% return) after tax, fees and shipping",
+    "✗ Profit: −$226.52 (−49% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −16% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -227.02,
-   "profit_local": -185.24,
-   "roi": -0.494,
+   "profit_ebay": -226.52,
+   "profit_local": -184.66,
+   "roi": -0.493,
    "market_usd": 212.67,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$227.02 (−49%) on eBay · sells for ~$305.12 CAD"
+   "plain": "❌ Not worth flipping: −$226.52 (−49%) on eBay · sells for ~$305.76 CAD"
   },
   {
    "category": "One Piece",
@@ -6750,7 +6804,7 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$246.78 (−36% return) after tax, fees and shipping",
+    "✗ Profit: −$245.84 (−36% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($499.95)",
     "✓ Market price steady (+2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6758,12 +6812,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -246.78,
-   "profit_local": -172.89,
-   "roi": -0.358,
+   "profit_ebay": -245.84,
+   "profit_local": -171.81,
+   "roi": -0.356,
    "market_usd": 400.32,
    "published": "2025-11-07",
-   "plain": "❌ Not worth flipping: −$246.78 (−36%) on eBay · sells for ~$574.34 CAD"
+   "plain": "❌ Not worth flipping: −$245.84 (−36%) on eBay · sells for ~$575.54 CAD"
   },
   {
    "category": "Pokémon",
@@ -6776,14 +6830,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 696.33,
+   "market_cad": 697.79,
    "cost": 804.77,
-   "profit_ebay": -266.51,
-   "profit_local": -178.07,
-   "roi": -0.331,
+   "profit_ebay": -265.37,
+   "profit_local": -176.76,
+   "roi": -0.33,
    "match": "151 Elite Trainer Box",
    "confidence": "exact",
-   "low_listed_cad": 692.96
+   "low_listed_cad": 694.41
   },
   {
    "category": "Pokémon",
@@ -6796,14 +6850,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 439.12,
+   "market_cad": 440.04,
    "cost": 609.31,
-   "profit_ebay": -271.87,
-   "profit_local": -214.1,
-   "roi": -0.446,
+   "profit_ebay": -271.15,
+   "profit_local": -213.28,
+   "roi": -0.445,
    "match": "Blooming Waters Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 261.09
+   "low_listed_cad": 261.63
   },
   {
    "category": "Pokémon",
@@ -6816,14 +6870,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 461.33,
+   "market_cad": 462.29,
    "cost": 632.35,
-   "profit_ebay": -277.57,
-   "profit_local": -217.16,
-   "roi": -0.439,
+   "profit_ebay": -276.82,
+   "profit_local": -216.29,
+   "roi": -0.438,
    "match": "30th Celebration Ultra-Premium Collection Set [Day & Night] / 30th Celebration Ultra-Premium Collection [Day] / 30th Celebration Ultra-Premium Collection [Night]",
    "confidence": "range",
-   "low_listed_cad": 400.28
+   "low_listed_cad": 401.12
   },
   {
    "category": "One Piece",
@@ -6838,7 +6892,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$336.53 (−39% return) after tax, fees and shipping",
+    "✗ Profit: −$335.42 (−39% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6846,12 +6900,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -336.53,
-   "profit_local": -250.0,
-   "roi": -0.39,
+   "profit_ebay": -335.42,
+   "profit_local": -248.72,
+   "roi": -0.389,
    "market_usd": 474.2,
    "published": "2023-09-22",
-   "plain": "❌ Not worth flipping: −$336.53 (−39%) on eBay · sells for ~$680.33 CAD"
+   "plain": "❌ Not worth flipping: −$335.42 (−39%) on eBay · sells for ~$681.76 CAD"
   },
   {
    "category": "One Piece",
@@ -6866,7 +6920,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$337.16 (−35% return) after tax, fees and shipping",
+    "✗ Profit: −$335.81 (−34% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $849.95)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6874,12 +6928,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -337.16,
-   "profit_local": -233.17,
-   "roi": -0.345,
+   "profit_ebay": -335.81,
+   "profit_local": -231.62,
+   "roi": -0.344,
    "market_usd": 576.24,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$337.16 (−35%) on eBay · sells for ~$826.73 CAD"
+   "plain": "❌ Not worth flipping: −$335.81 (−34%) on eBay · sells for ~$828.46 CAD"
   },
   {
    "category": "One Piece",
@@ -6894,7 +6948,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$337.16 (−35% return) after tax, fees and shipping",
+    "✗ Profit: −$335.81 (−34% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $849.95)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6902,12 +6956,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -337.16,
-   "profit_local": -233.17,
-   "roi": -0.345,
+   "profit_ebay": -335.81,
+   "profit_local": -231.62,
+   "roi": -0.344,
    "market_usd": 576.24,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$337.16 (−35%) on eBay · sells for ~$826.73 CAD"
+   "plain": "❌ Not worth flipping: −$335.81 (−34%) on eBay · sells for ~$828.46 CAD"
   },
   {
    "category": "One Piece",
@@ -6922,7 +6976,7 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$344.99 (−40% return) after tax, fees and shipping",
+    "✗ Profit: −$343.89 (−40% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−3% in 7 days)",
     "⚠ Lowest TCGplayer listing is 10% under the average sale: sellers are undercutting",
@@ -6930,12 +6984,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -344.99,
-   "profit_local": -259.75,
-   "roi": -0.4,
+   "profit_ebay": -343.89,
+   "profit_local": -258.49,
+   "roi": -0.399,
    "market_usd": 466.65,
    "published": "2023-06-30",
-   "plain": "❌ Not worth flipping: −$344.99 (−40%) on eBay · sells for ~$669.50 CAD"
+   "plain": "❌ Not worth flipping: −$343.89 (−40%) on eBay · sells for ~$670.90 CAD"
   },
   {
    "category": "One Piece",
@@ -6950,7 +7004,7 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$440.26 (−45% return) after tax, fees and shipping",
+    "✗ Profit: −$439.12 (−45% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
@@ -6958,12 +7012,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -440.26,
-   "profit_local": -351.32,
-   "roi": -0.448,
+   "profit_ebay": -439.12,
+   "profit_local": -350.0,
+   "roi": -0.447,
    "market_usd": 488.34,
    "published": "2023-03-10",
-   "plain": "❌ Not worth flipping: −$440.26 (−45%) on eBay · sells for ~$700.62 CAD"
+   "plain": "❌ Not worth flipping: −$439.12 (−45%) on eBay · sells for ~$702.09 CAD"
   },
   {
    "category": "Pokémon",
@@ -6976,14 +7030,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 1150.99,
+   "market_cad": 1153.39,
    "cost": 1379.64,
-   "profit_ebay": -486.41,
-   "profit_local": -343.75,
-   "roi": -0.353,
+   "profit_ebay": -484.53,
+   "profit_local": -341.59,
+   "roi": -0.351,
    "match": "151 Ultra-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 1133.41
+   "low_listed_cad": 1135.78
   },
   {
    "category": "Pokémon",
@@ -6996,14 +7050,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 1150.99,
+   "market_cad": 1153.39,
    "cost": 1494.62,
-   "profit_ebay": -601.38,
-   "profit_local": -458.73,
-   "roi": -0.402,
+   "profit_ebay": -599.5,
+   "profit_local": -456.56,
+   "roi": -0.401,
    "match": "151 Ultra-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 1133.41
+   "low_listed_cad": 1135.78
   },
   {
    "category": "Pokémon",
@@ -7016,14 +7070,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 1396.21,
+   "market_cad": 1399.13,
    "cost": 1724.57,
-   "profit_ebay": -639.88,
-   "profit_local": -467.98,
-   "roi": -0.371,
+   "profit_ebay": -637.6,
+   "profit_local": -465.35,
+   "roi": -0.37,
    "match": "Celebrations Ultra-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 1578.17
+   "low_listed_cad": 1581.47
   },
   {
    "category": "One Piece",
@@ -7038,19 +7092,19 @@
    "buy_grade": "pass",
    "buy_score": 27,
    "buy_reasons": [
-    "✗ Profit: −$728.30 (−18% return) after tax, fees and shipping",
+    "✗ Profit: −$721.39 (−18% return) after tax, fees and shipping",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 16 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -728.3,
-   "profit_local": -218.68,
-   "roi": -0.181,
+   "profit_ebay": -721.39,
+   "profit_local": -210.73,
+   "roi": -0.179,
    "market_usd": 2947.1,
    "published": "2025-08-22",
-   "plain": "❌ Not worth flipping: −$728.30 (−18%) on eBay · sells for ~$4,228.20 CAD"
+   "plain": "❌ Not worth flipping: −$721.39 (−18%) on eBay · sells for ~$4,237.05 CAD"
   },
   {
    "category": "One Piece",
@@ -7065,18 +7119,18 @@
    "buy_grade": "pass",
    "buy_score": 11,
    "buy_reasons": [
-    "✗ Profit: −$809.71 (−20% return) after tax, fees and shipping",
+    "✗ Profit: −$802.98 (−20% return) after tax, fees and shipping",
     "✓ Market price steady (+0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -809.71,
-   "profit_local": -312.53,
-   "roi": -0.201,
+   "profit_ebay": -802.98,
+   "profit_local": -304.77,
+   "roi": -0.2,
    "market_usd": 2874.42,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$809.71 (−20%) on eBay · sells for ~$4,123.93 CAD"
+   "plain": "❌ Not worth flipping: −$802.98 (−20%) on eBay · sells for ~$4,132.55 CAD"
   },
   {
    "category": "Pokémon",
@@ -7089,14 +7143,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 1396.21,
+   "market_cad": 1399.13,
    "cost": 2069.54,
-   "profit_ebay": -984.85,
-   "profit_local": -812.95,
-   "roi": -0.476,
+   "profit_ebay": -982.57,
+   "profit_local": -810.32,
+   "roi": -0.475,
    "match": "Celebrations Ultra-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 1578.17
+   "low_listed_cad": 1581.47
   },
   {
    "category": "Pokémon",
@@ -7109,14 +7163,14 @@
    "status": "ok",
    "note": null,
    "verdict": "skip",
-   "market_cad": 1396.21,
+   "market_cad": 1399.13,
    "cost": 2228.2,
-   "profit_ebay": -1143.52,
-   "profit_local": -971.62,
-   "roi": -0.513,
+   "profit_ebay": -1141.24,
+   "profit_local": -968.99,
+   "roi": -0.512,
    "match": "Celebrations Ultra-Premium Collection",
    "confidence": "exact",
-   "low_listed_cad": 1578.17
+   "low_listed_cad": 1581.47
   },
   {
    "category": "Retiring LEGO",
