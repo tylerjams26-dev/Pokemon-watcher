@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-23 20:10 UTC",
+ "scanned_at": "2026-12-23 21:09 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 354,
+   "checked": 368,
    "matched": 73,
    "in_stock": 13,
    "errors": [],
@@ -11,15 +11,15 @@
   },
   {
    "name": "Face to Face Games (Montreal store + online)",
-   "checked": 466,
-   "matched": 103,
-   "in_stock": 23,
+   "checked": 465,
+   "matched": 101,
+   "in_stock": 24,
    "errors": [],
    "ok": 15
   },
   {
    "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "checked": 140,
+   "checked": 134,
    "matched": 55,
    "in_stock": 29,
    "errors": [],
@@ -27,17 +27,17 @@
   },
   {
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 622,
+   "checked": 621,
    "matched": 92,
-   "in_stock": 63,
+   "in_stock": 62,
    "errors": [],
    "ok": 15
   },
   {
    "name": "401 Games (online, ships to Montreal)",
-   "checked": 118,
-   "matched": 61,
-   "in_stock": 45,
+   "checked": 116,
+   "matched": 60,
+   "in_stock": 44,
    "errors": [],
    "ok": 13
   },
@@ -75,11 +75,11 @@
   },
   {
    "name": "One Piece @ 401 Games (online, ships to Montreal)",
-   "checked": 120,
-   "matched": 44,
-   "in_stock": 32,
+   "checked": 121,
+   "matched": 48,
+   "in_stock": 36,
    "errors": [],
-   "ok": 13
+   "ok": 14
   },
   {
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -115,6 +115,34 @@
   }
  ],
  "items": [
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy",
+   "price": 119.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "optimal",
+   "buy_score": 76,
+   "buy_reasons": [
+    "✓ Profit: +$36.39 (+26% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−3% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
+    "✓ Set is 26 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "worth",
+   "profit_ebay": 36.39,
+   "profit_local": 69.24,
+   "roi": 0.264,
+   "market_usd": 160.43,
+   "published": "2024-10-25",
+   "plain": "✅ Worth it: +$36.39 (+26%) on eBay · sells for ~$230.17 CAD"
+  },
   {
    "category": "One Piece",
    "title": "One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box",
@@ -339,7 +367,7 @@
    "buy_score": 60,
    "buy_reasons": [
     "⚠ Profit: −$52.11 (−11% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $529.95)",
+    "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 33 months old: supply is drying up",
@@ -381,6 +409,17 @@
    "store": "Face to Face Games (Montreal store + online)",
    "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box-french",
    "price": 209.99,
+   "limit": null,
+   "preorder": false,
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Tin - Day - French",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-tin-day-french",
+   "price": 49.99,
    "limit": null,
    "preorder": false,
    "status": "skip",
@@ -934,57 +973,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - The Best Vol.2 - Premium Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-prb02-premium-booster",
-   "price": 399.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
@@ -1002,10 +990,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - The Best Vol.2 - Premium Booster Pack",
+   "title": "One Piece Card Game - The Best Vol.2 - Premium Booster Box",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-the-best-vol-2-premium-booster-pack",
-   "price": 22.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-prb02-premium-booster",
+   "price": 399.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1053,10 +1041,44 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece Card Game - The Best Vol.2 - Premium Booster Pack",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-the-best-vol-2-premium-booster-pack",
+   "price": 22.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece Card Game -  Premium Card Collection Card Fest",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-cardfest",
    "price": 164.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Premium Card Collection - Best Selection Vol 1",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-best-selection-vol-1",
+   "price": 169.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1087,23 +1109,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection Set 25th Edition",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-set-25th-edition",
-   "price": 499.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - Extra Booster 06 - East Blue Booster Box (Pre-Order)",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-06-east-blue-booster-box",
@@ -1121,10 +1126,61 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
+   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
    "price": 39.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
+   "price": 49.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - TS01 - Tin Pack Set Vol 01",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-ts01-tin-pack-set-vol-01",
+   "price": 49.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1138,14 +1194,14 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
+   "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
-   "price": 49.95,
+   "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
+   "price": 39.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1189,82 +1245,14 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Paquet de 12 cartes)",
+   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126989037",
-   "price": 15.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126956269",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=50082228175085",
-   "price": 3999.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
    "price": 49.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - TS01 - Tin Pack Set Vol 01",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-ts01-tin-pack-set-vol-01",
-   "price": 49.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1333,6 +1321,57 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126989037",
+   "price": 15.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Boîte de 24 paquets)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126956269",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Caisse de 12 boîtes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=50082228175085",
+   "price": 3999.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1872,7 +1911,7 @@
    "title": "LABUBU THE MONSTERS FALL IN WILD SERIES-Vinyl Plush Doll Pendant",
    "store": "Tiny Boxes (online, Canada)",
    "url": "https://tinyboxes.ca/products/the-monsters-fall-in-wild-series-vinyl-plush-doll-pendant",
-   "price": 44.99,
+   "price": 49.99,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -2898,6 +2937,26 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - 30th Celebration - Day - x5 Mini Tin Bundle",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-30th-celebration-day-x5-mini-tin-bundle",
+   "price": 129.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "verdict": "check",
+   "market_cad": 32.73,
+   "cost": 149.41,
+   "profit_ebay": -129.26,
+   "profit_local": -119.96,
+   "roi": -0.865,
+   "match": "30th Celebration Mini Tin [Mew]",
+   "confidence": "exact",
+   "low_listed_cad": 15.57
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - Mega Evolution - Flowing Fists - Sleeved Booster Pack (24 Pack Bundle) (Pre-Order)",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-sleeved-booster-pack-24-pack-bundle",
@@ -3527,7 +3586,7 @@
    "buy_score": 3,
    "buy_reasons": [
     "✗ Profit: −$12.55 (−78% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Cheapest of your shops (next: 401 Games $19.95)",
     "✗ Market price falling: −6% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -3599,6 +3658,34 @@
    "match": "Delta Reign 3 Pack Blister [Seel]",
    "confidence": "close",
    "low_listed_cad": 21.52
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - The Dominance of God Booster Pack",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-the-dominance-of-god-booster-pack",
+   "price": 12.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 0,
+   "buy_reasons": [
+    "✗ Profit: −$13.33 (−90% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✗ Market price falling: −9% in 7 days",
+    "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
+    "⚠ Released 33 days ago: boxes often keep dropping for the first month",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -13.33,
+   "profit_local": -6.87,
+   "roi": -0.895,
+   "market_usd": 6.21,
+   "published": "2026-11-20",
+   "plain": "❌ Not worth flipping: −$13.33 (−90%) on eBay · sells for ~$8.91 CAD"
   },
   {
    "category": "One Piece",
@@ -3784,26 +3871,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - 30th Celebration - Battle Deck - Espeon ex",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-30th-celebration-battle-deck-espeon-ex",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 30.34,
-   "cost": 34.44,
-   "profit_ebay": -16.14,
-   "profit_local": -7.13,
-   "roi": -0.469,
-   "match": "30th Celebration Battle Deck [Espeon ex]",
-   "confidence": "exact",
-   "low_listed_cad": 24.39
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon - 30th Celebration - Pokemon EX Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-pokemon-ex-box",
@@ -3856,7 +3923,7 @@
    "buy_score": 3,
    "buy_reasons": [
     "✗ Profit: −$16.84 (−56% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $29.95)",
+    "✓ Cheapest of your shops (sold out everywhere else)",
     "✗ Market price falling: −17% in 7 days",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -4006,6 +4073,33 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece Card Game - The World's Strongest Warriors Booster Pack",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-the-worlds-strongest-warriors-booster-pack",
+   "price": 19.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 0,
+   "buy_reasons": [
+    "✗ Profit: −$19.40 (−85% return) after tax, fees and shipping",
+    "✗ Cheaper right now at Face to Face Games ($13.99)",
+    "✗ Market price falling: −6% in 7 days",
+    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -19.4,
+   "profit_local": -12.63,
+   "roi": -0.846,
+   "market_usd": 7.98,
+   "published": "2026-08-28",
+   "plain": "❌ Not worth flipping: −$19.40 (−85%) on eBay · sells for ~$11.45 CAD"
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece Card Game - The Time of Battle - Double Pack Set - Vol. 11",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-the-time-of-battle-double-pack-set-vol-11",
@@ -4110,33 +4204,6 @@
    "match": "Flowing Fists Booster Bundle",
    "confidence": "exact",
    "low_listed_cad": 48.44
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Starter Deck - SD-01 Set Sail Deck",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-sd-01-set-sail-deck",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 0,
-   "buy_reasons": [
-    "✗ Profit: −$21.44 (−62% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Rémi Card Trader ($25.95)",
-    "✗ Market price falling: −17% in 7 days",
-    "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -21.44,
-   "profit_local": -13.23,
-   "roi": -0.623,
-   "market_usd": 16.42,
-   "published": "2026-09-18",
-   "plain": "❌ Not worth flipping: −$21.44 (−62%) on eBay · sells for ~$23.56 CAD"
   },
   {
    "category": "One Piece",
@@ -4865,7 +4932,7 @@
    "buy_score": 33,
    "buy_reasons": [
     "✗ Profit: −$32.86 (−72% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Cheapest of your shops (next: 401 Games $44.95)",
     "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 24 months old: supply is drying up",
@@ -5068,6 +5135,34 @@
    "match": "30th Celebration Poster Collection",
    "confidence": "exact",
    "low_listed_cad": 24.39
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Emperors in the New World Booster Pack",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-set-09-booster-pack-pre-order",
+   "price": 44.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 15,
+   "buy_reasons": [
+    "✗ Profit: −$38.61 (−75% return) after tax, fees and shipping",
+    "✗ Cheaper right now at Rémi Card Trader ($39.95)",
+    "✓ Market price steady (−1% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 24 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -38.61,
+   "profit_local": -30.39,
+   "roi": -0.747,
+   "market_usd": 16.49,
+   "published": "2024-12-13",
+   "plain": "❌ Not worth flipping: −$38.61 (−75%) on eBay · sells for ~$23.66 CAD"
   },
   {
    "category": "One Piece",
@@ -5974,7 +6069,7 @@
    "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$93.34 (−27% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Cheapest of your shops (next: 401 Games $399.95)",
     "✓ Market price steady (+1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -6033,26 +6128,6 @@
    "match": "Ascended Heroes Elite Trainer Box",
    "confidence": "exact",
    "low_listed_cad": 164.96
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - Scarlet and Violet - Prismatic Evolutions - Mini Tins Display",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemonscarletandvioletprismaticevolutionsminitinsdisplay",
-   "price": 319.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 347.38,
-   "cost": 367.86,
-   "profit_ebay": -102.04,
-   "profit_local": -55.22,
-   "roi": -0.277,
-   "match": "Prismatic Evolutions Mini Tin Display",
-   "confidence": "exact",
-   "low_listed_cad": 298.75
   },
   {
    "category": "Pokémon",
@@ -6338,6 +6413,34 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece Card Game - Royal Blood Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 33,
+   "buy_reasons": [
+    "✗ Profit: −$137.89 (−34% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: Rémi Card Trader $369.95)",
+    "✓ Market price steady (−0% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 21 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -137.89,
+   "profit_local": -91.27,
+   "roi": -0.343,
+   "market_usd": 240.92,
+   "published": "2025-03-21",
+   "plain": "❌ Not worth flipping: −$137.89 (−34%) on eBay · sells for ~$345.65 CAD"
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece Card Game - The Dominance of God Booster Box",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-set-18-booster-box",
@@ -6455,10 +6558,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 33,
+   "buy_score": 15,
    "buy_reasons": [
     "✗ Profit: −$160.89 (−38% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✗ Cheaper right now at 401 Games ($349.95)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 21 months old: supply is drying up",
@@ -6511,26 +6614,6 @@
    "match": "30th Celebration Ultra-Premium Collection [Day]",
    "confidence": "exact",
    "low_listed_cad": 400.28
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Ultra Premium Collection Celebrations 25",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-ultra-premium-collection-celebrations-25",
-   "price": 1099.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 1396.21,
-   "cost": 1264.67,
-   "profit_ebay": -179.98,
-   "profit_local": -8.08,
-   "roi": -0.142,
-   "match": "Celebrations Ultra-Premium Collection",
-   "confidence": "exact",
-   "low_listed_cad": 1578.17
   },
   {
    "category": "One Piece",
@@ -6602,31 +6685,30 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Wings of the Captain Booster Box",
+   "title": "One Piece Card Game - The Azure Sea's Seven Booster Box",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-flanked-by-legends-booster-box",
-   "price": 529.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-set-14-booster-box",
+   "price": 399.95,
    "limit": null,
    "preorder": false,
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 15,
+   "buy_score": 9,
    "buy_reasons": [
-    "✗ Profit: −$201.58 (−33% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Rémi Card Trader ($399.95)",
-    "✓ Market price steady (−0% in 7 days)",
+    "✗ Profit: −$208.32 (−45% return) after tax, fees and shipping",
+    "✗ Cheaper right now at Rémi Card Trader ($299.95)",
+    "✓ Market price steady (+1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 33 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -201.58,
-   "profit_local": -133.08,
-   "roi": -0.331,
-   "market_usd": 368.82,
-   "published": "2024-03-15",
-   "plain": "❌ Not worth flipping: −$201.58 (−33%) on eBay · sells for ~$529.15 CAD"
+   "profit_ebay": -208.32,
+   "profit_local": -163.67,
+   "roi": -0.453,
+   "market_usd": 229.37,
+   "published": "2026-01-16",
+   "plain": "❌ Not worth flipping: −$208.32 (−45%) on eBay · sells for ~$329.08 CAD"
   },
   {
    "category": "One Piece",
