@@ -1,9 +1,10 @@
-# Opportunity scan (2026-12-24 18:06 UTC)
+# Opportunity scan (2026-12-24 19:20 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
 | Verdict | Item | Shop | Price | Profit eBay | Profit local | Return |
 |---|---|---|---|---|---|---|
+| worth | [One Piece: One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy) | 401 Games | $119.95 | $36.29 | $69.12 | 26% |
 | worth | [One Piece: One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box](https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box) | Rémi Card Trader | $54.95 | $18.50 | $37.20 | 29% |
 | worth | [One Piece: One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box](https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box) | Rémi Card Trader | $29.95 | $13.62 | $27.19 | 40% |
 | worth | [Pokémon: Pokémon - Mega Evolution - Flowing Fists - 3 Pack Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister) | Rémi Card Trader | $17.95 | $10.51 | $21.50 | 51% |
@@ -95,7 +96,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: POKEMON ME03 PERFECT ORDER 3PK BLISTER](https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-3pk-blister) | Poké Jeux | $34.99 | $-24.36 | $-15.71 | -60% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Meganium ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-meganium-ex) | 401 Games | $54.95 | $-24.55 | $-12.42 | -39% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Emboar ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-emboar-ex) | 401 Games | $54.95 | $-24.66 | $-12.55 | -39% |
-| skip | [One Piece: One Piece Card Game - Starter Deck - ST33 BLUE Kuzan](https://store.401games.ca/products/one-piece-card-game-starter-deck-st33-blue-kuzan) | 401 Games | $29.95 | $-24.95 | $-17.27 | -72% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Figure Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-figure-collection) | Rémi Card Trader | $69.95 | $-25.80 | $-11.23 | -32% |
 | skip | [One Piece: One Piece Card Game - The Azure Sea's - Double Pack Set - Vol. 9](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-9) | 401 Games | $49.95 | $-26.46 | $-15.50 | -46% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Elite Trainer Box (Pre-Orde](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-elite-trainer-box) | 401 Games | $89.95 | $-26.86 | $-8.94 | -26% |
