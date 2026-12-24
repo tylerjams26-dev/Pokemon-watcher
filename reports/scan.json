@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-24 19:20 UTC",
+ "scanned_at": "2026-12-24 20:06 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 362,
+   "checked": 370,
    "matched": 73,
    "in_stock": 12,
    "errors": [],
@@ -11,15 +11,15 @@
   },
   {
    "name": "Face to Face Games (Montreal store + online)",
-   "checked": 465,
-   "matched": 101,
+   "checked": 466,
+   "matched": 102,
    "in_stock": 24,
    "errors": [],
    "ok": 15
   },
   {
    "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "checked": 130,
+   "checked": 131,
    "matched": 54,
    "in_stock": 28,
    "errors": [],
@@ -83,11 +83,11 @@
   },
   {
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 66,
+   "checked": 67,
    "matched": 66,
    "in_stock": 35,
    "errors": [],
-   "ok": 34
+   "ok": 33
   },
   {
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
@@ -232,18 +232,18 @@
    "buy_grade": "pass",
    "buy_score": 38,
    "buy_reasons": [
-    "⚠ Profit: +$122.48 (+4% return) after tax, fees and shipping",
+    "⚠ Profit: +$131.49 (+4% return) after tax, fees and shipping",
     "✓ Market price steady (+0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 10% under the average sale: sellers are undercutting",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": 122.48,
-   "profit_local": 621.55,
-   "roi": 0.039,
-   "market_usd": 2887.09,
+   "profit_ebay": 131.49,
+   "profit_local": 631.94,
+   "roi": 0.042,
+   "market_usd": 2895.14,
    "published": "2026-04-03",
-   "plain": "🤔 Thin margin: +$122.48 (+4%) on eBay · sells for ~$4,139.80 CAD"
+   "plain": "🤔 Thin margin: +$131.49 (+4%) on eBay · sells for ~$4,151.34 CAD"
   },
   {
    "category": "Pokémon",
@@ -354,34 +354,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - ST23 - Shanks Starter Deck",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-st23-starter-deck",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 36,
-   "buy_reasons": [
-    "⚠ Profit: −$0.35 (−1% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −8% in 7 days",
-    "⚠ Lowest TCGplayer listing is 24% under the average sale: sellers are undercutting",
-    "✓ Set is 18 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": -0.35,
-   "profit_local": 12.84,
-   "roi": -0.008,
-   "market_usd": 45.54,
-   "published": "2025-06-06",
-   "plain": "🤔 Thin margin: −$0.35 (−1%) on eBay · sells for ~$65.30 CAD"
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - Adventure on Kami's Island Booster Box",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-set-15-booster-box",
@@ -391,21 +363,21 @@
    "status": "ok",
    "note": null,
    "buy_grade": "risky",
-   "buy_score": 60,
+   "buy_score": 50,
    "buy_reasons": [
-    "⚠ Profit: −$12.74 (−4% return) after tax, fees and shipping",
+    "⚠ Profit: −$8.72 (−3% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $249.95)",
-    "✓ Market price rising: +15% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Market price rising: +17% in 7 days",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -12.74,
-   "profit_local": 35.43,
-   "roi": -0.044,
-   "market_usd": 250.14,
+   "profit_ebay": -8.72,
+   "profit_local": 40.06,
+   "roi": -0.03,
+   "market_usd": 253.73,
    "published": "2026-04-03",
-   "plain": "🤔 Thin margin: −$12.74 (−4%) on eBay · sells for ~$358.68 CAD"
+   "plain": "🤔 Thin margin: −$8.72 (−3%) on eBay · sells for ~$363.82 CAD"
   },
   {
    "category": "One Piece",
@@ -418,21 +390,21 @@
    "status": "ok",
    "note": null,
    "buy_grade": "risky",
-   "buy_score": 60,
+   "buy_score": 50,
    "buy_reasons": [
-    "⚠ Profit: −$12.74 (−4% return) after tax, fees and shipping",
+    "⚠ Profit: −$8.72 (−3% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $249.95)",
-    "✓ Market price rising: +15% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Market price rising: +17% in 7 days",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -12.74,
-   "profit_local": 35.43,
-   "roi": -0.044,
-   "market_usd": 250.14,
+   "profit_ebay": -8.72,
+   "profit_local": 40.06,
+   "roi": -0.03,
+   "market_usd": 253.73,
    "published": "2026-04-03",
-   "plain": "🤔 Thin margin: −$12.74 (−4%) on eBay · sells for ~$358.68 CAD"
+   "plain": "🤔 Thin margin: −$8.72 (−3%) on eBay · sells for ~$363.82 CAD"
   },
   {
    "category": "One Piece",
@@ -447,7 +419,7 @@
    "buy_grade": "risky",
    "buy_score": 60,
    "buy_reasons": [
-    "⚠ Profit: −$14.26 (−5% return) after tax, fees and shipping",
+    "⚠ Profit: −$14.49 (−5% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -455,12 +427,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -14.26,
-   "profit_local": 35.44,
+   "profit_ebay": -14.49,
+   "profit_local": 35.17,
    "roi": -0.048,
-   "market_usd": 259.06,
+   "market_usd": 258.85,
    "published": "2025-08-22",
-   "plain": "🤔 Thin margin: −$14.26 (−5%) on eBay · sells for ~$371.47 CAD"
+   "plain": "🤔 Thin margin: −$14.49 (−5%) on eBay · sells for ~$371.17 CAD"
   },
   {
    "category": "One Piece",
@@ -475,18 +447,18 @@
    "buy_grade": "pass",
    "buy_score": 38,
    "buy_reasons": [
-    "⚠ Profit: −$121.65 (−4% return) after tax, fees and shipping",
-    "✓ Market price steady (+0% in 7 days)",
+    "⚠ Profit: −$136.05 (−4% return) after tax, fees and shipping",
+    "✓ Market price steady (−0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -121.65,
-   "profit_local": 375.25,
-   "roi": -0.036,
-   "market_usd": 2874.42,
+   "profit_ebay": -136.05,
+   "profit_local": 358.65,
+   "roi": -0.041,
+   "market_usd": 2861.56,
    "published": "2026-01-16",
-   "plain": "🤔 Thin margin: −$121.65 (−4%) on eBay · sells for ~$4,121.63 CAD"
+   "plain": "🤔 Thin margin: −$136.05 (−4%) on eBay · sells for ~$4,103.19 CAD"
   },
   {
    "category": "One Piece",
@@ -501,19 +473,19 @@
    "buy_grade": "risky",
    "buy_score": 54,
    "buy_reasons": [
-    "⚠ Profit: −$270.24 (−8% return) after tax, fees and shipping",
-    "✓ Market price steady (+0% in 7 days)",
+    "⚠ Profit: −$270.25 (−8% return) after tax, fees and shipping",
+    "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 16 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -270.24,
-   "profit_local": 239.09,
+   "profit_ebay": -270.25,
+   "profit_local": 239.08,
    "roi": -0.076,
-   "market_usd": 2947.1,
+   "market_usd": 2947.09,
    "published": "2025-08-22",
-   "plain": "🤔 Thin margin: −$270.24 (−8%) on eBay · sells for ~$4,225.85 CAD"
+   "plain": "🤔 Thin margin: −$270.25 (−8%) on eBay · sells for ~$4,225.83 CAD"
   },
   {
    "category": "Pokémon",
@@ -1085,31 +1057,14 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 06 - East Blue Booster Box (Pre-Order)",
+   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-06-east-blue-booster-box",
-   "price": 289.95,
-   "limit": null,
-   "preorder": true,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
-   "price": 39.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
+   "price": 1299.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1127,40 +1082,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
-   "price": 1299.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1272,6 +1193,91 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece Card Game - Extra Booster 06 - East Blue Booster Box (Pre-Order)",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-06-east-blue-booster-box",
+   "price": 289.95,
+   "limit": null,
+   "preorder": true,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
+   "price": 39.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - TS01 - Tin Pack Set Vol 01",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-ts01-tin-pack-set-vol-01",
+   "price": 39.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
@@ -1340,40 +1346,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - TS01 - Tin Pack Set Vol 01",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-ts01-tin-pack-set-vol-01",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Straw Hat Crew",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-straw-hat-crew",
@@ -1411,6 +1383,23 @@
    "title": "One Piece CG - Premium Card Collection - Best Selection Vol 2",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-best-selection-vol-2",
+   "price": 199.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - Premium Card Collection - Uta",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-uta",
    "price": 199.95,
    "limit": null,
    "preorder": false,
@@ -3449,6 +3438,60 @@
    "low_listed_cad": 7.7
   },
   {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Starter Deck - ST30 Ace and Luffy",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-st30",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 33,
+   "buy_reasons": [
+    "✗ Profit: −$7.64 (−22% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: Face to Face Games $29.99)",
+    "✓ Market price rising: +17% in 7 days",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -7.64,
+   "profit_local": 2.68,
+   "roi": -0.222,
+   "market_usd": 28.76,
+   "published": "2026-06-12",
+   "plain": "❌ Not worth flipping: −$7.64 (−22%) on eBay · sells for ~$41.24 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Starter Deck - ST30 - Ace & Luffy - RED/GREEN",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/one-piece-starter-deck-st30-ace-luffy-redgreen",
+   "price": 29.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 33,
+   "buy_reasons": [
+    "✗ Profit: −$7.68 (−22% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: 401 Games $29.95)",
+    "✓ Market price rising: +17% in 7 days",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -7.68,
+   "profit_local": 2.63,
+   "roi": -0.223,
+   "market_usd": 28.76,
+   "published": "2026-06-12",
+   "plain": "❌ Not worth flipping: −$7.68 (−22%) on eBay · sells for ~$41.24 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokémon - Mega Evolution Perfect Order - Sleeved Pack",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -3481,19 +3524,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$8.04 (−64% return) after tax, fees and shipping",
+    "✗ Profit: −$7.96 (−63% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+4% in 7 days)",
+    "✓ Market price steady (+5% in 7 days)",
     "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -8.04,
-   "profit_local": -1.12,
-   "roi": -0.638,
-   "market_usd": 8.89,
+   "profit_ebay": -7.96,
+   "profit_local": -1.03,
+   "roi": -0.632,
+   "market_usd": 8.96,
    "published": "2026-04-03",
-   "plain": "❌ Not worth flipping: −$8.04 (−64%) on eBay · sells for ~$12.75 CAD"
+   "plain": "❌ Not worth flipping: −$7.96 (−63%) on eBay · sells for ~$12.85 CAD"
   },
   {
    "category": "Pokémon",
@@ -3534,60 +3577,6 @@
    "match": "Delta Reign Sleeved Booster Pack",
    "confidence": "exact",
    "low_listed_cad": 7.17
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Starter Deck - ST30 Ace and Luffy",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-st30",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$9.10 (−26% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Face to Face Games $29.99)",
-    "✓ Market price rising: +11% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -9.1,
-   "profit_local": 0.99,
-   "roi": -0.264,
-   "market_usd": 27.45,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$9.10 (−26%) on eBay · sells for ~$39.36 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Starter Deck - ST30 - Ace & Luffy - RED/GREEN",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/one-piece-starter-deck-st30-ace-luffy-redgreen",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$9.15 (−27% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $29.95)",
-    "✓ Market price rising: +11% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -9.15,
-   "profit_local": 0.94,
-   "roi": -0.265,
-   "market_usd": 27.45,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$9.15 (−27%) on eBay · sells for ~$39.36 CAD"
   },
   {
    "category": "Pokémon",
@@ -3717,19 +3706,19 @@
    "buy_grade": "pass",
    "buy_score": 13,
    "buy_reasons": [
-    "✗ Profit: −$11.85 (−80% return) after tax, fees and shipping",
+    "✗ Profit: −$11.87 (−80% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −5% in 7 days",
+    "✗ Market price falling: −6% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -11.85,
-   "profit_local": -5.16,
-   "roi": -0.796,
-   "market_usd": 7.54,
+   "profit_ebay": -11.87,
+   "profit_local": -5.18,
+   "roi": -0.797,
+   "market_usd": 7.52,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$11.85 (−80%) on eBay · sells for ~$10.81 CAD"
+   "plain": "❌ Not worth flipping: −$11.87 (−80%) on eBay · sells for ~$10.78 CAD"
   },
   {
    "category": "One Piece",
@@ -3744,19 +3733,19 @@
    "buy_grade": "pass",
    "buy_score": 3,
    "buy_reasons": [
-    "✗ Profit: −$12.55 (−78% return) after tax, fees and shipping",
+    "✗ Profit: −$12.60 (−78% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $19.95)",
-    "✗ Market price falling: −7% in 7 days",
+    "✗ Market price falling: −8% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -12.55,
-   "profit_local": -5.79,
-   "roi": -0.78,
-   "market_usd": 7.98,
+   "profit_ebay": -12.6,
+   "profit_local": -5.84,
+   "roi": -0.783,
+   "market_usd": 7.94,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$12.55 (−78%) on eBay · sells for ~$11.44 CAD"
+   "plain": "❌ Not worth flipping: −$12.60 (−78%) on eBay · sells for ~$11.39 CAD"
   },
   {
    "category": "Pokémon",
@@ -3829,22 +3818,22 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 0,
+   "buy_score": 5,
    "buy_reasons": [
-    "✗ Profit: −$13.34 (−90% return) after tax, fees and shipping",
+    "✗ Profit: −$13.40 (−90% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −8% in 7 days",
-    "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
+    "✗ Market price falling: −9% in 7 days",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "⚠ Released 34 days ago: boxes often keep dropping for the first month",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -13.34,
-   "profit_local": -6.88,
-   "roi": -0.896,
-   "market_usd": 6.21,
+   "profit_ebay": -13.4,
+   "profit_local": -6.95,
+   "roi": -0.9,
+   "market_usd": 6.15,
    "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$13.34 (−90%) on eBay · sells for ~$8.90 CAD"
+   "plain": "❌ Not worth flipping: −$13.40 (−90%) on eBay · sells for ~$8.82 CAD"
   },
   {
    "category": "One Piece",
@@ -3859,20 +3848,20 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$13.74 (−70% return) after tax, fees and shipping",
+    "✗ Profit: −$13.75 (−71% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−0% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 25% under the average sale: sellers are undercutting",
     "✓ Set is 21 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -13.74,
-   "profit_local": -6.63,
-   "roi": -0.705,
-   "market_usd": 9.96,
+   "profit_ebay": -13.75,
+   "profit_local": -6.65,
+   "roi": -0.706,
+   "market_usd": 9.95,
    "published": "2025-03-21",
-   "plain": "❌ Not worth flipping: −$13.74 (−70%) on eBay · sells for ~$14.28 CAD"
+   "plain": "❌ Not worth flipping: −$13.75 (−71%) on eBay · sells for ~$14.27 CAD"
   },
   {
    "category": "One Piece",
@@ -4102,19 +4091,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$17.01 (−30% return) after tax, fees and shipping",
+    "✗ Profit: −$17.18 (−30% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
+    "✓ Market price steady (−2% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 29% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -17.01,
-   "profit_local": -4.61,
-   "roi": -0.296,
-   "market_usd": 40.93,
+   "profit_ebay": -17.18,
+   "profit_local": -4.8,
+   "roi": -0.299,
+   "market_usd": 40.78,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$17.01 (−30%) on eBay · sells for ~$58.69 CAD"
+   "plain": "❌ Not worth flipping: −$17.18 (−30%) on eBay · sells for ~$58.47 CAD"
   },
   {
    "category": "Pokémon",
@@ -4135,34 +4124,6 @@
    "match": "30th Celebration Battle Deck [Espeon ex] / 30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "range",
    "low_listed_cad": 24.38
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - The Dominance of God - Double Pack Set - Vol. 13",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-13",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 19,
-   "buy_reasons": [
-    "✗ Profit: −$18.35 (−46% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Face to Face Games $39.99)",
-    "✓ Market price steady (−3% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -18.35,
-   "profit_local": -8.79,
-   "roi": -0.457,
-   "market_usd": 24.33,
-   "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$18.35 (−46%) on eBay · sells for ~$34.89 CAD"
   },
   {
    "category": "One Piece",
@@ -4210,6 +4171,34 @@
    "match": "Prismatic Evolutions Mini Tin [Espeon] / Prismatic Evolutions Mini Tin [Flareon] / Prismatic Evolutions Mini Tin [Glaceon]",
    "confidence": "range",
    "low_listed_cad": 39.81
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - The Dominance of God - Double Pack Set - Vol. 13",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-13",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 19,
+   "buy_reasons": [
+    "✗ Profit: −$18.51 (−46% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: Face to Face Games $39.99)",
+    "✓ Market price steady (−4% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -18.51,
+   "profit_local": -8.98,
+   "roi": -0.461,
+   "market_usd": 24.18,
+   "published": "2026-11-20",
+   "plain": "❌ Not worth flipping: −$18.51 (−46%) on eBay · sells for ~$34.67 CAD"
   },
   {
    "category": "Pokémon",
@@ -4264,19 +4253,19 @@
    "buy_grade": "pass",
    "buy_score": 0,
    "buy_reasons": [
-    "✗ Profit: −$19.40 (−85% return) after tax, fees and shipping",
+    "✗ Profit: −$19.45 (−85% return) after tax, fees and shipping",
     "✗ Cheaper right now at Face to Face Games ($13.99)",
-    "✗ Market price falling: −7% in 7 days",
+    "✗ Market price falling: −8% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -19.4,
-   "profit_local": -12.64,
-   "roi": -0.846,
-   "market_usd": 7.98,
+   "profit_ebay": -19.45,
+   "profit_local": -12.69,
+   "roi": -0.848,
+   "market_usd": 7.94,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$19.40 (−85%) on eBay · sells for ~$11.44 CAD"
+   "plain": "❌ Not worth flipping: −$19.45 (−85%) on eBay · sells for ~$11.39 CAD"
   },
   {
    "category": "One Piece",
@@ -4486,47 +4475,19 @@
    "buy_grade": "pass",
    "buy_score": 3,
    "buy_reasons": [
-    "✗ Profit: −$22.80 (−79% return) after tax, fees and shipping",
+    "✗ Profit: −$22.60 (−79% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −25% in 7 days",
-    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
+    "✗ Market price falling: −23% in 7 days",
+    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -22.8,
-   "profit_local": -15.68,
-   "roi": -0.795,
-   "market_usd": 10.08,
+   "profit_ebay": -22.6,
+   "profit_local": -15.45,
+   "roi": -0.788,
+   "market_usd": 10.26,
    "published": "2026-07-31",
-   "plain": "❌ Not worth flipping: −$22.80 (−79%) on eBay · sells for ~$14.45 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Double Pack Set - Volume 13",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/one-piece-double-pack-set-volume-13",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 1,
-   "buy_reasons": [
-    "✗ Profit: −$24.14 (−53% return) after tax, fees and shipping",
-    "✗ Cheaper right now at 401 Games ($34.95)",
-    "✓ Market price steady (−3% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -24.14,
-   "profit_local": -14.58,
-   "roi": -0.525,
-   "market_usd": 24.33,
-   "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$24.14 (−53%) on eBay · sells for ~$34.89 CAD"
+   "plain": "❌ Not worth flipping: −$22.60 (−79%) on eBay · sells for ~$14.71 CAD"
   },
   {
    "category": "Pokémon",
@@ -4567,6 +4528,34 @@
    "match": "30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "exact",
    "low_listed_cad": 24.38
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Double Pack Set - Volume 13",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/one-piece-double-pack-set-volume-13",
+   "price": 39.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 1,
+   "buy_reasons": [
+    "✗ Profit: −$24.31 (−53% return) after tax, fees and shipping",
+    "✗ Cheaper right now at 401 Games ($34.95)",
+    "✓ Market price steady (−4% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -24.31,
+   "profit_local": -14.77,
+   "roi": -0.529,
+   "market_usd": 24.18,
+   "published": "2026-11-20",
+   "plain": "❌ Not worth flipping: −$24.31 (−53%) on eBay · sells for ~$34.67 CAD"
   },
   {
    "category": "Pokémon",
@@ -4661,19 +4650,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$26.46 (−46% return) after tax, fees and shipping",
+    "✗ Profit: −$26.50 (−46% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
+    "✓ Market price steady (−2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 26% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -26.46,
-   "profit_local": -15.5,
+   "profit_ebay": -26.5,
+   "profit_local": -15.55,
    "roi": -0.461,
-   "market_usd": 32.49,
+   "market_usd": 32.45,
    "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$26.46 (−46%) on eBay · sells for ~$46.59 CAD"
+   "plain": "❌ Not worth flipping: −$26.50 (−46%) on eBay · sells for ~$46.53 CAD"
   },
   {
    "category": "Pokémon",
@@ -4696,34 +4685,6 @@
    "low_listed_cad": 88.24
   },
   {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Starter Deck - ST01 - Straw Hat Crew",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-straw-hat-crew",
-   "price": 69.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$26.86 (−33% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
-    "✓ Set is 49 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -26.86,
-   "profit_local": -12.45,
-   "roi": -0.334,
-   "market_usd": 52.67,
-   "published": "2022-12-02",
-   "plain": "❌ Not worth flipping: −$26.86 (−33%) on eBay · sells for ~$75.52 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution Delta Reign Booster Bundle",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
@@ -4742,6 +4703,34 @@
    "match": "Delta Reign Booster Bundle",
    "confidence": "exact",
    "low_listed_cad": 34.4
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Starter Deck - ST01 - Straw Hat Crew",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-starter-deck-straw-hat-crew",
+   "price": 69.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 23,
+   "buy_reasons": [
+    "✗ Profit: −$27.08 (−34% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−2% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
+    "✓ Set is 49 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -27.08,
+   "profit_local": -12.71,
+   "roi": -0.337,
+   "market_usd": 52.47,
+   "published": "2022-12-02",
+   "plain": "❌ Not worth flipping: −$27.08 (−34%) on eBay · sells for ~$75.24 CAD"
   },
   {
    "category": "Pokémon",
@@ -5052,6 +5041,34 @@
    "plain": "❌ Not worth flipping: −$32.87 (−72%) on eBay · sells for ~$23.65 CAD"
   },
   {
+   "category": "One Piece",
+   "title": "One Piece Starter Deck Buggy ST-25",
+   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
+   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-buggy-st-25",
+   "price": 69.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 23,
+   "buy_reasons": [
+    "✗ Profit: −$33.77 (−42% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (+1% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 15% under the average sale: sellers are undercutting",
+    "✓ Set is 18 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -33.77,
+   "profit_local": -20.41,
+   "roi": -0.42,
+   "market_usd": 46.54,
+   "published": "2025-06-06",
+   "plain": "❌ Not worth flipping: −$33.77 (−42%) on eBay · sells for ~$66.73 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Binder Collection",
    "store": "Face to Face Games (Montreal store + online)",
@@ -5073,34 +5090,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Starter Deck Buggy ST-25",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-buggy-st-25",
-   "price": 69.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$34.21 (−43% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 15% under the average sale: sellers are undercutting",
-    "✓ Set is 18 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -34.21,
-   "profit_local": -20.91,
-   "roi": -0.425,
-   "market_usd": 46.15,
-   "published": "2025-06-06",
-   "plain": "❌ Not worth flipping: −$34.21 (−43%) on eBay · sells for ~$66.17 CAD"
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - Adventure on Kami's Island - Double Pack Set - Vol. 10",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-10",
@@ -5112,19 +5101,19 @@
    "buy_grade": "pass",
    "buy_score": 17,
    "buy_reasons": [
-    "✗ Profit: −$35.49 (−51% return) after tax, fees and shipping",
+    "✗ Profit: −$35.19 (−51% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
+    "✓ Market price steady (+0% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -35.49,
-   "profit_local": -24.16,
-   "roi": -0.515,
-   "market_usd": 34.69,
+   "profit_ebay": -35.19,
+   "profit_local": -23.81,
+   "roi": -0.511,
+   "market_usd": 34.96,
    "published": "2026-04-03",
-   "plain": "❌ Not worth flipping: −$35.49 (−51%) on eBay · sells for ~$49.74 CAD"
+   "plain": "❌ Not worth flipping: −$35.19 (−51%) on eBay · sells for ~$50.13 CAD"
   },
   {
    "category": "One Piece",
@@ -5369,6 +5358,33 @@
    "low_listed_cad": 78.86
   },
   {
+   "category": "One Piece",
+   "title": "One Piece Starter Deck EX Luffy & Ace ST-30",
+   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
+   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-ex-luffy-ace-st-30",
+   "price": 60.99,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 15,
+   "buy_reasons": [
+    "✗ Profit: −$43.33 (−62% return) after tax, fees and shipping",
+    "✗ Cheaper right now at 401 Games ($29.95)",
+    "✓ Market price rising: +17% in 7 days",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -43.33,
+   "profit_local": -33.01,
+   "roi": -0.618,
+   "market_usd": 28.76,
+   "published": "2026-06-12",
+   "plain": "❌ Not worth flipping: −$43.33 (−62%) on eBay · sells for ~$41.24 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokemon TCG - 30th Celebration - Tech Sticker Collection: Alolan Exeggutor (MAX 1 PER CUSTOMER)",
    "store": "Card Brawlers (Montreal, 514-495-7758)",
@@ -5387,33 +5403,6 @@
    "match": "30th Celebration Tech Sticker Collection [Alolan Exeggutor]",
    "confidence": "exact",
    "low_listed_cad": 32.98
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Starter Deck EX Luffy & Ace ST-30",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-ex-luffy-ace-st-30",
-   "price": 60.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 15,
-   "buy_reasons": [
-    "✗ Profit: −$44.79 (−64% return) after tax, fees and shipping",
-    "✗ Cheaper right now at 401 Games ($29.95)",
-    "✓ Market price rising: +11% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -44.79,
-   "profit_local": -34.7,
-   "roi": -0.639,
-   "market_usd": 27.45,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$44.79 (−64%) on eBay · sells for ~$39.36 CAD"
   },
   {
    "category": "Pokémon",
@@ -5516,33 +5505,6 @@
    "low_listed_cad": 93.22
   },
   {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2",
-   "price": 249.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 27,
-   "buy_reasons": [
-    "✗ Profit: −$52.91 (−18% return) after tax, fees and shipping",
-    "✓ Market price steady (−3% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 37 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -52.91,
-   "profit_local": -10.88,
-   "roi": -0.184,
-   "market_usd": 214.26,
-   "published": "2023-12-08",
-   "plain": "❌ Not worth flipping: −$52.91 (−18%) on eBay · sells for ~$307.23 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokémon - Mega Evolution Perfect Order - Elite Trainer Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -5621,6 +5583,33 @@
    "match": "30th Celebration Booster Bundle",
    "confidence": "exact",
    "low_listed_cad": 78.86
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2",
+   "price": 249.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 27,
+   "buy_reasons": [
+    "✗ Profit: −$53.71 (−19% return) after tax, fees and shipping",
+    "✓ Market price steady (−3% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 37 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -53.71,
+   "profit_local": -11.79,
+   "roi": -0.187,
+   "market_usd": 213.55,
+   "published": "2023-12-08",
+   "plain": "❌ Not worth flipping: −$53.71 (−19%) on eBay · sells for ~$306.21 CAD"
   },
   {
    "category": "Pokémon",
@@ -6109,19 +6098,19 @@
    "buy_grade": "pass",
    "buy_score": 13,
    "buy_reasons": [
-    "✗ Profit: −$93.67 (−33% return) after tax, fees and shipping",
+    "✗ Profit: −$93.57 (−33% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $259.95)",
     "✗ Market price falling: −9% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -93.67,
-   "profit_local": -57.86,
+   "profit_ebay": -93.57,
+   "profit_local": -57.75,
    "roi": -0.326,
-   "market_usd": 177.85,
+   "market_usd": 177.94,
    "published": "2026-10-30",
-   "plain": "❌ Not worth flipping: −$93.67 (−33%) on eBay · sells for ~$255.02 CAD"
+   "plain": "❌ Not worth flipping: −$93.57 (−33%) on eBay · sells for ~$255.15 CAD"
   },
   {
    "category": "Pokémon",
@@ -6196,19 +6185,19 @@
    "buy_grade": "pass",
    "buy_score": 0,
    "buy_reasons": [
-    "✗ Profit: −$105.17 (−35% return) after tax, fees and shipping",
+    "✗ Profit: −$105.07 (−35% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($249.95)",
     "✗ Market price falling: −9% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -105.17,
-   "profit_local": -69.36,
+   "profit_ebay": -105.07,
+   "profit_local": -69.24,
    "roi": -0.352,
-   "market_usd": 177.85,
+   "market_usd": 177.94,
    "published": "2026-10-30",
-   "plain": "❌ Not worth flipping: −$105.17 (−35%) on eBay · sells for ~$255.02 CAD"
+   "plain": "❌ Not worth flipping: −$105.07 (−35%) on eBay · sells for ~$255.15 CAD"
   },
   {
    "category": "Pokémon",
@@ -6231,33 +6220,6 @@
    "low_listed_cad": 400.06
   },
   {
-   "category": "One Piece",
-   "title": "One Piece CG - OP16 - The Time Of Battle Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op16-the-time-of-battle-booster-box?variant=49999531802861",
-   "price": 269.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 17,
-   "buy_reasons": [
-    "✗ Profit: −$106.27 (−34% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 15% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -106.27,
-   "profit_local": -68.87,
-   "roi": -0.342,
-   "market_usd": 187.14,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$106.27 (−34%) on eBay · sells for ~$268.34 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokemon - 30th Celebration - Day and Night Mini Tin Display",
    "store": "401 Games (online, ships to Montreal)",
@@ -6276,6 +6238,33 @@
    "match": "30th Celebration Mini Tin Display",
    "confidence": "exact",
    "low_listed_cad": 243.42
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP16 - The Time Of Battle Booster Box (Boîte de 24 paquets)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op16-the-time-of-battle-booster-box?variant=49999531802861",
+   "price": 269.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 17,
+   "buy_reasons": [
+    "✗ Profit: −$106.75 (−34% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (+0% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 14% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -106.75,
+   "profit_local": -69.42,
+   "roi": -0.344,
+   "market_usd": 186.71,
+   "published": "2026-06-12",
+   "plain": "❌ Not worth flipping: −$106.75 (−34%) on eBay · sells for ~$267.72 CAD"
   },
   {
    "category": "Pokémon",
@@ -6399,34 +6388,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Royal Blood Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$138.04 (−34% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Rémi Card Trader $369.95)",
-    "✓ Market price steady (−0% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 21 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -138.04,
-   "profit_local": -91.45,
-   "roi": -0.343,
-   "market_usd": 240.92,
-   "published": "2025-03-21",
-   "plain": "❌ Not worth flipping: −$138.04 (−34%) on eBay · sells for ~$345.46 CAD"
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - The Dominance of God Booster Box",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-set-18-booster-box",
@@ -6438,20 +6399,48 @@
    "buy_grade": "pass",
    "buy_score": 5,
    "buy_reasons": [
-    "✗ Profit: −$138.50 (−45% return) after tax, fees and shipping",
+    "✗ Profit: −$136.80 (−44% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −12% in 7 days",
+    "✗ Market price falling: −11% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "⚠ Released 34 days ago: boxes often keep dropping for the first month",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -138.5,
-   "profit_local": -106.02,
-   "roi": -0.446,
-   "market_usd": 158.35,
+   "profit_ebay": -136.8,
+   "profit_local": -104.06,
+   "roi": -0.441,
+   "market_usd": 159.87,
    "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$138.50 (−45%) on eBay · sells for ~$227.06 CAD"
+   "plain": "❌ Not worth flipping: −$136.80 (−44%) on eBay · sells for ~$229.24 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Royal Blood Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 33,
+   "buy_reasons": [
+    "✗ Profit: −$138.69 (−34% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: Rémi Card Trader $369.95)",
+    "✓ Market price steady (−0% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 21 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -138.69,
+   "profit_local": -92.19,
+   "roi": -0.345,
+   "market_usd": 240.34,
+   "published": "2025-03-21",
+   "plain": "❌ Not worth flipping: −$138.69 (−34%) on eBay · sells for ~$344.62 CAD"
   },
   {
    "category": "Pokémon",
@@ -6546,7 +6535,7 @@
    "buy_grade": "pass",
    "buy_score": 15,
    "buy_reasons": [
-    "✗ Profit: −$161.04 (−38% return) after tax, fees and shipping",
+    "✗ Profit: −$161.69 (−38% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($349.95)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6554,12 +6543,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -161.04,
-   "profit_local": -114.44,
-   "roi": -0.379,
-   "market_usd": 240.92,
+   "profit_ebay": -161.69,
+   "profit_local": -115.19,
+   "roi": -0.38,
+   "market_usd": 240.34,
    "published": "2025-03-21",
-   "plain": "❌ Not worth flipping: −$161.04 (−38%) on eBay · sells for ~$345.46 CAD"
+   "plain": "❌ Not worth flipping: −$161.69 (−38%) on eBay · sells for ~$344.62 CAD"
   },
   {
    "category": "Pokémon",
@@ -6709,19 +6698,19 @@
    "buy_grade": "pass",
    "buy_score": 13,
    "buy_reasons": [
-    "✗ Profit: −$227.15 (−49% return) after tax, fees and shipping",
+    "✗ Profit: −$225.02 (−49% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −16% in 7 days",
+    "✗ Market price falling: −15% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -227.15,
-   "profit_local": -185.39,
-   "roi": -0.494,
-   "market_usd": 212.67,
+   "profit_ebay": -225.02,
+   "profit_local": -182.92,
+   "roi": -0.489,
+   "market_usd": 214.58,
    "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$227.15 (−49%) on eBay · sells for ~$304.95 CAD"
+   "plain": "❌ Not worth flipping: −$225.02 (−49%) on eBay · sells for ~$307.69 CAD"
   },
   {
    "category": "One Piece",
@@ -6736,20 +6725,20 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$247.03 (−36% return) after tax, fees and shipping",
+    "✗ Profit: −$242.80 (−35% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+2% in 7 days)",
+    "✓ Market price steady (+3% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 13 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -247.03,
-   "profit_local": -173.18,
-   "roi": -0.358,
-   "market_usd": 400.32,
+   "profit_ebay": -242.8,
+   "profit_local": -168.3,
+   "roi": -0.352,
+   "market_usd": 404.1,
    "published": "2025-11-07",
-   "plain": "❌ Not worth flipping: −$247.03 (−36%) on eBay · sells for ~$574.02 CAD"
+   "plain": "❌ Not worth flipping: −$242.80 (−35%) on eBay · sells for ~$579.44 CAD"
   },
   {
    "category": "Pokémon",
@@ -6824,7 +6813,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$336.83 (−39% return) after tax, fees and shipping",
+    "✗ Profit: −$334.26 (−39% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6832,12 +6821,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -336.83,
-   "profit_local": -250.34,
-   "roi": -0.391,
-   "market_usd": 474.2,
+   "profit_ebay": -334.26,
+   "profit_local": -247.39,
+   "roi": -0.388,
+   "market_usd": 476.49,
    "published": "2023-09-22",
-   "plain": "❌ Not worth flipping: −$336.83 (−39%) on eBay · sells for ~$679.96 CAD"
+   "plain": "❌ Not worth flipping: −$334.26 (−39%) on eBay · sells for ~$683.24 CAD"
   },
   {
    "category": "One Piece",
@@ -6852,7 +6841,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$337.52 (−35% return) after tax, fees and shipping",
+    "✗ Profit: −$339.34 (−35% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $849.95)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6860,12 +6849,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -337.52,
-   "profit_local": -233.59,
-   "roi": -0.345,
-   "market_usd": 576.24,
+   "profit_ebay": -339.34,
+   "profit_local": -235.69,
+   "roi": -0.347,
+   "market_usd": 574.61,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$337.52 (−35%) on eBay · sells for ~$826.27 CAD"
+   "plain": "❌ Not worth flipping: −$339.34 (−35%) on eBay · sells for ~$823.93 CAD"
   },
   {
    "category": "One Piece",
@@ -6880,7 +6869,7 @@
    "buy_grade": "pass",
    "buy_score": 33,
    "buy_reasons": [
-    "✗ Profit: −$337.52 (−35% return) after tax, fees and shipping",
+    "✗ Profit: −$339.34 (−35% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $849.95)",
     "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
@@ -6888,12 +6877,12 @@
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -337.52,
-   "profit_local": -233.59,
-   "roi": -0.345,
-   "market_usd": 576.24,
+   "profit_ebay": -339.34,
+   "profit_local": -235.69,
+   "roi": -0.347,
+   "market_usd": 574.61,
    "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$337.52 (−35%) on eBay · sells for ~$826.27 CAD"
+   "plain": "❌ Not worth flipping: −$339.34 (−35%) on eBay · sells for ~$823.93 CAD"
   },
   {
    "category": "One Piece",
@@ -6936,20 +6925,20 @@
    "buy_grade": "pass",
    "buy_score": 23,
    "buy_reasons": [
-    "✗ Profit: −$440.57 (−45% return) after tax, fees and shipping",
+    "✗ Profit: −$443.70 (−45% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+0% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
     "✓ Set is 46 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -440.57,
-   "profit_local": -351.67,
-   "roi": -0.449,
-   "market_usd": 488.34,
+   "profit_ebay": -443.7,
+   "profit_local": -355.28,
+   "roi": -0.452,
+   "market_usd": 485.54,
    "published": "2023-03-10",
-   "plain": "❌ Not worth flipping: −$440.57 (−45%) on eBay · sells for ~$700.23 CAD"
+   "plain": "❌ Not worth flipping: −$443.70 (−45%) on eBay · sells for ~$696.22 CAD"
   },
   {
    "category": "Pokémon",
