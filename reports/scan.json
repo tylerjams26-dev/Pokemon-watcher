@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-24 13:32 UTC",
+ "scanned_at": "2026-12-24 15:18 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -19,7 +19,7 @@
   },
   {
    "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "checked": 131,
+   "checked": 130,
    "matched": 54,
    "in_stock": 28,
    "errors": [],
@@ -27,7 +27,7 @@
   },
   {
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 610,
+   "checked": 612,
    "matched": 92,
    "in_stock": 61,
    "errors": [],
@@ -144,6 +144,34 @@
    "plain": "✅ Worth it: +$18.73 (+30%) on eBay · sells for ~$111.82 CAD"
   },
   {
+   "category": "One Piece",
+   "title": "One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "optimal",
+   "buy_score": 76,
+   "buy_reasons": [
+    "✓ Profit: +$13.76 (+40% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (+2% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
+    "✓ Set is 27 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "worth",
+   "profit_ebay": 13.76,
+   "profit_local": 27.35,
+   "roi": 0.4,
+   "market_usd": 47.75,
+   "published": "2024-09-13",
+   "plain": "✅ Worth it: +$13.76 (+40%) on eBay · sells for ~$68.65 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokémon - Mega Evolution - Flowing Fists - 3 Pack Blister",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -182,6 +210,33 @@
    "match": "Flowing Fists 3-Pack Blister [Wimpod]",
    "confidence": "close",
    "low_listed_cad": 39.67
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 44,
+   "buy_reasons": [
+    "⚠ Profit: +$6.78 (+20% return) after tax, fees and shipping",
+    "✓ Market price steady (+1% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 23% under the average sale: sellers are undercutting",
+    "✓ Set is 16 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "thin",
+   "profit_ebay": 6.78,
+   "profit_local": 19.3,
+   "roi": 0.197,
+   "market_usd": 41.53,
+   "published": "2025-08-22",
+   "plain": "🤔 Thin margin: +$6.78 (+20%) on eBay · sells for ~$59.71 CAD"
   },
   {
    "category": "Pokémon",
@@ -245,34 +300,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "risky",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚠ Profit: +$2.27 (+5% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+2% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
-    "✓ Set is 27 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": 2.27,
-   "profit_local": 15.85,
-   "roi": 0.049,
-   "market_usd": 47.75,
-   "published": "2024-09-13",
-   "plain": "🤔 Thin margin: +$2.27 (+5%) on eBay · sells for ~$68.65 CAD"
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - Adventure on Kami's Island Booster Box",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-set-15-booster-box",
@@ -327,6 +354,34 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece CG - OP12 - Legacy Of the Master Booster Box (Boîte de 24 paquets)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=48591489892589",
+   "price": 259.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "risky",
+   "buy_score": 60,
+   "buy_reasons": [
+    "⚠ Profit: −$13.49 (−5% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−2% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 16 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "thin",
+   "profit_ebay": -13.49,
+   "profit_local": 36.33,
+   "roi": -0.045,
+   "market_usd": 259.06,
+   "published": "2025-08-22",
+   "plain": "🤔 Thin margin: −$13.49 (−5%) on eBay · sells for ~$372.45 CAD"
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece CG - OP06 - Wings of the Captain Booster Box (Boîte de 24 paquets)",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959798509",
@@ -352,6 +407,33 @@
    "market_usd": 368.82,
    "published": "2024-03-15",
    "plain": "🤔 Thin margin: −$51.25 (−11%) on eBay · sells for ~$530.25 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP12 - Legacy Of the Master Booster Box (Caisse de 12 boîtes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=49418775986413",
+   "price": 3099.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "risky",
+   "buy_score": 54,
+   "buy_reasons": [
+    "⚠ Profit: −$261.49 (−7% return) after tax, fees and shipping",
+    "✓ Market price steady (+0% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 16 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "thin",
+   "profit_ebay": -261.49,
+   "profit_local": 249.17,
+   "roi": -0.073,
+   "market_usd": 2947.1,
+   "published": "2025-08-22",
+   "plain": "🤔 Thin margin: −$261.49 (−7%) on eBay · sells for ~$4,237.05 CAD"
   },
   {
    "category": "Pokémon",
@@ -399,17 +481,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Flowing Fists Prerelease - Saturday January 23rd - 12:00 PM - Montreal [2027]",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-flowing-fists-prerelease-saturday-january-23rd-1200-pm-montreal-2027",
-   "price": 45.0,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon TCG: League Battle Deck - Mega Greninja EX",
    "store": "Face to Face Games (Montreal store + online)",
    "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-mega-greninja-ex",
@@ -418,6 +489,17 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Flowing Fists Prerelease - Saturday January 23rd - 12:00 PM - Montreal [2027]",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-flowing-fists-prerelease-saturday-january-23rd-1200-pm-montreal-2027",
+   "price": 45.0,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -718,6 +800,28 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - Mega Greninja ex Premium Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
+   "price": 64.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - Sword & Shield - Ultra Premium Collection - Charizard",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-sword-shield-ultra-premium-collection-charizard",
@@ -759,28 +863,6 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - Mega Greninja ex Premium Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
-   "price": 64.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -914,23 +996,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1110,27 +1175,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
+   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
    "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
-   "price": 49.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1181,7 +1229,7 @@
    "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
-   "price": 49.95,
+   "price": 34.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1212,6 +1260,40 @@
   },
   {
    "category": "One Piece",
+   "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
+   "price": 39.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
+   "price": 49.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
    "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Straw Hat Crew",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-straw-hat-crew",
@@ -1232,7 +1314,7 @@
    "title": "One Piece CG - PRB01 - The Best Premium Booster Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-the-best-premium-booster-box",
-   "price": 89.95,
+   "price": 59.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -3897,6 +3979,33 @@
    "plain": "❌ Not worth flipping: −$16.80 (−56%) on eBay · sells for ~$23.61 CAD"
   },
   {
+   "category": "One Piece",
+   "title": "One Piece CG - DP12 - The World's Strongest Warriors Double Pack Vol 12 Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-dp12-the-worlds-strongest-warriors-double-pack-vol-12-box",
+   "price": 49.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 17,
+   "buy_reasons": [
+    "✗ Profit: −$16.89 (−29% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−1% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -16.89,
+   "profit_local": -4.47,
+   "roi": -0.294,
+   "market_usd": 40.93,
+   "published": "2026-08-28",
+   "plain": "❌ Not worth flipping: −$16.89 (−29%) on eBay · sells for ~$58.85 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokémon - 30th Celebration - Battle Decks",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -4659,33 +4768,6 @@
    "low_listed_cad": 48.88
   },
   {
-   "category": "One Piece",
-   "title": "One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box",
-   "price": 59.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 17,
-   "buy_reasons": [
-    "✗ Profit: −$27.71 (−40% return) after tax, fees and shipping",
-    "✓ Market price steady (+1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 23% under the average sale: sellers are undercutting",
-    "✓ Set is 16 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -27.71,
-   "profit_local": -15.19,
-   "roi": -0.402,
-   "market_usd": 41.53,
-   "published": "2025-08-22",
-   "plain": "❌ Not worth flipping: −$27.71 (−40%) on eBay · sells for ~$59.71 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokemon - 30th Celebration - Tin - Sylveon ex",
    "store": "401 Games (online, ships to Montreal)",
@@ -5170,33 +5252,6 @@
    "market_usd": 16.49,
    "published": "2024-12-13",
    "plain": "❌ Not worth flipping: −$38.57 (−75%) on eBay · sells for ~$23.71 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - DP12 - The World's Strongest Warriors Double Pack Vol 12 Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-dp12-the-worlds-strongest-warriors-double-pack-vol-12-box",
-   "price": 69.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 17,
-   "buy_reasons": [
-    "✗ Profit: −$39.88 (−50% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -39.88,
-   "profit_local": -27.46,
-   "roi": -0.496,
-   "market_usd": 40.93,
-   "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$39.88 (−50%) on eBay · sells for ~$58.85 CAD"
   },
   {
    "category": "Pokémon",
@@ -5721,34 +5776,6 @@
    "market_usd": 86.69,
    "published": "2024-12-13",
    "plain": "❌ Not worth flipping: −$57.50 (−38%) on eBay · sells for ~$124.63 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP12 - Legacy Of the Master Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=48591489892589",
-   "price": 299.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$59.48 (−17% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−2% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 16 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -59.48,
-   "profit_local": -9.66,
-   "roi": -0.172,
-   "market_usd": 259.06,
-   "published": "2025-08-22",
-   "plain": "❌ Not worth flipping: −$59.48 (−17%) on eBay · sells for ~$372.45 CAD"
   },
   {
    "category": "Pokémon",
@@ -7059,33 +7086,6 @@
    "match": "Celebrations Ultra-Premium Collection",
    "confidence": "exact",
    "low_listed_cad": 1581.47
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP12 - Legacy Of the Master Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=49418775986413",
-   "price": 3499.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 27,
-   "buy_reasons": [
-    "✗ Profit: −$721.39 (−18% return) after tax, fees and shipping",
-    "✓ Market price steady (+0% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 16 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -721.39,
-   "profit_local": -210.73,
-   "roi": -0.179,
-   "market_usd": 2947.1,
-   "published": "2025-08-22",
-   "plain": "❌ Not worth flipping: −$721.39 (−18%) on eBay · sells for ~$4,237.05 CAD"
   },
   {
    "category": "One Piece",
