@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-24 01:38 UTC)
+# Opportunity scan (2026-12-24 03:17 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -98,7 +98,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Binder Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-binder-collection-1) | CardChasers | $63.99 | $-27.00 | $-13.66 | -37% |
 | skip | [Pokémon: Pokémon - Scarlet & Violet Prismatic Evolutions - Poster Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection) | Rémi Card Trader | $54.95 | $-27.35 | $-15.65 | -43% |
 | skip | [Pokémon: Pokemon - Scarlet and Violet - Prismatic Evolutions - Poster Collectio](https://store.401games.ca/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection) | 401 Games | $54.95 | $-27.35 | $-15.65 | -43% |
-| skip | [Pokémon: Pokémon TCG: 30th Celebration Battle Decks Espeon EX](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-battle-decks-espeon-ex) | CardChasers | $39.99 | $-27.64 | $-18.61 | -60% |
 | skip | [One Piece: One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box](https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box) | Rémi Card Trader | $59.95 | $-27.71 | $-15.19 | -40% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Tin - Sylveon ex](https://store.401games.ca/products/pokemon-30th-celebration-tin-sylveon-ex) | 401 Games | $54.95 | $-27.77 | $-16.13 | -44% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Sylv](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-sylveon) | Face to Face Games | $59.99 | $-27.96 | $-15.47 | -40% |
@@ -118,6 +117,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece Card Game - Adventure on Kami's Island - Double Pack Set - V](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-10) | 401 Games | $59.95 | $-35.39 | $-24.04 | -51% |
 | skip | [One Piece: One Piece Card Game - Kingdoms of Intrigue - Double Pack Set - Vol.1](https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-1) | 401 Games | $99.95 | $-36.01 | $-17.73 | -31% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Perfect Order - Booster Bundle](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-bundle) | Face to Face Games | $59.99 | $-36.24 | $-25.02 | -52% |
+| skip | [Pokémon: POKEMON ME03 PERFECT ORDER BOOSTER BUNDLE](https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-booster-bundle) | Poké Jeux | $59.99 | $-36.24 | $-25.02 | -52% |
 | skip | [Pokémon: (Pre-Order WAVE 2 2027-01-04) POKEMON 30TH CELEBRATION BINDER COLLECTI](https://www.pokejeux.ca/products/pre-order-wave-2-2027-01-04-pokemon-30th-celebration-binder-collection-copie) | Poké Jeux | $72.99 | $-37.35 | $-24.01 | -44% |
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Poster Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-poster-collection) | CardChasers | $56.99 | $-38.34 | $-27.96 | -58% |
 | skip | [One Piece: One Piece Card Game - Emperors in the New World Booster Pack](https://store.401games.ca/products/one-piece-card-game-set-09-booster-pack-pre-order) | 401 Games | $44.95 | $-38.57 | $-30.34 | -75% |
@@ -214,21 +214,21 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 
-163 more items in stock have no price data.
+162 more items in stock have no price data.
 
 ## Shops
 
 - Card Brawlers (Montreal, 514-495-7758): 12 matching items in stock
 - Face to Face Games (Montreal store + online): 24 matching items in stock
-- CardChasers (Laval, 1712 boul. des Laurentides): 29 matching items in stock
+- CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 62 matching items in stock
 - 401 Games (online, ships to Montreal): 44 matching items in stock
-- Poké Jeux (online, Québec): 21 matching items in stock
+- Poké Jeux (online, Québec): 22 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 3 matching items in stock
 - One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 10 matching items in stock
 - One Piece @ 401 Games (online, ships to Montreal): 36 matching items in stock
-- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 40 matching items in stock
+- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 39 matching items in stock
 - Pop Mart @ Tiny Boxes (online, Canada): 88 matching items in stock
 - Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758): 3 matching items in stock
 - Retiring LEGO @ Mastermind Toys (online + stores): 0 matching items in stock
