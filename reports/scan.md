@@ -1,21 +1,27 @@
-# Opportunity scan (2026-12-24 15:18 UTC)
+# Opportunity scan (2026-12-24 16:16 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
 | Verdict | Item | Shop | Price | Profit eBay | Profit local | Return |
 |---|---|---|---|---|---|---|
+| worth | [One Piece: One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy) | 401 Games | $119.95 | $36.77 | $69.67 | 27% |
 | worth | [One Piece: One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box](https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box) | Rémi Card Trader | $54.95 | $18.73 | $37.46 | 30% |
 | worth | [One Piece: One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box](https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box) | Rémi Card Trader | $29.95 | $13.76 | $27.35 | 40% |
 | worth | [Pokémon: Pokémon - Mega Evolution - Flowing Fists - 3 Pack Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister) | Rémi Card Trader | $17.95 | $10.61 | $21.61 | 51% |
+| thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse d](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653) | Rémi Card Trader | $2,699.95 | $131.05 | $631.42 | 4% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - 3 Pack Blister (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister) | 401 Games | $19.95 | $8.31 | $19.31 | 36% |
 | thin | [One Piece: One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box](https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box) | Rémi Card Trader | $29.95 | $6.78 | $19.30 | 20% |
 | thin | [Pokémon: (Pre-Order) SLEEVED POKEMON ME07 FLOWING FISTS PACK](https://www.pokejeux.ca/products/pre-order-sleeved-pokemon-me07-flowing-fists-pack) | Poké Jeux | $7.99 | $6.07 | $14.62 | 66% |
 | thin | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Checklane Blister](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister) | CardChasers | $9.99 | $4.49 | $13.15 | 39% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Checklane Blister](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | 401 Games | $6.95 | $2.65 | $10.50 | 33% |
+| thin | [One Piece: One Piece CG - ST23 - Shanks Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st23-starter-deck) | Rémi Card Trader | $39.95 | $-0.21 | $12.99 | 0% |
 | thin | [One Piece: One Piece Card Game - Adventure on Kami's Island Booster Box](https://store.401games.ca/products/one-piece-card-game-set-15-booster-box) | 401 Games | $249.95 | $-12.00 | $36.28 | -4% |
 | thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117) | Rémi Card Trader | $249.95 | $-12.00 | $36.28 | -4% |
 | thin | [One Piece: One Piece CG - OP12 - Legacy Of the Master Booster Box (Boîte de 24 pa](https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=48591489892589) | Rémi Card Trader | $259.95 | $-13.49 | $36.33 | -4% |
+| thin | [One Piece: One Piece CG - OP13 - Carrying On His Will Booster Box (Boîte de 24 pa](https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166208749) | Rémi Card Trader | $399.95 | $-15.89 | $58.14 | -4% |
 | thin | [One Piece: One Piece CG - OP06 - Wings of the Captain Booster Box (Boîte de 24 pa](https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959798509) | Rémi Card Trader | $399.95 | $-51.25 | $17.38 | -11% |
+| thin | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Caisse de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=50599132823789) | Rémi Card Trader | $2,899.95 | $-113.13 | $385.08 | -3% |
+| thin | [One Piece: One Piece CG - OP05 - Awakening of the New Era Booster Box (Boîte de 2](https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=47695787589869) | Rémi Card Trader | $1,099.95 | $-149.77 | $26.74 | -12% |
 | thin | [One Piece: One Piece CG - OP12 - Legacy Of the Master Booster Box (Caisse de 12 b](https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=49418775986413) | Rémi Card Trader | $3,099.95 | $-261.49 | $249.17 | -7% |
 | check | [Pokémon: Pokémon - Mega Evolution - Flowing Fists - Sleeved Booster Pack](https://remicardtrader.ca/products/pokemon-mega-evolution-flowing-fists-sleeved-booster-pack) | Rémi Card Trader | $5.95 | $8.41 | $16.97 | 123% |
 | check | [Pokémon: Pokémon - Mega Evolution Delta Reign - Checklane Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-delta-reign-checklane-blister) | Rémi Card Trader | $6.95 | $7.98 | $16.65 | 100% |
@@ -24,6 +30,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | check | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Sleeved Booster Pack (24 Pa](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-sleeved-booster-pack-24-pack-bundle) | 401 Games | $159.95 | $-168.65 | $-160.09 | -92% |
 | check | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Sleeved Booster Pack (24 Pack](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-sleeved-booster-pack-24-pack-bundle) | 401 Games | $159.95 | $-181.94 | $-175.41 | -99% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Checklane Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | Rémi Card Trader | $10.95 | $-1.95 | $5.90 | -16% |
+| skip | [One Piece: One Piece CG - DP11 - Double Pack Vol 11 Box](https://remicardtrader.ca/products/one-piece-cg-dp11-double-pack-vol-11-box) | Rémi Card Trader | $24.95 | $-2.32 | $7.93 | -8% |
 | skip | [Pokémon: (Pre-Order) POKEMON ME07 FLOWING FISTS 3PK BLISTER](https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-3pk-blister) | Poké Jeux | $29.99 | $-3.23 | $7.77 | -9% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Checklane Blister - Spritzee](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-checklane-blister-spritzee) | 401 Games | $6.95 | $-5.22 | $1.43 | -65% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Sleeved Booster Pack](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-sleeved-booster-pack) | 401 Games | $6.95 | $-5.61 | $0.98 | -70% |
@@ -42,14 +49,15 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Blister Pack - Checklane B](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-blister-pack-checklane-blister-spritzee-promo-card) | Face to Face Games | $8.99 | $-7.56 | $-0.92 | -73% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Sleeved Pack](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-sleeved-pack) | Rémi Card Trader | $8.95 | $-7.91 | $-1.32 | -77% |
 | skip | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Paquet d](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426651885) | Rémi Card Trader | $10.95 | $-8.01 | $-1.09 | -64% |
-| skip | [One Piece: One Piece CG - DP11 - Double Pack Vol 11 Box](https://remicardtrader.ca/products/one-piece-cg-dp11-double-pack-vol-11-box) | Rémi Card Trader | $29.95 | $-8.07 | $2.18 | -23% |
 | skip | [Pokémon: Pokemon TCG - Delta Reign - Sleeved Booster Pack](https://cardbrawlers.com/products/delta-reign-sleeved-booster-pack) | Card Brawlers | $8.99 | $-8.37 | $-1.85 | -81% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Sleeved Booster Pack](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-pack) | CardChasers | $8.99 | $-8.37 | $-1.85 | -81% |
 | skip | [One Piece: One Piece Card Game - Starter Deck - ST30 Ace and Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st30) | 401 Games | $29.95 | $-9.02 | $1.08 | -26% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Booster Bundle (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-booster-bundle) | 401 Games | $39.95 | $-9.76 | $1.99 | -21% |
+| skip | [One Piece: One Piece CG - SD01 - Set Sail Starter Deck Set](https://remicardtrader.ca/products/one-piece-cg-sd01-set-sail-starter-deck-set) | Rémi Card Trader | $19.95 | $-9.91 | $-1.69 | -43% |
 | skip | [Pokémon: Pokemon TCG - Perfect Order - Booster pack](https://cardbrawlers.com/products/pokemon-tcg-perfect-order-blister-pack-max-5-per-customer-preorder-wave-1-march-27-2026) | Card Brawlers | $9.99 | $-10.39 | $-3.99 | -90% |
 | skip | [Pokémon: Scarlet & Violet: Prismatic Evolutions - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-prismatic-evolutions-booster-pack) | Poké Jeux | $17.95 | $-10.42 | $-2.64 | -50% |
 | skip | [One Piece: One Piece CG - OP06 - Wings of the Captain Booster Box (Paquet de 12 c](https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959831277) | Rémi Card Trader | $17.95 | $-10.45 | $-2.67 | -51% |
+| skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Paquet de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420963053) | Rémi Card Trader | $12.95 | $-11.83 | $-5.13 | -79% |
 | skip | [One Piece: One Piece OP-17 The World's Strongest Warriors - Booster Pack](https://www.facetofacegames.com/products/one-piece-op-17-the-worlds-strongest-warriors-booster-pack) | Face to Face Games | $13.99 | $-12.53 | $-5.76 | -78% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Battle Deck - Umbreon ex](https://store.401games.ca/products/pokemon-30th-celebration-battle-deck-umbreon-ex) | 401 Games | $29.95 | $-12.59 | $-3.03 | -37% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Booster Bundle](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-booster-bundle) | 401 Games | $42.95 | $-13.10 | $-1.34 | -26% |
@@ -58,15 +66,14 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece CG - OP10 - Royal Blood Booster Box (Paquet de 12 cartes)](https://remicardtrader.ca/products/one-piece-op-10-royal-blood-booster-box?variant=47888523755757) | Rémi Card Trader | $16.95 | $-13.71 | $-6.60 | -70% |
 | skip | [One Piece: One Piece CG - ST29 - Egghead Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st29-egghead-starter-deck) | Rémi Card Trader | $39.95 | $-13.71 | $-2.56 | -30% |
 | skip | [Pokémon: Pokémon TCG - Mega Evolution - Ascended heroes - Booster Pack](https://www.pokejeux.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack) | Poké Jeux | $17.95 | $-14.11 | $-6.88 | -68% |
-| skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Paquet de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420963053) | Rémi Card Trader | $14.95 | $-14.13 | $-7.43 | -82% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Mini Tin](https://remicardtrader.ca/products/pokemon-30th-celebration-mini-tin) | Rémi Card Trader | $29.95 | $-14.23 | $-4.92 | -41% |
 | skip | [One Piece: One Piece Starter Deck - ST30 - Ace & Luffy - RED/GREEN](https://www.facetofacegames.com/products/one-piece-starter-deck-st30-ace-luffy-redgreen) | Face to Face Games | $34.99 | $-14.82 | $-4.71 | -37% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Knock Out Collection Box](https://remicardtrader.ca/products/pokemon-30th-celebration-knock-out-collection) | Rémi Card Trader | $29.95 | $-15.22 | $-6.06 | -44% |
 | skip | [Pokémon: Pokemon TCG - Delta Reign - Booster Bundle](https://cardbrawlers.com/products/delta-reign-booster-bundle) | Card Brawlers | $44.99 | $-15.45 | $-3.68 | -30% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Booster Bundle](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle) | Face to Face Games | $44.99 | $-15.45 | $-3.68 | -30% |
+| skip | [One Piece: One Piece CG - OP13 - Carrying On His Will Booster Box (Paquet de 12 c](https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166241517) | Rémi Card Trader | $19.95 | $-15.78 | $-8.46 | -69% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Pokemon EX Box](https://remicardtrader.ca/products/pokemon-30th-celebration-pokemon-ex-box) | Rémi Card Trader | $54.95 | $-16.11 | $-2.70 | -26% |
 | skip | [Pokémon: Pokémon - Mega Evolution Ascended Heroes - Booster Pack](https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-booster-pack) | Rémi Card Trader | $19.95 | $-16.41 | $-9.18 | -72% |
-| skip | [One Piece: One Piece CG - SD01 - Set Sail Starter Deck Set](https://remicardtrader.ca/products/one-piece-cg-sd01-set-sail-starter-deck-set) | Rémi Card Trader | $25.95 | $-16.80 | $-8.59 | -56% |
 | skip | [One Piece: One Piece CG - DP12 - The World's Strongest Warriors Double Pack Vol 1](https://remicardtrader.ca/products/one-piece-cg-dp12-the-worlds-strongest-warriors-double-pack-vol-12-box) | Rémi Card Trader | $49.95 | $-16.89 | $-4.47 | -29% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Battle Decks](https://remicardtrader.ca/products/pokemon-30th-celebration-battle-decks) | Rémi Card Trader | $30.95 | $-17.24 | $-8.22 | -48% |
 | skip | [One Piece: One Piece Card Game - The Dominance of God - Double Pack Set - Vol. 13](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-13) | 401 Games | $34.95 | $-18.27 | $-8.70 | -46% |
@@ -82,7 +89,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: POKEMON 30TH CELEBRATION KNOCK OUT COLLECTION](https://www.pokejeux.ca/products/pre-order-pokemon-30th-celebration-knock-out-collection) | Poké Jeux | $34.99 | $-21.01 | $-11.85 | -52% |
 | skip | [Pokémon: (Pre-Order) POKEMON ME07 FLOWING FISTS BOOSTER BUNDLE](https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-booster-bundle) | Poké Jeux | $49.99 | $-21.30 | $-9.55 | -37% |
 | skip | [One Piece: One Piece Card Game - Wings of the Captain - Double Pack Vol.3](https://store.401games.ca/products/one-piece-card-game-double-pack-vol-3) | 401 Games | $89.95 | $-21.51 | $-2.78 | -21% |
-| skip | [One Piece: One Piece CG - OP13 - Carrying On His Will Booster Box (Paquet de 12 c](https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166241517) | Rémi Card Trader | $24.95 | $-21.53 | $-14.21 | -75% |
 | skip | [Pokémon: Pokémon TCG: League Battle Deck - 30th Celebration - Espeon ex](https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-espeon-ex) | Face to Face Games | $34.99 | $-21.89 | $-12.86 | -54% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Poster Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-poster-collection) | Rémi Card Trader | $42.95 | $-22.20 | $-11.82 | -45% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Binder Collection](https://store.401games.ca/products/pokemon-30th-celebration-binder-collection) | 401 Games | $59.95 | $-22.36 | $-9.02 | -32% |
@@ -93,8 +99,8 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: POKEMON ME03 PERFECT ORDER 3PK BLISTER](https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-3pk-blister) | Poké Jeux | $34.99 | $-24.30 | $-15.65 | -60% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Meganium ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-meganium-ex) | 401 Games | $54.95 | $-24.43 | $-12.29 | -39% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Emboar ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-emboar-ex) | 401 Games | $54.95 | $-24.54 | $-12.42 | -39% |
-| skip | [One Piece: One Piece Card Game - Starter Deck - ST33 BLUE Kuzan](https://store.401games.ca/products/one-piece-card-game-starter-deck-st33-blue-kuzan) | 401 Games | $29.95 | $-24.91 | $-17.23 | -72% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Figure Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-figure-collection) | Rémi Card Trader | $69.95 | $-25.64 | $-11.04 | -32% |
+| skip | [One Piece: One Piece CG - OP05 - Awakening of the New Era Booster Box (Paquet de ](https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=47695787622637) | Rémi Card Trader | $49.95 | $-25.93 | $-14.90 | -45% |
 | skip | [One Piece: One Piece Card Game - The Azure Sea's - Double Pack Set - Vol. 9](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-9) | 401 Games | $49.95 | $-26.36 | $-15.39 | -46% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Elite Trainer Box (Pre-Orde](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-elite-trainer-box) | 401 Games | $89.95 | $-26.64 | $-8.69 | -26% |
 | skip | [One Piece: One Piece Card Game - Starter Deck - ST01 - Straw Hat Crew](https://store.401games.ca/products/one-piece-card-game-starter-deck-straw-hat-crew) | 401 Games | $69.95 | $-26.70 | $-12.27 | -33% |
@@ -116,7 +122,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece CG - OP09 - Emperors In The New World Booster Box (Paquet de](https://remicardtrader.ca/products/one-piece-emperors-in-the-new-world-booster-box?variant=47508784972013) | Rémi Card Trader | $39.95 | $-32.82 | $-24.60 | -72% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Binder Collection](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-binder-collection) | Face to Face Games | $69.99 | $-33.90 | $-20.56 | -42% |
 | skip | [One Piece: One Piece Starter Deck Buggy ST-25](https://www.cardchasersmtl.com/products/one-piece-starter-deck-buggy-st-25) | CardChasers | $69.99 | $-34.07 | $-20.76 | -42% |
-| skip | [One Piece: One Piece CG - ST23 - Shanks Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st23-starter-deck) | Rémi Card Trader | $69.95 | $-34.71 | $-21.50 | -43% |
+| skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Boîte de 24 p](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420930285) | Rémi Card Trader | $249.95 | $-35.32 | $9.41 | -12% |
 | skip | [One Piece: One Piece Card Game - Adventure on Kami's Island - Double Pack Set - V](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-10) | 401 Games | $59.95 | $-35.39 | $-24.04 | -51% |
 | skip | [One Piece: One Piece Card Game - Kingdoms of Intrigue - Double Pack Set - Vol.1](https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-1) | 401 Games | $99.95 | $-36.01 | $-17.73 | -31% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Perfect Order - Booster Bundle](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-bundle) | Face to Face Games | $59.99 | $-36.24 | $-25.02 | -52% |
@@ -130,14 +136,12 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon Scarlet & Violet Prismatic Evolutions Tech Sticker Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-tech-sticker-collection) | Rémi Card Trader | $69.95 | $-41.86 | $-29.74 | -52% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Tech Sticker Collection: Alolan Exegg](https://cardbrawlers.com/products/30th-celebration-tech-sticker-collection-alolan-exeggutor) | Card Brawlers | $59.99 | $-44.32 | $-34.33 | -64% |
 | skip | [One Piece: One Piece Starter Deck EX Luffy & Ace ST-30](https://www.cardchasersmtl.com/products/one-piece-starter-deck-ex-luffy-ace-st-30) | CardChasers | $60.99 | $-44.71 | $-34.60 | -64% |
-| skip | [One Piece: One Piece CG - ST25 - Buggy Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st25-starter-deck) | Rémi Card Trader | $79.95 | $-45.52 | $-32.21 | -50% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Tech Sticker Collection: Lucario (MAX](https://cardbrawlers.com/products/30th-celebration-tech-sticker-collection-lucario) | Card Brawlers | $59.99 | $-46.31 | $-36.63 | -67% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Booster Bundle](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-booster-bundle) | Rémi Card Trader | $69.95 | $-47.69 | $-36.47 | -59% |
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Figure Collection – Mew](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-figure-collection-mew) | CardChasers | $89.99 | $-48.68 | $-34.09 | -47% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Ditto Premium Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-ditto-premium-collection) | Rémi Card Trader | $109.95 | $-50.15 | $-32.28 | -40% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Ditto Premium Collection](https://store.401games.ca/products/pokemon-30th-celebration-ditto-premium-collection) | 401 Games | $109.95 | $-50.15 | $-32.28 | -40% |
 | skip | [One Piece: One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol](https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2) | 401 Games | $249.95 | $-52.28 | $-10.14 | -18% |
-| skip | [One Piece: One Piece CG - ST19 - Smoker Starter Deck](https://remicardtrader.ca/products/one-piece-cg-st19-smoker-starter-deck) | Rémi Card Trader | $94.95 | $-52.78 | $-37.94 | -48% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Elite Trainer Box](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-elite-trainer-box) | Rémi Card Trader | $99.95 | $-53.08 | $-37.41 | -46% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Booster Bundle](https://remicardtrader.ca/products/pokemon-30th-celebration-booster-bundle) | Rémi Card Trader | $99.95 | $-53.32 | $-37.68 | -46% |
 | skip | [Pokémon: Pokémon TCG: Ascended Heroes Mega EX Tins](https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-ex-tins) | CardChasers | $79.99 | $-53.33 | $-41.21 | -58% |
@@ -165,7 +169,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - Scarlet and Violet - Prismatic Evolutions - Elite Trainer Bo](https://store.401games.ca/products/pokemon-scarlet-and-violet-prismatic-evolution-elite-trainer-box) | 401 Games | $199.95 | $-83.14 | $-54.50 | -36% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Elite Trainer Box](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box) | Face to Face Games | $129.99 | $-84.09 | $-67.89 | -56% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Booster Box](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box) | Face to Face Games | $239.99 | $-90.65 | $-56.13 | -33% |
-| skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Boîte de 24 p](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420930285) | Rémi Card Trader | $299.95 | $-92.80 | $-48.08 | -27% |
 | skip | [One Piece: One Piece Card Game - Extra Booster 05 - Heroines Edition Vol.2 Booste](https://store.401games.ca/products/one-piece-card-game-extra-booster-05-heroines-edition-vol-2-booster-box) | 401 Games | $249.95 | $-93.15 | $-57.25 | -32% |
 | skip | [Pokémon: Pokémon - Mega Evolution Ascended Heroes - Elite Trainer Box](https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-elite-trainer-box) | Rémi Card Trader | $209.95 | $-95.64 | $-67.15 | -40% |
 | skip | [Pokémon: Pokemon TCG - Delta Reign - Booster Box](https://cardbrawlers.com/products/delta-reign-booster-box) | Card Brawlers | $249.99 | $-102.15 | $-67.63 | -36% |
@@ -178,7 +181,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: Prismatic Evolutions Super Premium Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-prismatic-evolutions-super-premium-collection) | CardChasers | $339.99 | $-110.07 | $-60.95 | -28% |
 | skip | [Pokémon: Pokémon - Mega Evolution Ascended Heroes - Premium Poster Collection](https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-premium-poster-collection) | Rémi Card Trader | $209.95 | $-118.52 | $-93.53 | -49% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions Super-Premium Col](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection) | Face to Face Games | $349.99 | $-121.57 | $-72.45 | -30% |
-| skip | [One Piece: One Piece CG - OP13 - Carrying On His Will Booster Box (Boîte de 24 pa](https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166208749) | Rémi Card Trader | $499.95 | $-130.86 | $-56.83 | -23% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Elite Trainer Box (Pokémon Ce](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-elite-trainer-box-pokemon-center) | Rémi Card Trader | $169.95 | $-133.56 | $-117.89 | -68% |
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Ultra-Premium Collection – Night](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night) | CardChasers | $449.99 | $-133.75 | $-68.93 | -26% |
 | skip | [One Piece: One Piece Card Game - Royal Blood Booster Box](https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order) | 401 Games | $349.95 | $-137.33 | $-90.62 | -34% |
@@ -207,14 +209,13 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - Scarlet and Violet - 151 - Ultra Premium Collection](https://store.401games.ca/products/pokemon-scarlet-violet-151-ultra-premium-collection) | 401 Games | $1,199.95 | $-484.53 | $-341.59 | -35% |
 | skip | [Pokémon: Pokémon Scarlet & Violet 151 Ultra Premium Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-151-ultra-premium-collection) | Rémi Card Trader | $1,299.95 | $-599.50 | $-456.56 | -40% |
 | skip | [Pokémon: Pokemon - Celebrations - Ultra Premium Collection](https://store.401games.ca/products/pokemon-celebrations-ultra-premium-collection) | 401 Games | $1,499.95 | $-637.60 | $-465.35 | -37% |
-| skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Caisse de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=50599132823789) | Rémi Card Trader | $3,499.95 | $-802.98 | $-304.77 | -20% |
 | skip | [Pokémon: Pokémon TCG: Celebrations Ultra Premium Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-celebrations-ultra-premium-collection) | CardChasers | $1,799.99 | $-982.57 | $-810.32 | -48% |
 | skip | [Pokémon: POKEMON CELEBRATIONS ULTRA-PREMIUM COLLECTION (Special Order)](https://www.pokejeux.ca/products/pokemon-celebrations-ultra-premium-collection-special-order) | Poké Jeux | $1,937.99 | $-1,141.24 | $-968.99 | -51% |
 | skip | [Retiring LEGO: LEGO® - Icons - Transformers: Bumblebee - Building Kit - 10338](https://cardbrawlers.com/products/lego-icons-transformers-bumblebee-building-kit-10338) | Card Brawlers | $119.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 
-161 more items in stock have no price data.
+160 more items in stock have no price data.
 
 ## Shops
 
