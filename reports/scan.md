@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-24 04:22 UTC)
+# Opportunity scan (2026-12-24 05:22 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -214,14 +214,14 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 
-162 more items in stock have no price data.
+161 more items in stock have no price data.
 
 ## Shops
 
 - Card Brawlers (Montreal, 514-495-7758): 12 matching items in stock
 - Face to Face Games (Montreal store + online): 24 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
-- Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 62 matching items in stock
+- Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 61 matching items in stock
 - 401 Games (online, ships to Montreal): 44 matching items in stock
 - Poké Jeux (online, Québec): 22 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
