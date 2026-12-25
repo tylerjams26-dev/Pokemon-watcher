@@ -1,12 +1,14 @@
 ﻿Section,Item,Where,Shelf price,You pay (tax in),Resells for,Profit selling locally,Profit on eBay,Worth it up to,Qty,Total profit (local),Link
-"Plan: $1,200 by 2027-01-15",30th Celebration Elite Trainer Box,at store price ($69.99),,80.47,,73.96,48.1,,9,665.64,
+"Plan: $1,200 by 2027-01-15",30th Celebration Elite Trainer Box,at store price ($69.99),,80.47,,73.96,48.1,,6,443.76,
 "Plan: $1,200 by 2027-01-15",One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box,Rémi Card Trader,,34.44,,27.19,13.62,,4,108.76,https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box
 "Plan: $1,200 by 2027-01-15",One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box,Rémi Card Trader,,63.18,,37.2,18.5,,4,148.8,https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box
 "Plan: $1,200 by 2027-01-15",One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy,401 Games,,137.91,,69.12,36.29,,2,138.24,https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy
 "Plan: $1,200 by 2027-01-15",Pokemon - Mega Evolution - Perfect Order - Checklane Blister,401 Games,,7.99,,10.45,2.61,,5,52.25,https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister
 "Plan: $1,200 by 2027-01-15",Pokémon TCG: Mega Evolution Delta Reign Checklane Blister,CardChasers,,11.49,,13.07,4.42,,5,65.35,https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister
 "Plan: $1,200 by 2027-01-15",One Piece CG - DP04 - 500 Years In The Future Double Pack Vol 4 Box,Rémi Card Trader,,57.43,,22.76,6.74,,4,91.04,https://remicardtrader.ca/products/one-piece-cg-double-pack-vol-4
-Plan total,,,,1717.64,,,696.05,,,1270.08,
+"Plan: $1,200 by 2027-01-15",One Piece Card Game - Adventure on Kami's Island Booster Box,401 Games,,287.38,,40.06,-8.72,,2,80.12,https://store.401games.ca/products/one-piece-card-game-set-15-booster-box
+"Plan: $1,200 by 2027-01-15",One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de 24 paquets),Rémi Card Trader,,287.38,,40.06,-8.72,,2,80.12,https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117
+Plan total,,,,2625.75,,,516.88,,,1208.44,
 Store price targets,30th Celebration Elite Trainer Box,"Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",69.99,80.47,154.43,73.96,48.1,93.19,,,
 Store price targets,30th Celebration Booster Bundle,"Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",39.99,45.98,73.8,27.82,12.64,42.29,,,
 Store price targets,30th Celebration Ultra-Premium Collection,"Walmart, Costco, EB Games, Best Buy, Toys R Us, Pokémon Center",,,408.38,,,252.86,,,
@@ -21,3 +23,5 @@ Your shops,Pokemon - Mega Evolution - Perfect Order - Checklane Blister,401 Game
 Your shops,Pokémon TCG: Mega Evolution Delta Reign Checklane Blister,CardChasers,9.99,11.49,,13.07,4.42,,,,https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister
 Your shops (pre-order),Pokemon - Mega Evolution - Flowing Fists - 3 Pack Blister (Pre-Order),401 Games,19.95,22.94,,18.97,8.01,,,,https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister
 Your shops,One Piece CG - DP04 - 500 Years In The Future Double Pack Vol 4 Box,Rémi Card Trader,49.95,57.43,,22.76,6.74,,,,https://remicardtrader.ca/products/one-piece-cg-double-pack-vol-4
+Your shops,One Piece Card Game - Adventure on Kami's Island Booster Box,401 Games,249.95,287.38,,40.06,-8.72,,,,https://store.401games.ca/products/one-piece-card-game-set-15-booster-box
+Your shops,One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de 24 paquets),Rémi Card Trader,249.95,287.38,,40.06,-8.72,,,,https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117

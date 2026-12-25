@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-25 01:50 UTC)
+# Opportunity scan (2026-12-25 03:31 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -7,17 +7,18 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | worth | [One Piece: One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy) | 401 Games | $119.95 | $36.29 | $69.12 | 26% |
 | worth | [One Piece: One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box](https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box) | Rémi Card Trader | $54.95 | $18.50 | $37.20 | 29% |
 | worth | [One Piece: One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box](https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box) | Rémi Card Trader | $29.95 | $13.62 | $27.19 | 40% |
+| thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse d](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653) | Rémi Card Trader | $2,699.95 | $131.49 | $631.94 | 4% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - 3 Pack Blister (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister) | 401 Games | $19.95 | $8.01 | $18.97 | 35% |
 | thin | [One Piece: One Piece CG - DP04 - 500 Years In The Future Double Pack Vol 4 Box](https://remicardtrader.ca/products/one-piece-cg-double-pack-vol-4) | Rémi Card Trader | $49.95 | $6.74 | $22.76 | 12% |
 | thin | [One Piece: One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box](https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box) | Rémi Card Trader | $29.95 | $6.66 | $19.16 | 19% |
 | thin | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Checklane Blister](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister) | CardChasers | $9.99 | $4.42 | $13.07 | 38% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Checklane Blister](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | 401 Games | $6.95 | $2.61 | $10.45 | 33% |
 | thin | [One Piece: One Piece Card Game - Adventure on Kami's Island Booster Box](https://store.401games.ca/products/one-piece-card-game-set-15-booster-box) | 401 Games | $249.95 | $-8.72 | $40.06 | -3% |
+| thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117) | Rémi Card Trader | $249.95 | $-8.72 | $40.06 | -3% |
 | check | [One Piece: One Piece CG - OP09 - Emperors In The New World Booster Box](https://remicardtrader.ca/products/one-piece-emperors-in-the-new-world-booster-box) | Rémi Card Trader | $39.95 | $591.95 | $695.61 | 1289% |
 | check | [One Piece: One Piece CG - OP13 - Carrying On His Will Booster Box](https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box) | Rémi Card Trader | $19.95 | $424.06 | $498.56 | 1849% |
 | check | [One Piece: One Piece CG - OP06 - Wings of the Captain Booster Box](https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box) | Rémi Card Trader | $17.95 | $386.86 | $455.33 | 1874% |
 | check | [One Piece: One Piece CG - OP12 - Legacy Of the Master Booster Box](https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box) | Rémi Card Trader | $12.95 | $269.50 | $319.16 | 1810% |
-| check | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box) | Rémi Card Trader | $10.95 | $266.07 | $314.85 | 2113% |
 | check | [One Piece: One Piece CG - OP10 - Royal Blood Booster Box](https://remicardtrader.ca/products/one-piece-op-10-royal-blood-booster-box) | Rémi Card Trader | $16.95 | $244.18 | $290.67 | 1253% |
 | check | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box) | Rémi Card Trader | $12.95 | $236.49 | $281.12 | 1588% |
 | check | [One Piece: One Piece CG - OP16 - The Time Of Battle Booster Box](https://remicardtrader.ca/products/one-piece-cg-op16-the-time-of-battle-booster-box) | Rémi Card Trader | $11.95 | $189.89 | $227.21 | 1382% |
@@ -43,6 +44,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece Card Game - Starter Deck - ST30 Ace and Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st30) | 401 Games | $29.95 | $-7.64 | $2.68 | -22% |
 | skip | [Pokémon: Pokemon TCG - Delta Reign - Single Pack Blister](https://cardbrawlers.com/products/delta-reign-single-pack-blister-spitzee) | Card Brawlers | $8.99 | $-7.85 | $-1.25 | -76% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Sleeved Pack](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-sleeved-pack) | Rémi Card Trader | $8.95 | $-7.94 | $-1.36 | -77% |
+| skip | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Paquet d](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426651885) | Rémi Card Trader | $10.95 | $-7.96 | $-1.03 | -63% |
 | skip | [Pokémon: Pokemon TCG - Delta Reign - Sleeved Booster Pack](https://cardbrawlers.com/products/delta-reign-sleeved-booster-pack) | Card Brawlers | $8.99 | $-8.39 | $-1.87 | -81% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Sleeved Booster Pack](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-pack) | CardChasers | $8.99 | $-8.39 | $-1.87 | -81% |
 | skip | [One Piece: One Piece CG - SD01 - Set Sail Starter Deck Set](https://remicardtrader.ca/products/one-piece-cg-sd01-set-sail-starter-deck-set) | Rémi Card Trader | $19.95 | $-9.96 | $-1.75 | -43% |
@@ -167,7 +169,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - One Piece @ Face to Face Games (Montreal store + online): 0 matching items in stock (errors: collection 'one-piece-new-releases-and-preorders': shop is rate-limiting searches (HTTP 429); collection 'one-piece-high-end': shop is rate-limiting searches (HTTP 429); collection 'one-piece-sealed': shop is rate-limiting searches (HTTP 429))
 - One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 0 matching items in stock (errors: collection 'one-piece': shop is rate-limiting searches (HTTP 429))
 - One Piece @ 401 Games (online, ships to Montreal): 35 matching items in stock (errors: options for 'Monkey.D.Luffy (Tournament Pack Vol. 1) ': shop is rate-limiting searches (HTTP 429))
-- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 26 matching items in stock (errors: options for 'One Piece CG - TS03 - Tin Pack Set Vol 0': shop is rate-limiting searches (HTTP 429); options for 'One Piece CG - OP17 - The World's Strong': shop is rate-limiting searches (HTTP 429); options for 'One Piece CG - DP13 - Double Pack Vol 13': shop is rate-limiting searches (HTTP 429))
+- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 28 matching items in stock (errors: options for 'One Piece CG - OP17 - The World's Strong': shop is rate-limiting searches (HTTP 429); options for 'One Piece CG - OP09 - Emperors In The Ne': shop is rate-limiting searches (HTTP 429); options for 'One Piece CG - OP18 The Dominance of God': shop is rate-limiting searches (HTTP 429))
 - Pop Mart @ Tiny Boxes (online, Canada): 0 matching items in stock (errors: collection 'all': shop is rate-limiting searches (HTTP 429))
 - Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock (errors: collection 'lego': shop is rate-limiting searches (HTTP 429))
 - Retiring LEGO @ Mastermind Toys (online + stores): 0 matching items in stock (errors: collection 'lego-icons': shop is rate-limiting searches (HTTP 429); collection 'sub-brand-lego-ideas': shop is rate-limiting searches (HTTP 429); collection 'sub-brand-lego-star-wars': shop is rate-limiting searches (HTTP 429))

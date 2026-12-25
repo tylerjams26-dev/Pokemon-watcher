@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-25 01:50 UTC",
+ "scanned_at": "2026-12-25 03:31 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -14,7 +14,7 @@
   },
   {
    "name": "Face to Face Games (Montreal store + online)",
-   "checked": 104,
+   "checked": 103,
    "matched": 67,
    "in_stock": 18,
    "errors": [
@@ -110,13 +110,13 @@
   },
   {
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 46,
-   "matched": 45,
-   "in_stock": 26,
+   "checked": 48,
+   "matched": 47,
+   "in_stock": 28,
    "errors": [
-    "options for 'One Piece CG - TS03 - Tin Pack Set Vol 0': shop is rate-limiting searches (HTTP 429)",
     "options for 'One Piece CG - OP17 - The World's Strong': shop is rate-limiting searches (HTTP 429)",
-    "options for 'One Piece CG - DP13 - Double Pack Vol 13': shop is rate-limiting searches (HTTP 429)"
+    "options for 'One Piece CG - OP09 - Emperors In The Ne': shop is rate-limiting searches (HTTP 429)",
+    "options for 'One Piece CG - OP18 The Dominance of God': shop is rate-limiting searches (HTTP 429)"
    ],
    "ok": 14
   },
@@ -236,6 +236,32 @@
    "market_usd": 47.75,
    "published": "2024-09-13",
    "plain": "✅ Worth it: +$13.62 (+40%) on eBay · sells for ~$68.47 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse de 12 boîtes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653",
+   "price": 2699.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 38,
+   "buy_reasons": [
+    "⚠ Profit: +$131.49 (+4% return) after tax, fees and shipping",
+    "✓ Market price steady (+0% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "thin",
+   "profit_ebay": 131.49,
+   "profit_local": 631.94,
+   "roi": 0.042,
+   "market_usd": 2895.14,
+   "published": "2026-04-03",
+   "plain": "🤔 Thin margin: +$131.49 (+4%) on eBay · sells for ~$4,151.34 CAD"
   },
   {
    "category": "Pokémon",
@@ -361,11 +387,38 @@
    "preorder": false,
    "status": "ok",
    "note": null,
-   "buy_grade": "pass",
-   "buy_score": 32,
+   "buy_grade": "risky",
+   "buy_score": 50,
    "buy_reasons": [
     "⚠ Profit: −$8.72 (−3% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Rémi Card Trader ($10.95)",
+    "✓ Cheapest of your shops (next: Rémi Card Trader $249.95)",
+    "✓ Market price rising: +6% in 7 days",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "thin",
+   "profit_ebay": -8.72,
+   "profit_local": 40.06,
+   "roi": -0.03,
+   "market_usd": 253.73,
+   "published": "2026-04-03",
+   "plain": "🤔 Thin margin: −$8.72 (−3%) on eBay · sells for ~$363.82 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de 24 paquets)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117",
+   "price": 249.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "risky",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚠ Profit: −$8.72 (−3% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (next: 401 Games $249.95)",
     "✓ Market price rising: +6% in 7 days",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -388,6 +441,17 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: Mega Evolution - Delta Reign - Booster Box - French",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box-french",
+   "price": 209.99,
+   "limit": null,
+   "preorder": false,
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -417,28 +481,6 @@
    "store": "Face to Face Games (Montreal store + online)",
    "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-mega-greninja-ex",
    "price": 32.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Evolution - Delta Reign - Booster Box - French",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box-french",
-   "price": 209.99,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Greninja ex League Battle Deck",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck",
-   "price": 35.99,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
@@ -490,43 +532,10 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - 30th Celebration - Booster Box 30thC (Chinese)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-booster-box-30thc-chinese",
-   "price": 5.95,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Événement Pokémon - Flowing Fists Prerelease - 29 Janvier 2027",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/evenement-pokemon-flowing-fists-prerelease-29-janvier-2027",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Événement Pokémon - Flowing Fists Prerelease - 30 Janvier 2027",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/evenement-pokemon-flowing-fists-prerelease-30-janvier-2027",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Greninja ex - League Battle Deck",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-greninja-ex-league-battle-deck",
-   "price": 19.95,
+   "title": "Pokémon TCG: Mega Greninja ex League Battle Deck",
+   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
+   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck",
+   "price": 35.99,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
@@ -721,32 +730,43 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Wonderful Waters - Mini Tin - Display (Pre-Order)",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-wonderful-waters-mini-tin-display",
-   "price": 149.95,
+   "title": "Pokémon - 30th Celebration - Booster Box 30thC (Chinese)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-booster-box-30thc-chinese",
+   "price": 5.95,
    "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+   "preorder": false,
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
-   "price": 29.95,
+   "title": "Événement Pokémon - Flowing Fists Prerelease - 29 Janvier 2027",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/evenement-pokemon-flowing-fists-prerelease-29-janvier-2027",
+   "price": 34.95,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Mega Greninja ex Premium Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
-   "price": 64.95,
+   "title": "Événement Pokémon - Flowing Fists Prerelease - 30 Janvier 2027",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/evenement-pokemon-flowing-fists-prerelease-30-janvier-2027",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Greninja ex - League Battle Deck",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-greninja-ex-league-battle-deck",
+   "price": 19.95,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
@@ -795,6 +815,56 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - Mega Greninja ex Premium Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
+   "price": 64.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - Wonderful Waters - Mini Tin - Display (Pre-Order)",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-wonderful-waters-mini-tin-display",
+   "price": 149.95,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Extra Booster 06 - East Blue Booster Box (Pre-Order)",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-06-east-blue-booster-box",
+   "price": 289.95,
+   "limit": null,
+   "preorder": true,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
   },
   {
    "category": "One Piece",
@@ -968,14 +1038,48 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 06 - East Blue Booster Box (Pre-Order)",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-06-east-blue-booster-box",
-   "price": 289.95,
+   "title": "One Piece CG - EB05 - Heroines Edition Vol.2 Extra Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb05-extra-booster-box",
+   "price": 11.95,
    "limit": null,
-   "preorder": true,
+   "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box",
+   "price": 15.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box",
+   "price": 24.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1002,23 +1106,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - EB05 - Heroines Edition Vol.2 Extra Booster Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb05-extra-booster-box",
-   "price": 11.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
@@ -1027,23 +1114,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box",
-   "price": 24.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1129,23 +1199,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box",
-   "price": 15.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1263,33 +1316,6 @@
    "market_usd": 258.85,
    "published": "2025-08-22",
    "plain": "❓ Check the match (TCGplayer has it at ~$371.17 CAD)"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box",
-   "price": 10.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "unknown",
-   "buy_score": 58,
-   "buy_reasons": [
-    "⚠ Price looks wrong for this product: check the listing by hand",
-    "✓ Cheapest of your shops (next: 401 Games $249.95)",
-    "✓ Market price rising: +6% in 7 days",
-    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "check",
-   "profit_ebay": 266.07,
-   "profit_local": 314.85,
-   "roi": 21.133,
-   "market_usd": 253.73,
-   "published": "2026-04-03",
-   "plain": "❓ Check the match (TCGplayer has it at ~$363.82 CAD)"
   },
   {
    "category": "One Piece",
@@ -1831,6 +1857,32 @@
    "match": "Perfect Order Sleeved Booster Pack",
    "confidence": "exact",
    "low_listed_cad": 7.87
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426651885",
+   "price": 10.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 11,
+   "buy_reasons": [
+    "✗ Profit: −$7.96 (−63% return) after tax, fees and shipping",
+    "✓ Market price steady (+4% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -7.96,
+   "profit_local": -1.03,
+   "roi": -0.632,
+   "market_usd": 8.96,
+   "published": "2026-04-03",
+   "plain": "❌ Not worth flipping: −$7.96 (−63%) on eBay · sells for ~$12.85 CAD"
   },
   {
    "category": "Pokémon",
