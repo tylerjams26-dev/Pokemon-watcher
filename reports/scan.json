@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-24 23:09 UTC",
+ "scanned_at": "2026-12-25 00:00 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 366,
+   "checked": 362,
    "matched": 73,
    "in_stock": 12,
    "errors": [],
@@ -93,7 +93,7 @@
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
    "checked": 446,
    "matched": 131,
-   "in_stock": 88,
+   "in_stock": 87,
    "errors": [],
    "ok": 2
   },
@@ -286,7 +286,7 @@
    "buy_score": 44,
    "buy_reasons": [
     "⚠ Profit: +$6.66 (+19% return) after tax, fees and shipping",
-    "✓ Market price steady (+1% in 7 days)",
+    "✓ Market price steady (+0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 23% under the average sale: sellers are undercutting",
     "✓ Set is 16 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -374,7 +374,7 @@
    "buy_reasons": [
     "⚠ Profit: −$8.72 (−3% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $249.95)",
-    "✓ Market price rising: +17% in 7 days",
+    "✓ Market price rising: +6% in 7 days",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -401,7 +401,7 @@
    "buy_reasons": [
     "⚠ Profit: −$8.72 (−3% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $249.95)",
-    "✓ Market price rising: +17% in 7 days",
+    "✓ Market price rising: +6% in 7 days",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -428,7 +428,7 @@
    "buy_reasons": [
     "⚠ Profit: −$14.49 (−5% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 16 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -909,17 +909,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Scarlet & Violet: 151 - Mini Tin Displa",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/scarlet-violet-151-mini-tin-display",
-   "price": 599.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "POKEMON TERAPAGOS EX ULTRA-PREMIUM COLLECTION",
    "store": "Poké Jeux (online, Québec)",
    "url": "https://www.pokejeux.ca/products/pre-order-pokemon-terapagos-ex-ultra-premium-collection",
@@ -983,6 +972,17 @@
    "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Scarlet & Violet: 151 - Mini Tin Displa",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/scarlet-violet-151-mini-tin-display",
+   "price": 599.99,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -2312,23 +2312,6 @@
   },
   {
    "category": "Pop Mart",
-   "title": "Skullpanda Winter Symphony Series Plush Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-winter-symphony-serie-plush",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
    "title": "SKULLPANDA You Found Me！Series Earphone Bag",
    "store": "Tiny Boxes (online, Canada)",
    "url": "https://tinyboxes.ca/products/skullpanda-you-found-me-series-earphone-bag",
@@ -3355,7 +3338,7 @@
    "buy_reasons": [
     "✗ Profit: −$7.64 (−22% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Face to Face Games $29.99)",
-    "✓ Market price rising: +17% in 7 days",
+    "✓ Market price rising: +14% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3382,7 +3365,7 @@
    "buy_reasons": [
     "✗ Profit: −$7.68 (−22% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $29.95)",
-    "✓ Market price rising: +17% in 7 days",
+    "✓ Market price rising: +14% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3449,7 +3432,7 @@
    "buy_reasons": [
     "✗ Profit: −$7.96 (−63% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+5% in 7 days)",
+    "✓ Market price steady (+4% in 7 days)",
     "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3516,7 +3499,7 @@
    "buy_reasons": [
     "✗ Profit: −$9.96 (−43% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −17% in 7 days",
+    "✗ Market price falling: −18% in 7 days",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3658,7 +3641,7 @@
    "buy_reasons": [
     "✗ Profit: −$12.60 (−78% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $19.95)",
-    "✗ Market price falling: −8% in 7 days",
+    "✗ Market price falling: −9% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3681,13 +3664,12 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 5,
+   "buy_score": 13,
    "buy_reasons": [
     "✗ Profit: −$13.40 (−90% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −9% in 7 days",
+    "✗ Market price falling: −10% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
@@ -3864,11 +3846,11 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 29,
+   "buy_score": 23,
    "buy_reasons": [
     "✗ Profit: −$15.81 (−69% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +6% in 7 days",
+    "✓ Market price steady (+4% in 7 days)",
     "⚠ Lowest TCGplayer listing is 29% under the average sale: sellers are undercutting",
     "✓ Set is 13 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -4106,13 +4088,12 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 19,
+   "buy_score": 13,
    "buy_reasons": [
     "✗ Profit: −$18.51 (−46% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Face to Face Games $39.99)",
-    "✓ Market price steady (−4% in 7 days)",
+    "✗ Market price falling: −6% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
@@ -4158,7 +4139,7 @@
    "buy_reasons": [
     "✗ Profit: −$19.45 (−85% return) after tax, fees and shipping",
     "✗ Cheaper right now at Face to Face Games ($13.99)",
-    "✗ Market price falling: −8% in 7 days",
+    "✗ Market price falling: −9% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4400,7 +4381,7 @@
    "buy_reasons": [
     "✗ Profit: −$22.60 (−79% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −23% in 7 days",
+    "✗ Market price falling: −22% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4463,13 +4444,12 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 1,
+   "buy_score": 0,
    "buy_reasons": [
     "✗ Profit: −$24.31 (−53% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($34.95)",
-    "✓ Market price steady (−4% in 7 days)",
+    "✗ Market price falling: −6% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
@@ -4882,7 +4862,7 @@
    "buy_reasons": [
     "✗ Profit: −$32.87 (−72% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $44.95)",
-    "✓ Market price steady (+0% in 7 days)",
+    "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -4998,7 +4978,7 @@
    "buy_reasons": [
     "✗ Profit: −$35.19 (−51% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+0% in 7 days)",
+    "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -5025,7 +5005,7 @@
    "buy_reasons": [
     "✗ Profit: −$36.00 (−13% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $399.95)",
-    "✓ Market price steady (+1% in 7 days)",
+    "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -5159,7 +5139,7 @@
    "buy_reasons": [
     "✗ Profit: −$38.62 (−75% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($39.95)",
-    "✓ Market price steady (+0% in 7 days)",
+    "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -5227,7 +5207,7 @@
    "buy_reasons": [
     "✗ Profit: −$43.33 (−62% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($29.95)",
-    "✓ Market price rising: +17% in 7 days",
+    "✓ Market price rising: +14% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -5453,7 +5433,7 @@
    "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$53.71 (−19% return) after tax, fees and shipping",
-    "✓ Market price steady (−3% in 7 days)",
+    "✓ Market price steady (−2% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 37 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -5587,7 +5567,7 @@
    "buy_score": 3,
    "buy_reasons": [
     "✗ Profit: −$57.76 (−39% return) after tax, fees and shipping",
-    "✗ Market price falling: −8% in 7 days",
+    "✗ Market price falling: −7% in 7 days",
     "⚠ Lowest TCGplayer listing is 31% under the average sale: sellers are undercutting",
     "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -6015,7 +5995,7 @@
    "buy_reasons": [
     "✗ Profit: −$93.57 (−33% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $259.95)",
-    "✗ Market price falling: −9% in 7 days",
+    "✗ Market price falling: −6% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6102,7 +6082,7 @@
    "buy_reasons": [
     "✗ Profit: −$105.07 (−35% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($249.95)",
-    "✗ Market price falling: −9% in 7 days",
+    "✗ Market price falling: −6% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6149,7 +6129,7 @@
    "buy_reasons": [
     "✗ Profit: −$106.75 (−34% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+0% in 7 days)",
+    "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 14% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6312,13 +6292,12 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 5,
+   "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$136.80 (−44% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −11% in 7 days",
+    "✓ Market price steady (−5% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "⚠ Released 34 days ago: boxes often keep dropping for the first month",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
@@ -6588,7 +6567,7 @@
    "buy_reasons": [
     "✗ Profit: −$208.46 (−45% return) after tax, fees and shipping",
     "✗ Cheaper right now at Rémi Card Trader ($249.95)",
-    "✓ Market price steady (+1% in 7 days)",
+    "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6615,7 +6594,7 @@
    "buy_reasons": [
     "✗ Profit: −$225.02 (−49% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −15% in 7 days",
+    "✗ Market price falling: −14% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6638,11 +6617,11 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 33,
+   "buy_score": 39,
    "buy_reasons": [
     "✗ Profit: −$242.80 (−35% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+3% in 7 days)",
+    "✓ Market price rising: +5% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 13 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
