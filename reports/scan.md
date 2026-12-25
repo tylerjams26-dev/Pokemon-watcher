@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-25 05:26 UTC)
+# Opportunity scan (2026-12-25 06:23 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -97,7 +97,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon - Scarlet & Violet Prismatic Evolutions - Poster Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection) | Rémi Card Trader | $54.95 | $-27.29 | $-15.58 | -43% |
 | skip | [Pokémon: Pokemon - Scarlet and Violet - Prismatic Evolutions - Poster Collectio](https://store.401games.ca/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection) | 401 Games | $54.95 | $-27.29 | $-15.58 | -43% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Booster Bundle](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle) | CardChasers | $54.99 | $-27.74 | $-16.10 | -44% |
-| skip | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Elite Trainer Box (Pre-Orde](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-elite-trainer-box) | 401 Games | $89.95 | $-27.79 | $-10.01 | -27% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Sylv](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-sylveon) | Face to Face Games | $59.99 | $-28.08 | $-15.61 | -41% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Binder Collection (MAX 1 PER CUSTOMER](https://cardbrawlers.com/products/pokemon-tcg-30th-celebration-binder-collection-max-1-per-customer) | Card Brawlers | $64.99 | $-28.18 | $-14.84 | -38% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Tin - Sylveon ex](https://store.401games.ca/products/pokemon-30th-celebration-tin-sylveon-ex) | 401 Games | $54.95 | $-28.53 | $-17.02 | -45% |
@@ -215,7 +214,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - Face to Face Games (Montreal store + online): 24 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 57 matching items in stock
-- 401 Games (online, ships to Montreal): 44 matching items in stock
+- 401 Games (online, ships to Montreal): 43 matching items in stock
 - Poké Jeux (online, Québec): 23 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 3 matching items in stock
