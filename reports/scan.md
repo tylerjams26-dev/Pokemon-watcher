@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-26 17:57 UTC)
+# Opportunity scan (2026-12-26 19:13 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -21,6 +21,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | thin | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Caisse de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=50599132823789) | Rémi Card Trader | $2,899.95 | $-131.82 | $363.53 | -4% |
 | check | [Pokémon: Pokémon - Mega Evolution Delta Reign - Checklane Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-delta-reign-checklane-blister) | Rémi Card Trader | $6.95 | $8.05 | $16.72 | 101% |
 | check | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Checklane Blister - Tynamo ](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-checklane-blister-tynamo) | 401 Games | $6.95 | $7.80 | $16.44 | 98% |
+| check | [Pokémon: Pokemon - 30th Celebration - Day - x5 Mini Tin Bundle](https://store.401games.ca/products/pokemon-30th-celebration-day-x5-mini-tin-bundle) | 401 Games | $129.95 | $-130.33 | $-121.19 | -87% |
 | check | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Sleeved Booster Pack (24 Pa](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-sleeved-booster-pack-24-pack-bundle) | 401 Games | $159.95 | $-168.70 | $-160.16 | -92% |
 | check | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Sleeved Booster Pack (24 Pack](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-sleeved-booster-pack-24-pack-bundle) | 401 Games | $159.95 | $-181.96 | $-175.44 | -99% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Checklane Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | Rémi Card Trader | $10.95 | $-1.99 | $5.85 | -16% |
@@ -96,7 +97,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Sylv](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-sylveon) | Face to Face Games | $59.99 | $-28.08 | $-15.61 | -41% |
 | skip | [Pokémon: Pokémon - Scarlet & Violet Prismatic Evolutions - Elite Trainer Box](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box) | Rémi Card Trader | $159.95 | $-28.25 | $1.75 | -15% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Tech Sticker Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-tech-sticker-collection) | Rémi Card Trader | $44.95 | $-28.38 | $-18.59 | -55% |
-| skip | [Pokémon: Pokemon - 30th Celebration - Tin - Sylveon ex](https://store.401games.ca/products/pokemon-30th-celebration-tin-sylveon-ex) | 401 Games | $54.95 | $-28.53 | $-17.02 | -45% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Figure Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-figure-collection) | Rémi Card Trader | $69.95 | $-29.93 | $-15.99 | -37% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Binder Collection](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-binder-collection) | Face to Face Games | $69.99 | $-30.02 | $-16.09 | -37% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Poster Collection (MAX 1 PER CUSTOMER](https://cardbrawlers.com/products/30th-celebration-poster-collection) | Card Brawlers | $49.99 | $-30.30 | $-19.92 | -53% |
