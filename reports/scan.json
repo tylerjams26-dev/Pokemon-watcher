@@ -1,117 +1,156 @@
 {
- "scanned_at": "2026-12-25 23:58 UTC",
+ "scanned_at": "2026-12-26 01:46 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 365,
-   "matched": 73,
-   "in_stock": 12,
-   "errors": [],
-   "ok": 15
+   "checked": 110,
+   "matched": 28,
+   "in_stock": 6,
+   "errors": [
+    "collection 'pokemon': shop is rate-limiting searches (HTTP 429)",
+    "collection 'pokemon-preorders': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 12
   },
   {
    "name": "Face to Face Games (Montreal store + online)",
-   "checked": 470,
-   "matched": 102,
-   "in_stock": 24,
-   "errors": [],
-   "ok": 15
+   "checked": 106,
+   "matched": 66,
+   "in_stock": 18,
+   "errors": [
+    "collection 'pokemon-new-releases-and-preorders': shop is rate-limiting searches (HTTP 429)",
+    "collection 'pkm-premium-new-arrivals': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 12
   },
   {
    "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "checked": 130,
-   "matched": 54,
-   "in_stock": 28,
-   "errors": [],
-   "ok": 14
+   "checked": 73,
+   "matched": 52,
+   "in_stock": 26,
+   "errors": [
+    "collection 'pokemon': shop is rate-limiting searches (HTTP 429)",
+    "collection 'new-releases': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 12
   },
   {
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 612,
-   "matched": 92,
-   "in_stock": 57,
-   "errors": [],
-   "ok": 15
+   "checked": 91,
+   "matched": 73,
+   "in_stock": 52,
+   "errors": [
+    "collection 'cartes-pokemon': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 12
   },
   {
    "name": "401 Games (online, ships to Montreal)",
-   "checked": 117,
+   "checked": 107,
    "matched": 63,
    "in_stock": 43,
-   "errors": [],
-   "ok": 13
+   "errors": [
+    "collection 'all-pokemon-pre-orders': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 12
   },
   {
    "name": "Poké Jeux (online, Québec)",
-   "checked": 169,
-   "matched": 52,
-   "in_stock": 23,
-   "errors": [],
-   "ok": 15
+   "checked": 0,
+   "matched": 0,
+   "in_stock": 0,
+   "errors": [
+    "collection 'booster-bundle': shop is rate-limiting searches (HTTP 429)",
+    "collection 'booster': shop is rate-limiting searches (HTTP 429)",
+    "collection 'blister': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   },
   {
    "name": "One Piece @ Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 3,
-   "matched": 3,
+   "checked": 0,
+   "matched": 0,
    "in_stock": 0,
-   "errors": [],
-   "ok": 1
+   "errors": [
+    "collection 'one-piece-sealed': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   },
   {
    "name": "One Piece @ Face to Face Games (Montreal store + online)",
-   "checked": 149,
-   "matched": 145,
-   "in_stock": 3,
-   "errors": [],
-   "ok": 3
+   "checked": 0,
+   "matched": 0,
+   "in_stock": 0,
+   "errors": [
+    "collection 'one-piece-new-releases-and-preorders': shop is rate-limiting searches (HTTP 429)",
+    "collection 'one-piece-high-end': shop is rate-limiting searches (HTTP 429)",
+    "collection 'one-piece-sealed': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   },
   {
    "name": "One Piece @ CardChasers (Laval, 1712 boul. des Laurentides)",
-   "checked": 12,
-   "matched": 10,
-   "in_stock": 10,
-   "errors": [],
-   "ok": 1
+   "checked": 0,
+   "matched": 0,
+   "in_stock": 0,
+   "errors": [
+    "collection 'one-piece': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   },
   {
    "name": "One Piece @ 401 Games (online, ships to Montreal)",
    "checked": 119,
    "matched": 48,
    "in_stock": 36,
-   "errors": [],
-   "ok": 14
+   "errors": [
+    "options for 'Monkey.D.Luffy (Tournament Pack Vol. 1) ': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 13
   },
   {
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 67,
-   "matched": 66,
-   "in_stock": 32,
-   "errors": [],
-   "ok": 33
+   "checked": 46,
+   "matched": 45,
+   "in_stock": 25,
+   "errors": [
+    "options for 'One Piece CG - DP13 - Double Pack Vol 13': shop is rate-limiting searches (HTTP 429)",
+    "options for 'One Piece CG - DP03 - Wings Of The Capta': shop is rate-limiting searches (HTTP 429)",
+    "options for 'One Piece CG - TS01 - Tin Pack Set Vol 0': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 13
   },
   {
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
-   "checked": 446,
-   "matched": 131,
-   "in_stock": 87,
-   "errors": [],
-   "ok": 2
+   "checked": 0,
+   "matched": 0,
+   "in_stock": 0,
+   "errors": [
+    "collection 'all': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   },
   {
    "name": "Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 95,
-   "matched": 4,
-   "in_stock": 3,
-   "errors": [],
-   "ok": 1
+   "checked": 0,
+   "matched": 0,
+   "in_stock": 0,
+   "errors": [
+    "collection 'lego': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   },
   {
    "name": "Retiring LEGO @ Mastermind Toys (online + stores)",
-   "checked": 30,
-   "matched": 1,
+   "checked": 0,
+   "matched": 0,
    "in_stock": 0,
-   "errors": [],
-   "ok": 7
+   "errors": [
+    "collection 'lego-icons': shop is rate-limiting searches (HTTP 429)",
+    "collection 'sub-brand-lego-ideas': shop is rate-limiting searches (HTTP 429)",
+    "collection 'sub-brand-lego-star-wars': shop is rate-limiting searches (HTTP 429)"
+   ],
+   "ok": 0
   }
  ],
  "items": [
@@ -126,11 +165,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "optimal",
-   "buy_score": 76,
+   "buy_score": 70,
    "buy_reasons": [
     "✓ Profit: +$36.29 (+26% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
     "✓ Set is 26 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -198,32 +236,6 @@
    "market_usd": 47.75,
    "published": "2024-09-13",
    "plain": "✅ Worth it: +$13.62 (+40%) on eBay · sells for ~$68.47 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653",
-   "price": 2699.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 38,
-   "buy_reasons": [
-    "⚠ Profit: +$131.49 (+4% return) after tax, fees and shipping",
-    "✓ Market price steady (+0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": 131.49,
-   "profit_local": 631.94,
-   "roi": 0.042,
-   "market_usd": 2895.14,
-   "published": "2026-04-03",
-   "plain": "🤔 Thin margin: +$131.49 (+4%) on eBay · sells for ~$4,151.34 CAD"
   },
   {
    "category": "Pokémon",
@@ -302,26 +314,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "(Pre-Order) SLEEVED POKEMON ME07 FLOWING FISTS PACK",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-sleeved-pokemon-me07-flowing-fists-pack",
-   "price": 7.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "thin",
-   "market_cad": 26.38,
-   "cost": 9.19,
-   "profit_ebay": 6.01,
-   "profit_local": 14.56,
-   "roi": 0.655,
-   "match": "Flowing Fists Sleeved Booster Pack",
-   "confidence": "exact",
-   "low_listed_cad": 10.75
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution Delta Reign Checklane Blister",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
    "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister",
@@ -370,109 +362,61 @@
    "preorder": false,
    "status": "ok",
    "note": null,
-   "buy_grade": "risky",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚠ Profit: −$8.83 (−3% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Rémi Card Trader $249.95)",
-    "✓ Market price rising: +6% in 7 days",
-    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": -8.83,
-   "profit_local": 39.94,
-   "roi": -0.031,
-   "market_usd": 253.64,
-   "published": "2026-04-03",
-   "plain": "🤔 Thin margin: −$8.83 (−3%) on eBay · sells for ~$363.69 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117",
-   "price": 249.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "risky",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚠ Profit: −$8.83 (−3% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $249.95)",
-    "✓ Market price rising: +6% in 7 days",
-    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": -8.83,
-   "profit_local": 39.94,
-   "roi": -0.031,
-   "market_usd": 253.64,
-   "published": "2026-04-03",
-   "plain": "🤔 Thin margin: −$8.83 (−3%) on eBay · sells for ~$363.69 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP12 - Legacy Of the Master Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box?variant=48591489892589",
-   "price": 259.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "risky",
-   "buy_score": 60,
-   "buy_reasons": [
-    "⚠ Profit: −$14.49 (−5% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 16 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": -14.49,
-   "profit_local": 35.17,
-   "roi": -0.048,
-   "market_usd": 258.85,
-   "published": "2025-08-22",
-   "plain": "🤔 Thin margin: −$14.49 (−5%) on eBay · sells for ~$371.17 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=50599132823789",
-   "price": 2899.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
    "buy_grade": "pass",
-   "buy_score": 38,
+   "buy_score": 32,
    "buy_reasons": [
-    "⚠ Profit: −$131.82 (−4% return) after tax, fees and shipping",
-    "✓ Market price steady (+0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
+    "⚠ Profit: −$8.83 (−3% return) after tax, fees and shipping",
+    "✗ Cheaper right now at Rémi Card Trader ($10.95)",
+    "✓ Market price rising: +8% in 7 days",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "thin",
-   "profit_ebay": -131.82,
-   "profit_local": 363.53,
-   "roi": -0.04,
-   "market_usd": 2865.34,
-   "published": "2026-01-16",
-   "plain": "🤔 Thin margin: −$131.82 (−4%) on eBay · sells for ~$4,108.61 CAD"
+   "profit_ebay": -8.83,
+   "profit_local": 39.94,
+   "roi": -0.031,
+   "market_usd": 253.64,
+   "published": "2026-04-03",
+   "plain": "🤔 Thin margin: −$8.83 (−3%) on eBay · sells for ~$363.69 CAD"
   },
   {
    "category": "Pokémon",
    "title": "Pokemon ex League Battle Deck Mega Greninja ex",
    "store": "Card Brawlers (Montreal, 514-495-7758)",
    "url": "https://cardbrawlers.com/products/pokemon-ex-league-battle-deck-mega-greninja-ex",
+   "price": 32.99,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Flowing Fists Prerelease - Saturday January 23rd - 12:00 PM - Montreal [2027]",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-flowing-fists-prerelease-saturday-january-23rd-1200-pm-montreal-2027",
+   "price": 45.0,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Tin - Day - French",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-tin-day-french",
+   "price": 49.99,
+   "limit": null,
+   "preorder": false,
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: League Battle Deck - Mega Greninja EX",
+   "store": "Face to Face Games (Montreal store + online)",
+   "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-mega-greninja-ex",
    "price": 32.99,
    "limit": null,
    "preorder": false,
@@ -492,65 +436,10 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Tin - Day - French",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-tin-day-french",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Tin - Night - French",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-tin-night-french",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Flowing Fists Prerelease - Saturday January 23rd - 12:00 PM - Montreal [2027]",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-flowing-fists-prerelease-saturday-january-23rd-1200-pm-montreal-2027",
-   "price": 45.0,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: League Battle Deck - Mega Greninja EX",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-mega-greninja-ex",
-   "price": 32.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Greninja ex League Battle Deck",
+   "title": "Pokémon TCG: Terapagos ex Ultra-Premium Collection",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck",
-   "price": 35.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Sword & Shield Charizard Ultra Premium Collection",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-sword-shield-charizard-ultra-premium-collection",
-   "price": 880.99,
+   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-terapagos-ex-ultra-premium-collection",
+   "price": 442.99,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
@@ -569,10 +458,21 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon TCG: Terapagos ex Ultra-Premium Collection",
+   "title": "Pokémon TCG: Sword & Shield Charizard Ultra Premium Collection",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-terapagos-ex-ultra-premium-collection",
-   "price": 442.99,
+   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-sword-shield-charizard-ultra-premium-collection",
+   "price": 880.99,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon TCG: Mega Greninja ex League Battle Deck",
+   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
+   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-mega-greninja-ex-league-battle-deck",
+   "price": 35.99,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
@@ -591,14 +491,25 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Mega Greninja ex - League Battle Deck",
+   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Booster Bundle",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-greninja-ex-league-battle-deck",
-   "price": 19.95,
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-booster-bundle",
+   "price": 99.95,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Surprise Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-surprise-box",
+   "price": 89.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -606,39 +517,6 @@
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-151-booster-bundle",
    "price": 249.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Booster Bundle",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-booster-bundle",
-   "price": 109.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Mini Tin",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mini-tin",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Mega Ex Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mega-ex-box-caisse-scellee-de-6",
-   "price": 69.95,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
@@ -657,47 +535,14 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon Scarlet & Violet Greninja Ex Ultra Premium Collection",
+   "title": "Pokémon - Collect 151: Surprise - Jumbo Booster Box (Chinese)",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-greninja-ex-ultra-premium-collection",
-   "price": 699.95,
+   "url": "https://remicardtrader.ca/products/pokemon-collect-151-surprise-jumbo-booster-box-chinese",
+   "price": 58.95,
    "limit": null,
    "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Perfect Order - Build & Battle Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-build-battle-box",
-   "price": 59.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Terapagos ex Ultra-Premium Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-terapagos-ex-ultra-premium-collection",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Booster Bundle",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-booster-bundle",
-   "price": 99.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -723,39 +568,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Collect 151: Surprise - Jumbo Booster Box (Chinese)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-collect-151-surprise-jumbo-booster-box-chinese",
-   "price": 58.95,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Focused Fighters Premium Collection Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-focused-fighters-premium-collection-box",
-   "price": 249.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Charizard Ex Super-Premium Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-charizard-ex-super-premium-collection",
-   "price": 179.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon - Mega Charizard X Ex Ultra-Premium Collection",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-mega-charizard-x-ex-ultra-premium-collection",
@@ -767,17 +579,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Surprise Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-surprise-box",
-   "price": 89.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon - Sword & Shield Ultra-Premium Collection - Charizard",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-sword-shield-ultra-premium-collection-charizard",
@@ -786,6 +587,39 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon Terapagos ex Ultra-Premium Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-terapagos-ex-ultra-premium-collection",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon Scarlet & Violet Greninja Ex Ultra Premium Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-greninja-ex-ultra-premium-collection",
+   "price": 699.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon Charizard Ex Super-Premium Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-charizard-ex-super-premium-collection",
+   "price": 179.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -811,14 +645,69 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Wonderful Waters - Mini Tin - Display (Pre-Order)",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-wonderful-waters-mini-tin-display",
-   "price": 149.95,
+   "title": "Pokémon - Mega Greninja ex - League Battle Deck",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-greninja-ex-league-battle-deck",
+   "price": 19.95,
    "limit": null,
-   "preorder": true,
+   "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Booster Bundle",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-booster-bundle",
+   "price": 109.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Focused Fighters Premium Collection Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-focused-fighters-premium-collection-box",
+   "price": 249.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Mega Ex Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mega-ex-box-caisse-scellee-de-6",
+   "price": 69.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Mini Tin",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mini-tin",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Perfect Order - Build & Battle Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-build-battle-box",
+   "price": 59.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -877,6 +766,17 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - Wonderful Waters - Mini Tin - Display (Pre-Order)",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-wonderful-waters-mini-tin-display",
+   "price": 149.95,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - League Battle Deck - Mega Greninja ex",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
@@ -887,154 +787,15 @@
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
-   "category": "Pokémon",
-   "title": "POKEMON SV8.5 PRISMATIC EVOLUTIONS BOOSTER BUNDLE",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-sv8-5-prismatic-evolutions-booster-bundle",
-   "price": 109.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Scarlet & Violet: 151 - Mini Tin Displa",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/scarlet-violet-151-mini-tin-display",
-   "price": 599.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON TERAPAGOS EX ULTRA-PREMIUM COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-terapagos-ex-ultra-premium-collection",
-   "price": 399.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON CHARIZARD X EX ULTRA-PREMIUM COLLECTION (Special Order)",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pokemon-charizard-x-ex-ultra-premium-collection-special-order",
-   "price": 332.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON FRENCH CHARIZARD EX SUPER-PREMIUM COLLECTION (Special Order)",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pokemon-french-charizard-ex-super-premium-collection-special-order",
-   "price": 170.99,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON CHARIZARD EX SUPER-PREMIUM COLLECTION (Special Order)",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pokemon-charizard-ex-super-premium-collection-special-order",
-   "price": 319.99,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
-   "price": 7.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
    "category": "One Piece",
-   "title": "One Piece Premium Card Collection Uta",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-premium-card-collection-uta",
-   "price": 91.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Premium Card Collection Live Action Edition Netflix",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-premium-card-collection-live-action-edition-netflix",
-   "price": 91.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game Illustration Box Vol. 7 IB-07",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-illustration-box-vol-7-ib-07",
-   "price": 78.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
+   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
-   "price": 39.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
+   "price": 1299.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1052,40 +813,6 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2 - Display",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2-display-of-8",
-   "price": 1299.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1180,10 +907,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece Card Game - Premium Card Collection - Best Selection Vol 1",
+   "title": "One Piece Card Game - Premium Card Collection - Best Selection Vol. 5",
    "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-best-selection-vol-1",
-   "price": 169.95,
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-best-selection-vol-5",
+   "price": 99.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1214,30 +941,13 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
+   "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-premium-card-collection-live-action-vol-2-baroque-works",
    "price": 39.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
    "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
@@ -1248,61 +958,10 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box (Paquet de 10 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box?variant=48780560728301",
-   "price": 24.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box (Caisse de 10 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box?variant=50161312301293",
-   "price": 3499.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126956269",
+   "title": "One Piece Card Game - Extra Booster 03 - Heroines Edition Booster Box",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-extra-booster-03-heroines-edition-booster-box",
    "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=50082228175085",
-   "price": 3999.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
@@ -1341,6 +1000,57 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - EB05 - Heroines Edition Vol.2 Extra Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb05-extra-booster-box",
+   "price": 11.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box",
+   "price": 24.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - Premium Card Collection - Live Action Edition Vol 2 Baroque Works",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-premium-card-collection-live-action-edition-vol-2-baroque-works",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -1400,1483 +1110,229 @@
    ]
   },
   {
-   "category": "Pop Mart",
-   "title": "CRYBABY Cry Me An Ocean Series - Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-cry-me-an-ocean-series-vinyl-plush-pendant-blind-box-single-blind-box",
-   "price": 26.99,
+   "category": "One Piece",
+   "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box",
+   "price": 15.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
+   "note": "No TCGplayer price: couldn't tell what kind of product this is (box, pack, case, deck...). Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
-   "buy_score": 40,
+   "buy_score": 50,
    "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
    ]
   },
   {
-   "category": "Pop Mart",
-   "title": "CRYBABY Cry Me an Ocean Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-cry-me-an-ocean-series-figures",
-   "price": 26.99,
+   "category": "One Piece",
+   "title": "One Piece CG - TS03 - Tin Pack Set Vol 03",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-ts03-tin-pack-set-vol-03",
+   "price": 39.95,
    "limit": null,
    "preorder": false,
    "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
+   "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
-   "buy_score": 40,
+   "buy_score": 50,
    "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
    ]
   },
   {
-   "category": "Pop Mart",
-   "title": "CRYBABY Crying Again Series-Vinyl Face Plush Blind Box/Confirmed Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-crying-again-series-vinyl-face-plush-blind-box",
-   "price": 39.99,
+   "category": "One Piece",
+   "title": "One Piece CG - OP09 - Emperors In The New World Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-emperors-in-the-new-world-booster-box",
+   "price": 39.95,
    "limit": null,
    "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Crying For Love Series Figures Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-crying-for-love-series-figures",
-   "price": 21.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Crying Round n Round Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-crying-round-n-round-series-figures-single-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Crying Round n Round Series Vinyl Plush Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-crying-round-n-round-series-vinyl-plush-pendant-single-blind-box",
-   "price": 36.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY MAKE ME FLOAT FIGURE",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-make-me-float-figure",
-   "price": 58.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Sad Club Series-Silicone Plush Earphone Bag",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-sad-club-series-silicone-plush-earphone-bag",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY SHINY SHINY SERIES-Plush Pendant Blister Pack",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/shipping-in-3-7-days-crybaby-shiny-shiny-series-plush-pedant-blister-pack",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Sunset Concert Series-Plush Doll",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-sunset-concert-series-plush-doll",
-   "price": 45.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Sunset Concert Series-Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-sunset-concert-series-plush-pendant-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Vacation Mode On Series-Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-vacation-mode-on-series-vinyl-plush-pendant-blind-box",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY Wild but Cutie Series - Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-wild-cutie-vinyl-pendant",
-   "price": 21.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY x Powerpuff Girls Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-x-powerpuff-girls-series-figures",
-   "price": 21.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY × Care Bears Series Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-care-bears-series-vinyl-plush-pendant-blind-box",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "CRYBABY × Powerpuff Girls Series-Vinyl Face Plush Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/crybaby-powerpuff-girls-series-vinyl-face-plush-blind-box",
-   "price": 21.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono After Dark Series Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-after-dark-series-plush-doll-pendant",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Between Places Series Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-between-places-series-plush-doll-pendant-single-blind-box",
-   "price": 36.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Dino Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-dino-plush-doll-pendant",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Echo Series Figures Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-echo-series-figures",
-   "price": 24.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Monsters' Carnival Series Mystery Blind Box Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/pop-mart-hirono-monsters-carnival-series-mystery-blind-box-figures",
-   "price": 23.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "HIRONO Reshape Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-reshape-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Road Journal Series Phone Lanyard Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-road-journal-series-phone-lanyard-blind-box",
-   "price": 33.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Shelter Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-shelter-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono Tamed Wildgrass Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-tamed-wildgrass-series-figures-single-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono × Harry Potter Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-harry-potter-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono × Kodak Click Bear Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-kodak-click-bear-plush-doll-pendant",
-   "price": 54.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono × The Hundreds Figure",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-the-hundreds-figure",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono × UV WWR Square Garden Patrol Figure",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-uv-wwr-square-garden-patrol-figure",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Hirono×Le Petit Prince Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/hirono-le-petit-prince-series-figures",
-   "price": 19.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "LABUBU THE MONSTERS - FLIP WITH ME Vinyl Plush Doll",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-flip-with-me-vinyl-plush-doll",
-   "price": 129.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "LABUBU THE MONSTERS FALL IN WILD SERIES-Vinyl Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-fall-in-wild-series-vinyl-plush-doll-pendant",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "LABUBU The Monsters Time to Chill Vinyl Plush Doll",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/labubu-time-to-chill-vinyl-plush-doll",
-   "price": 99.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Labubu The Monsters x One Piece Series Figure Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/popmart-labubu-x-one-piece-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "MEGA LABUBU 400% Tony Tony Chopper",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/mega-labubu-400-tony-tony-chopper-designer-collectible-figure",
-   "price": 249.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Necklace for Labubu Pin For Love",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/necklace-for-labubu-pin-for-love",
-   "price": 8.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "POP BEAN CRYBABY MINI FIGURE",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/pop-bean-crybaby-mini-figure",
-   "price": 19.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "POP MART CRYBABY Crying to the Moon Series Collectible Blind Box Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/pop-mart-crybaby-crying-to-the-moon-series-collectible-blind-box-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "POP MART CRYBABY Crying to the Moon Sitting Series Blind Box Figure",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/pop-mart-crybaby-crying-to-the-moon-sitting-series-blind-box-figure",
-   "price": 13.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "POP MART Twinkle Twinkle Sweet Dreams Forecast Series Plush Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/pop-mart-twinkle-twinkle-sweet-dreams-forecast-series-plush",
-   "price": 21.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA Ancient Castle Series Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-ancient-castle-series",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA Chapter VIII Figure",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-chapter-viii-figure",
-   "price": 40.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA CONNECTING NOW Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-connecting-now-series-figures-single-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA Image Of Reality Series Figures Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-image-of-reality-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Skullpanda L'impressionnisme Series Plush Pendant Blind Box/Confirmed Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-impressionnisme-plush-doll-blind-box",
-   "price": 24.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Skullpanda Off Mode Series Plush Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/shipping-in-two-weeks-skullpanda-off-mode-series-plush-pendant",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA Petals in Four Acts Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-petals-in-four-acts-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA The Feast Begins Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-the-feast-begins-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA The Ink Plum Blossom Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-the-ink-plum-blossom-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA The Paradox Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-the-paradox-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA The Sound Series Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/pop-mart-skullpanda-the-sound-series-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Skullpanda Warmth Series Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-warmth-series",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA WHERE TIME DWELLS Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-where-time-dwells-series-figures-single-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA You Found Me！Series Earphone Bag",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-you-found-me-series-earphone-bag",
-   "price": 48.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "SKULLPANDA × My Little Pony Series Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/skullpanda-my-little-pony-series-plush-doll-pendant",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS - Exciting Macaron Vinyl Plush Blind/Confirmed Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/labubu-the-monsters-exciting-macaron-vinyl-blind-box-by-popmart",
-   "price": 19.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS - Have a Seat Vinyl Plush Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-have-a-seat-vinyl-plush-blind-box",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "The Monsters - Mokoko Twinkly Fairy Tale Vinyl Plush Doll Christmas Limited",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/mokoko-twinkly-fairy-tale-vinyl-plush-doll-christmas-limited",
-   "price": 149.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Big into Energy Series-Phone Charm Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-big-into-energy-series-phone-charm-blind-box",
-   "price": 9.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Big into Energy Series-Vinyl Plush Pendant Blind/Confirmed Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-big-into-energy-series-vinyl-plush-pendant-blind-box",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Cat Mode On Series Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-cat-mode-on-series-vinyl-plush-pendant-single-blind-box",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "The Monsters Coca Cola Series Figurines",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-coca-cola-series-figurines",
-   "price": 19.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Coca-Cola Series Vinyl Plush Blind Box Single Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-labubu-coca-cola-series-vinyl-plush-blind-box-single-box",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS FALL IN WILD SERIES-Vinyl Plush Doll",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-fall-in-wild-series-vinyl-plush-doll",
-   "price": 133.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Hair Salon Series - Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-hair-salon-series-vinyl-plush-pendant-blind-box-single-blind-box",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Lazy Yoga Figures Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-lazy-yoga-figures",
-   "price": 19.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Let's Checkmate Series-Vinyl Plush Hanging Card(Queen)",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-lets-checkmate-series-vinyl-plush-hanging-card",
-   "price": 45.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Secret Gallery Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-secret-gallery-series-figures-single-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Wacky Mart Series Figures Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/wacky-mart-series-figures",
-   "price": 14.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS Wacky Mart Series-Pinch Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/the-monsters-wacky-mart-series-pinch-pendant-blind-box",
-   "price": 19.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "THE MONSTERS × Hello Kitty and Friends Series-Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/shipping-in-two-weeks-the-monsters-hello-kitty-and-friends-series-vinyl-plush-pendant-blind-boxexclude-from-discounts",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Be a Little Star Series - Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-be-a-little-star-series-plush-pendant-blind-box",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Create Your Taste Series Figures - A",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-create-your-taste-series-figures-a",
-   "price": 18.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Crush On You Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-crush-on-you-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Crush On You Series-Plush Pendent Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-crush-on-you-series-plush-pendent-blind-box",
-   "price": 30.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Farm Tales Series Vinyl Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-farm-tales-series-vinyl-plush-pendant-blind-box",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Fresh-Baked Mini Cookies Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-fresh-baked-mini-cookies-plush-pendant-blind-box",
-   "price": 25.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Light Up Series Scene Sets",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-light-up-series-scene-sets",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Live the Ordinary Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-live-the-ordinary-series-figures",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Moon Gelato Series - Honey Plush Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-moon-gelato-series-honey-plush-pendant",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Moon Gelato Series - Milk Pudding Plush Blister Pack",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-moon-gelato-series-milk-pudding-plush-blister-pack",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle MOON GELATO Series-Ice Cream Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-moon-gelato-series-ice-cream-plush-pendant-blind-box",
-   "price": 26.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Plant a Wish Figure",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-plant-a-wish-figure-single-blind-box",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "Twinkle Twinkle Savor the Moment Night Light Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/twinkle-twinkle-savor-the-moment-night-light-pendant-blind-box",
-   "price": 173.91,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
-   "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
-  },
-  {
-   "category": "Pop Mart",
-   "title": "We are Twinkle Twinkle Series Figures",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/we-are-twinkle-twinkle-series-figures",
-   "price": 242.91,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
+   "status": "ok",
+   "note": null,
    "buy_grade": "unknown",
-   "buy_score": 40,
+   "buy_score": 68,
    "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Cheapest of your shops (next: 401 Games $849.95)",
+    "✓ Market price steady (−1% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 24 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 591.95,
+   "profit_local": 695.61,
+   "roi": 12.887,
+   "market_usd": 574.61,
+   "published": "2024-12-13",
+   "plain": "❓ Check the match (TCGplayer has it at ~$823.93 CAD)"
   },
   {
-   "category": "Pop Mart",
-   "title": "We are Twinkle Twinkle Series-Plush Pendant Blind Box",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/we-are-twinkle-twinkle-series-plush-pendant-blind-box",
-   "price": 26.99,
+   "category": "One Piece",
+   "title": "One Piece CG - OP13 - Carrying On His Will Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box",
+   "price": 19.95,
    "limit": null,
    "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
+   "status": "ok",
+   "note": null,
    "buy_grade": "unknown",
-   "buy_score": 40,
+   "buy_score": 74,
    "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Cheapest of your shops (next: 401 Games $599.95)",
+    "✓ Market price rising: +6% in 7 days",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 13 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 422.49,
+   "profit_local": 496.75,
+   "roi": 18.419,
+   "market_usd": 402.7,
+   "published": "2025-11-07",
+   "plain": "❓ Check the match (TCGplayer has it at ~$577.43 CAD)"
   },
   {
-   "category": "Pop Mart",
-   "title": "θ SKULLPANDA WHO'S ONLINE? Series Plush Doll Pendant",
-   "store": "Tiny Boxes (online, Canada)",
-   "url": "https://tinyboxes.ca/products/θ-skullpanda-whos-online-series-plush-doll-pendant-single-blind-box",
-   "price": 39.99,
+   "category": "One Piece",
+   "title": "One Piece CG - OP06 - Wings of the Captain Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box",
+   "price": 17.95,
    "limit": null,
    "preorder": false,
-   "status": "noprice",
-   "note": "No price data yet: add free eBay keys to get eBay prices in these emails. Tap “eBay sold” before buying more than one: common blind boxes often resell at or below retail now, while secret/chase figures and new Labubu drops still go for more.",
+   "status": "ok",
+   "note": null,
    "buy_grade": "unknown",
-   "buy_score": 40,
-   "buy_reasons": [
-    "⚪ No resale price data for this item (add free eBay keys to get it)",
-    "✗ Hype item: prices can crash fast, so sell within days"
-   ]
+   "buy_score": 62,
+   "buy_reasons": [
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Market price steady (+0% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 33 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 386.86,
+   "profit_local": 455.33,
+   "roi": 18.745,
+   "market_usd": 368.82,
+   "published": "2024-03-15",
+   "plain": "❓ Check the match (TCGplayer has it at ~$528.85 CAD)"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP12 - Legacy Of the Master Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op12-legacy-of-the-master-booster-box",
+   "price": 12.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "unknown",
+   "buy_score": 68,
+   "buy_reasons": [
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−1% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 16 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 269.5,
+   "profit_local": 319.16,
+   "roi": 18.1,
+   "market_usd": 258.85,
+   "published": "2025-08-22",
+   "plain": "❓ Check the match (TCGplayer has it at ~$371.17 CAD)"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box",
+   "price": 10.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "unknown",
+   "buy_score": 58,
+   "buy_reasons": [
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Cheapest of your shops (next: 401 Games $249.95)",
+    "✓ Market price rising: +8% in 7 days",
+    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 265.96,
+   "profit_local": 314.74,
+   "roi": 21.125,
+   "market_usd": 253.64,
+   "published": "2026-04-03",
+   "plain": "❓ Check the match (TCGplayer has it at ~$363.69 CAD)"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP14 - The Azure Sea's Seven Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box",
+   "price": 12.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "unknown",
+   "buy_score": 62,
+   "buy_reasons": [
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Cheapest of your shops (next: 401 Games $399.95)",
+    "✓ Market price steady (−1% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 232.78,
+   "profit_local": 276.83,
+   "roi": 15.634,
+   "market_usd": 226.05,
+   "published": "2026-01-16",
+   "plain": "❓ Check the match (TCGplayer has it at ~$324.13 CAD)"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP16 - The Time Of Battle Booster Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-op16-the-time-of-battle-booster-box",
+   "price": 11.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "unknown",
+   "buy_score": 46,
+   "buy_reasons": [
+    "⚠ Price looks wrong for this product: check the listing by hand",
+    "✓ Market price steady (+0% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 14% under the average sale: sellers are undercutting",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "check",
+   "profit_ebay": 188.64,
+   "profit_local": 225.78,
+   "roi": 13.73,
+   "market_usd": 185.6,
+   "published": "2026-06-12",
+   "plain": "❓ Check the match (TCGplayer has it at ~$266.13 CAD)"
   },
   {
    "category": "Pokémon",
@@ -3027,26 +1483,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS 3PK BLISTER",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-3pk-blister",
-   "price": 29.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 46.56,
-   "cost": 34.48,
-   "profit_ebay": -3.53,
-   "profit_local": 7.42,
-   "roi": -0.102,
-   "match": "Flowing Fists 3-Pack Blister [Wimpod]",
-   "confidence": "close",
-   "low_listed_cad": 39.56
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokemon - Mega Evolution - Delta Reign - Checklane Blister - Spritzee",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-checklane-blister-spritzee",
@@ -3146,26 +1582,6 @@
    "low_listed_cad": 8.52
   },
   {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Evolution - Delta Reign - Blister Pack - Checklane Blister - Spritzee Promo Card",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-blister-pack-checklane-blister-spritzee-promo-card",
-   "price": 7.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 10.77,
-   "cost": 9.19,
-   "profit_ebay": -6.18,
-   "profit_local": 0.51,
-   "roi": -0.673,
-   "match": "Delta Reign Single Pack Blister [Spritzee]",
-   "confidence": "close",
-   "low_listed_cad": 8.59
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Card Game - Starter Deck - ST08 - Monkey D. Luffy",
    "store": "401 Games (online, ships to Montreal)",
@@ -3176,11 +1592,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 33,
+   "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$6.22 (−36% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+1% in 7 days)",
+    "✓ Market price steady (+3% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 41 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -3204,11 +1619,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 23,
+   "buy_score": 17,
    "buy_reasons": [
     "✗ Profit: −$6.38 (−19% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Face to Face Games $29.99)",
-    "✓ Market price rising: +19% in 7 days",
+    "✓ Market price rising: +11% in 7 days",
     "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3219,33 +1633,6 @@
    "market_usd": 29.88,
    "published": "2026-06-12",
    "plain": "❌ Not worth flipping: −$6.38 (−19%) on eBay · sells for ~$42.84 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Starter Deck - ST30 - Ace & Luffy - RED/GREEN",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/one-piece-starter-deck-st30-ace-luffy-redgreen",
-   "price": 29.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$6.43 (−19% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $29.95)",
-    "✓ Market price rising: +19% in 7 days",
-    "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -6.43,
-   "profit_local": 4.08,
-   "roi": -0.186,
-   "market_usd": 29.88,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$6.43 (−19%) on eBay · sells for ~$42.84 CAD"
   },
   {
    "category": "Pokémon",
@@ -3368,33 +1755,6 @@
    "low_listed_cad": 7.87
   },
   {
-   "category": "One Piece",
-   "title": "One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426651885",
-   "price": 10.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 17,
-   "buy_reasons": [
-    "✗ Profit: −$7.96 (−63% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+4% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -7.96,
-   "profit_local": -1.03,
-   "roi": -0.632,
-   "market_usd": 8.96,
-   "published": "2026-04-03",
-   "plain": "❌ Not worth flipping: −$7.96 (−63%) on eBay · sells for ~$12.85 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokémon - Mega Evolution Delta Reign - 3 Pack Blister",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -3505,11 +1865,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 3,
+   "buy_score": 0,
    "buy_reasons": [
     "✗ Profit: −$9.96 (−43% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −18% in 7 days",
+    "✗ Market price falling: −15% in 7 days",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3520,101 +1879,6 @@
    "market_usd": 16.42,
    "published": "2026-09-18",
    "plain": "❌ Not worth flipping: −$9.96 (−43%) on eBay · sells for ~$23.54 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP06 - Wings of the Captain Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959831277",
-   "price": 17.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$10.33 (−50% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 33% under the average sale: sellers are undercutting",
-    "✓ Set is 33 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -10.33,
-   "profit_local": -2.53,
-   "roi": -0.501,
-   "market_usd": 14.03,
-   "published": "2024-03-15",
-   "plain": "❌ Not worth flipping: −$10.33 (−50%) on eBay · sells for ~$20.12 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon TCG - Perfect Order - Booster pack",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/pokemon-tcg-perfect-order-blister-pack-max-5-per-customer-preorder-wave-1-march-27-2026",
-   "price": 9.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 8.24,
-   "cost": 11.49,
-   "profit_ebay": -10.45,
-   "profit_local": -4.07,
-   "roi": -0.91,
-   "match": "Perfect Order Booster Pack",
-   "confidence": "exact",
-   "low_listed_cad": 6.85
-  },
-  {
-   "category": "Pokémon",
-   "title": "Scarlet & Violet: Prismatic Evolutions - Booster Pack",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/scarlet-violet-prismatic-evolutions-booster-pack",
-   "price": 17.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 19.95,
-   "cost": 20.64,
-   "profit_ebay": -10.47,
-   "profit_local": -2.69,
-   "roi": -0.507,
-   "match": "Prismatic Evolutions Booster Pack",
-   "confidence": "exact",
-   "low_listed_cad": 17.16
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420963053",
-   "price": 12.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 13,
-   "buy_reasons": [
-    "✗ Profit: −$11.87 (−80% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −6% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -11.87,
-   "profit_local": -5.18,
-   "roi": -0.797,
-   "market_usd": 7.52,
-   "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$11.87 (−80%) on eBay · sells for ~$10.78 CAD"
   },
   {
    "category": "Pokémon",
@@ -3638,33 +1902,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece OP-17 The World's Strongest Warriors - Booster Pack",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/one-piece-op-17-the-worlds-strongest-warriors-booster-pack",
-   "price": 13.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 3,
-   "buy_reasons": [
-    "✗ Profit: −$12.63 (−79% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $19.95)",
-    "✗ Market price falling: −9% in 7 days",
-    "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -12.63,
-   "profit_local": -5.88,
-   "roi": -0.785,
-   "market_usd": 7.91,
-   "published": "2026-08-28",
-   "plain": "❌ Not worth flipping: −$12.63 (−79%) on eBay · sells for ~$11.34 CAD"
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece Card Game - The Dominance of God Booster Pack",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/one-piece-card-game-the-dominance-of-god-booster-pack",
@@ -3674,11 +1911,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 13,
+   "buy_score": 7,
    "buy_reasons": [
     "✗ Profit: −$13.48 (−91% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −11% in 7 days",
+    "✗ Market price falling: −10% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3701,10 +1937,9 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 17,
+   "buy_score": 11,
    "buy_reasons": [
     "✗ Profit: −$13.72 (−30% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: CardChasers $43.99)",
     "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -3756,26 +1991,6 @@
    "match": "30th Celebration Battle Deck [Umbreon ex]",
    "confidence": "exact",
    "low_listed_cad": 22.93
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG - Mega Evolution - Ascended heroes - Booster Pack",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack",
-   "price": 17.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 14.93,
-   "cost": 20.64,
-   "profit_ebay": -14.38,
-   "profit_local": -7.2,
-   "roi": -0.697,
-   "match": "Ascended Heroes Booster Pack",
-   "confidence": "exact",
-   "low_listed_cad": 10.04
   },
   {
    "category": "Pokémon",
@@ -3836,54 +2051,6 @@
    "match": "30th Celebration Mini Tin [Mew]",
    "confidence": "exact",
    "low_listed_cad": 24.38
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP13 - Carrying On His Will Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op-13-booster-box?variant=47958166241517",
-   "price": 19.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 29,
-   "buy_reasons": [
-    "✗ Profit: −$15.65 (−68% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +5% in 7 days",
-    "⚠ Lowest TCGplayer listing is 29% under the average sale: sellers are undercutting",
-    "✓ Set is 13 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -15.65,
-   "profit_local": -8.32,
-   "roi": -0.682,
-   "market_usd": 11.33,
-   "published": "2025-11-07",
-   "plain": "❌ Not worth flipping: −$15.65 (−68%) on eBay · sells for ~$16.25 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - 30th Celebration - Knock Out Collection Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-knock-out-collection",
-   "price": 29.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 30.18,
-   "cost": 34.44,
-   "profit_ebay": -16.27,
-   "profit_local": -7.27,
-   "roi": -0.472,
-   "match": "30th Celebration Knock Out Collection",
-   "confidence": "exact",
-   "low_listed_cad": 14.32
   },
   {
    "category": "Pokémon",
@@ -3956,11 +2123,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 17,
+   "buy_score": 11,
    "buy_reasons": [
     "✗ Profit: −$17.44 (−30% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−3% in 7 days)",
+    "✓ Market price steady (−2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 28% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3971,53 +2137,6 @@
    "market_usd": 40.54,
    "published": "2026-08-28",
    "plain": "❌ Not worth flipping: −$17.44 (−30%) on eBay · sells for ~$58.13 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - 30th Celebration - Battle Decks",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-battle-decks",
-   "price": 30.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 30.05,
-   "cost": 35.58,
-   "profit_ebay": -17.52,
-   "profit_local": -8.54,
-   "roi": -0.492,
-   "match": "30th Celebration Battle Deck [Espeon ex] / 30th Celebration Battle Deck [Umbreon ex]",
-   "confidence": "range",
-   "low_listed_cad": 22.93
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Starter Deck Egghead ST-29",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-egghead-st-29",
-   "price": 43.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 0,
-   "buy_reasons": [
-    "✗ Profit: −$18.36 (−36% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Rémi Card Trader ($39.95)",
-    "✓ Market price steady (+1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -18.36,
-   "profit_local": -7.22,
-   "roi": -0.363,
-   "market_usd": 33.6,
-   "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$18.36 (−36%) on eBay · sells for ~$48.18 CAD"
   },
   {
    "category": "Pokémon",
@@ -4073,8 +2192,8 @@
    "buy_score": 13,
    "buy_reasons": [
     "✗ Profit: −$18.92 (−47% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Face to Face Games $39.99)",
-    "✗ Market price falling: −7% in 7 days",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✗ Market price falling: −5% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4100,8 +2219,7 @@
    "buy_score": 0,
    "buy_reasons": [
     "✗ Profit: −$19.48 (−85% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Face to Face Games ($13.99)",
-    "✗ Market price falling: −9% in 7 days",
+    "✗ Market price falling: −10% in 7 days",
     "⚠ Lowest TCGplayer listing is 20% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4201,26 +2319,6 @@
    "low_listed_cad": 24.38
   },
   {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS BOOSTER BUNDLE",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-booster-bundle",
-   "price": 49.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 53.01,
-   "cost": 57.48,
-   "profit_ebay": -21.49,
-   "profit_local": -9.77,
-   "roi": -0.374,
-   "match": "Flowing Fists Booster Bundle",
-   "confidence": "exact",
-   "low_listed_cad": 52.91
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Card Game - Wings of the Captain - Double Pack Vol.3",
    "store": "401 Games (online, ships to Montreal)",
@@ -4247,66 +2345,6 @@
    "market_usd": 77.78,
    "published": "2024-03-15",
    "plain": "❌ Not worth flipping: −$21.74 (−21%) on eBay · sells for ~$111.53 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON 30TH CELEBRATION KNOCK OUT COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-30th-celebration-knock-out-collection",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 30.18,
-   "cost": 40.23,
-   "profit_ebay": -22.06,
-   "profit_local": -13.06,
-   "roi": -0.548,
-   "match": "30th Celebration Knock Out Collection",
-   "confidence": "exact",
-   "low_listed_cad": 14.32
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: League Battle Deck - 30th Celebration - Espeon ex",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-espeon-ex",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 30.05,
-   "cost": 40.23,
-   "profit_ebay": -22.16,
-   "profit_local": -13.18,
-   "roi": -0.551,
-   "match": "30th Celebration Battle Deck [Espeon ex]",
-   "confidence": "exact",
-   "low_listed_cad": 24.38
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - 30th Celebration - Poster Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-poster-collection",
-   "price": 42.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 41.73,
-   "cost": 49.38,
-   "profit_ebay": -22.2,
-   "profit_local": -11.83,
-   "roi": -0.45,
-   "match": "30th Celebration Poster Collection",
-   "confidence": "exact",
-   "low_listed_cad": 24.38
   },
   {
    "category": "Pokémon",
@@ -4350,26 +2388,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "POKEMON ME03 PERFECT ORDER 3PK BLISTER",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-3pk-blister",
-   "price": 34.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 27.42,
-   "cost": 40.23,
-   "profit_ebay": -24.22,
-   "profit_local": -15.56,
-   "roi": -0.602,
-   "match": "Perfect Order 3 Pack Blister [Chikorita]",
-   "confidence": "close",
-   "low_listed_cad": 21.51
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Emboar ex",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-emboar-ex",
@@ -4389,26 +2407,6 @@
    "low_listed_cad": 55.35
   },
   {
-   "category": "Pokémon",
-   "title": "Pokemon TCG - 30th Celebration - Binder Collection (MAX 1 PER CUSTOMER)",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/pokemon-tcg-30th-celebration-binder-collection-max-1-per-customer",
-   "price": 64.99,
-   "limit": "Limit 1 per customer",
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 71.54,
-   "cost": 74.72,
-   "profit_ebay": -24.27,
-   "profit_local": -10.34,
-   "roi": -0.325,
-   "match": "30th Celebration Binder Collection",
-   "confidence": "exact",
-   "low_listed_cad": 53.05
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Card Game - Starter Deck - ST33 BLUE Kuzan",
    "store": "401 Games (online, ships to Montreal)",
@@ -4423,7 +2421,7 @@
    "buy_reasons": [
     "✗ Profit: −$24.39 (−71% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +18% in 7 days",
+    "✓ Market price rising: +15% in 7 days",
     "⚠ Lowest TCGplayer listing is 22% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4456,73 +2454,6 @@
    "low_listed_cad": 54.07
   },
   {
-   "category": "One Piece",
-   "title": "One Piece Double Pack Set - Volume 13",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/one-piece-double-pack-set-volume-13",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 0,
-   "buy_reasons": [
-    "✗ Profit: −$24.71 (−54% return) after tax, fees and shipping",
-    "✗ Cheaper right now at 401 Games ($34.95)",
-    "✗ Market price falling: −7% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -24.71,
-   "profit_local": -15.24,
-   "roi": -0.537,
-   "market_usd": 23.82,
-   "published": "2026-11-20",
-   "plain": "❌ Not worth flipping: −$24.71 (−54%) on eBay · sells for ~$34.16 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: League Battle Deck - 30th Celebration - Umbreon ex",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-umbreon-ex",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 32.78,
-   "cost": 45.98,
-   "profit_ebay": -25.79,
-   "profit_local": -16.48,
-   "roi": -0.561,
-   "match": "30th Celebration Battle Deck [Umbreon ex]",
-   "confidence": "exact",
-   "low_listed_cad": 22.93
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: 30th Celebration Battle Decks Umbreon EX",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-battle-decks-umbreon-ex",
-   "price": 39.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 32.78,
-   "cost": 45.98,
-   "profit_ebay": -25.79,
-   "profit_local": -16.48,
-   "roi": -0.561,
-   "match": "30th Celebration Battle Deck [Umbreon ex]",
-   "confidence": "exact",
-   "low_listed_cad": 22.93
-  },
-  {
    "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution Delta Reign Booster Bundle",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
@@ -4553,11 +2484,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 17,
+   "buy_score": 11,
    "buy_reasons": [
     "✗ Profit: −$26.50 (−46% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 26% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4620,11 +2550,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 23,
+   "buy_score": 17,
    "buy_reasons": [
     "✗ Profit: −$27.55 (−34% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−3% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
     "✓ Set is 49 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -4719,46 +2648,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Binder Collection",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-binder-collection",
-   "price": 69.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 71.54,
-   "cost": 80.47,
-   "profit_ebay": -30.02,
-   "profit_local": -16.09,
-   "roi": -0.373,
-   "match": "30th Celebration Binder Collection",
-   "confidence": "exact",
-   "low_listed_cad": 53.05
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon TCG - 30th Celebration - Poster Collection (MAX 1 PER CUSTOMER)",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/30th-celebration-poster-collection",
-   "price": 49.99,
-   "limit": "Limit 1 per customer",
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 41.73,
-   "cost": 57.48,
-   "profit_ebay": -30.3,
-   "profit_local": -19.92,
-   "roi": -0.527,
-   "match": "30th Celebration Poster Collection",
-   "confidence": "exact",
-   "low_listed_cad": 24.38
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon - 30th Celebration - Tin Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-tin-box",
@@ -4796,142 +2685,6 @@
    "match": "30th Celebration ex Tin [Greninja ex] (International Version)",
    "confidence": "exact",
    "low_listed_cad": 35.85
-  },
-  {
-   "category": "Pokémon",
-   "title": "Scarlet & Violet: 151 - Booster Pack",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/scarlet-violet-151-booster-pack",
-   "price": 49.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 40.42,
-   "cost": 57.48,
-   "profit_ebay": -31.32,
-   "profit_local": -21.1,
-   "roi": -0.545,
-   "match": "151 Booster Pack",
-   "confidence": "exact",
-   "low_listed_cad": 35.85
-  },
-  {
-   "category": "Pokémon",
-   "title": "(PRE-ORDER) POKEMON ME06 DELTA REIGN BOOSTER BUNDLE (WAVE 2: 2026-12-06)",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me06-delta-reign-booster-bundle-wave-2-2026-12-06",
-   "price": 59.95,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 54.73,
-   "cost": 68.93,
-   "profit_ebay": -31.6,
-   "profit_local": -19.67,
-   "roi": -0.458,
-   "match": "Delta Reign Booster Bundle",
-   "confidence": "exact",
-   "low_listed_cad": 34.4
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Scarlet & Violet Prismatic Evolutions 2-Pack Blister",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-2-pack-blister",
-   "price": 56.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 49.83,
-   "cost": 65.48,
-   "profit_ebay": -31.98,
-   "profit_local": -20.63,
-   "roi": -0.488,
-   "match": "Prismatic Evolutions 2-Pack Blister [Eevee]",
-   "confidence": "close",
-   "low_listed_cad": 42.1
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP09 - Emperors In The New World Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-emperors-in-the-new-world-booster-box?variant=47508784972013",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$32.94 (−72% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $44.95)",
-    "✓ Market price steady (−1% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 24 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -32.94,
-   "profit_local": -24.73,
-   "roi": -0.717,
-   "market_usd": 16.43,
-   "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$32.94 (−72%) on eBay · sells for ~$23.56 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Starter Deck Buggy ST-25",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-buggy-st-25",
-   "price": 69.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$33.46 (−42% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 16% under the average sale: sellers are undercutting",
-    "✓ Set is 18 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -33.46,
-   "profit_local": -20.05,
-   "roi": -0.416,
-   "market_usd": 46.82,
-   "published": "2025-06-06",
-   "plain": "❌ Not worth flipping: −$33.46 (−42%) on eBay · sells for ~$67.14 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order WAVE 2 2027-01-04) POKEMON 30TH CELEBRATION BINDER COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-wave-2-2027-01-04-pokemon-30th-celebration-binder-collection-copie",
-   "price": 72.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 71.54,
-   "cost": 83.92,
-   "profit_ebay": -33.47,
-   "profit_local": -19.54,
-   "roi": -0.399,
-   "match": "30th Celebration Binder Collection",
-   "confidence": "exact",
-   "low_listed_cad": 53.05
   },
   {
    "category": "One Piece",
@@ -4992,10 +2745,9 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 17,
+   "buy_score": 11,
    "buy_reasons": [
     "✗ Profit: −$35.19 (−51% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+1% in 7 days)",
     "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -5056,46 +2808,6 @@
    "low_listed_cad": 35.83
   },
   {
-   "category": "Pokémon",
-   "title": "POKEMON ME03 PERFECT ORDER BOOSTER BUNDLE",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-booster-bundle",
-   "price": 59.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 47.69,
-   "cost": 68.97,
-   "profit_ebay": -37.14,
-   "profit_local": -26.05,
-   "roi": -0.538,
-   "match": "Perfect Order Booster Bundle",
-   "confidence": "exact",
-   "low_listed_cad": 35.83
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: 30th Celebration Poster Collection",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-poster-collection",
-   "price": 56.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 41.73,
-   "cost": 65.52,
-   "profit_ebay": -38.35,
-   "profit_local": -27.97,
-   "roi": -0.585,
-   "match": "30th Celebration Poster Collection",
-   "confidence": "exact",
-   "low_listed_cad": 24.38
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Card Game - Emperors in the New World Booster Pack",
    "store": "401 Games (online, ships to Montreal)",
@@ -5106,10 +2818,9 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 15,
+   "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$38.69 (−75% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Rémi Card Trader ($39.95)",
     "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 24 months old: supply is drying up",
@@ -5122,33 +2833,6 @@
    "market_usd": 16.43,
    "published": "2024-12-13",
    "plain": "❌ Not worth flipping: −$38.69 (−75%) on eBay · sells for ~$23.56 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420930285",
-   "price": 249.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 27,
-   "buy_reasons": [
-    "✗ Profit: −$39.71 (−14% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $399.95)",
-    "✓ Market price steady (−2% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -39.71,
-   "profit_local": 4.34,
-   "roi": -0.138,
-   "market_usd": 226.05,
-   "published": "2026-01-16",
-   "plain": "❌ Not worth flipping: −$39.71 (−14%) on eBay · sells for ~$324.13 CAD"
   },
   {
    "category": "Pokémon",
@@ -5209,73 +2893,6 @@
    "match": "Ascended Heroes Tin [Mega Emboar ex] / Ascended Heroes Tin [Mega Feraligatr ex] / Ascended Heroes Tin [Mega Meganium ex]",
    "confidence": "range",
    "low_listed_cad": 52.17
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Starter Deck EX Luffy & Ace ST-30",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-starter-deck-ex-luffy-ace-st-30",
-   "price": 60.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 5,
-   "buy_reasons": [
-    "✗ Profit: −$42.07 (−60% return) after tax, fees and shipping",
-    "✗ Cheaper right now at 401 Games ($29.95)",
-    "✓ Market price rising: +19% in 7 days",
-    "⚠ Lowest TCGplayer listing is 13% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -42.07,
-   "profit_local": -31.56,
-   "roi": -0.6,
-   "market_usd": 29.88,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$42.07 (−60%) on eBay · sells for ~$42.84 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon TCG - 30th Celebration - Tech Sticker Collection: Alolan Exeggutor (MAX 1 PER CUSTOMER)",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/30th-celebration-tech-sticker-collection-alolan-exeggutor",
-   "price": 59.99,
-   "limit": "Limit 1 per customer",
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 38.14,
-   "cost": 68.97,
-   "profit_ebay": -44.59,
-   "profit_local": -34.65,
-   "roi": -0.647,
-   "match": "30th Celebration Tech Sticker Collection [Alolan Exeggutor]",
-   "confidence": "exact",
-   "low_listed_cad": 32.98
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon TCG - 30th Celebration - Tech Sticker Collection: Lucario (MAX 1 PER CUSTOMER)",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/30th-celebration-tech-sticker-collection-lucario",
-   "price": 59.99,
-   "limit": "Limit 1 per customer",
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 36.77,
-   "cost": 68.97,
-   "profit_ebay": -45.67,
-   "profit_local": -35.88,
-   "roi": -0.662,
-   "match": "30th Celebration Tech Sticker Collection [Lucario]",
-   "confidence": "exact",
-   "low_listed_cad": 39.37
   },
   {
    "category": "Pokémon",
@@ -5478,33 +3095,6 @@
    "low_listed_cad": 311.86
   },
   {
-   "category": "One Piece",
-   "title": "One Piece Card Game 1st Anniversary Set (Japanese)",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-card-game-1st-anniversary-set-japanese",
-   "price": 236.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 25,
-   "buy_reasons": [
-    "✗ Profit: −$54.59 (−20% return) after tax, fees and shipping",
-    "• Price trend: tracking started today; the 7-day trend shows up after a week",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 38 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -54.59,
-   "profit_local": -15.09,
-   "roi": -0.2,
-   "market_usd": 199.45,
-   "published": "2023-11-03",
-   "plain": "❌ Not worth flipping: −$54.59 (−20%) on eBay · sells for ~$285.99 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokémon - Mega Evolution Perfect Order - Elite Trainer Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -5563,26 +3153,6 @@
    "match": "Prismatic Evolutions Binder Collection",
    "confidence": "exact",
    "low_listed_cad": 150.39
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Premium Figure Collection - Mew",
-   "store": "Face to Face Games (Montreal store + online)",
-   "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-premium-figure-collection-mew",
-   "price": 94.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 71.59,
-   "cost": 109.21,
-   "profit_ebay": -58.72,
-   "profit_local": -44.78,
-   "roi": -0.538,
-   "match": "30th Celebration Figure Collection [Mew]",
-   "confidence": "exact",
-   "low_listed_cad": 14.31
   },
   {
    "category": "Pokémon",
@@ -5793,26 +3363,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "POKEMON 30TH CELEBRATION ELITE TRAINER BOX",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-30th-celebration-elite-trainer-box",
-   "price": 169.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 171.01,
-   "cost": 195.45,
-   "profit_ebay": -67.33,
-   "profit_local": -41.54,
-   "roi": -0.345,
-   "match": "30th Celebration Elite Trainer Box",
-   "confidence": "exact",
-   "low_listed_cad": 107.54
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution - 30th Celebration - Ditto Premium Collection",
    "store": "Face to Face Games (Montreal store + online)",
    "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-ditto-premium-collection",
@@ -5913,26 +3463,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Accessory Pouch Special Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-prismatic-evolutions-accessory-pouch-special-collection",
-   "price": 139.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 110.74,
-   "cost": 160.91,
-   "profit_ebay": -79.85,
-   "profit_local": -61.24,
-   "roi": -0.496,
-   "match": "Prismatic Evolutions Accessory Pouch Special Collection",
-   "confidence": "exact",
-   "low_listed_cad": 71.68
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution - Delta Reign - Booster Box",
    "store": "Face to Face Games (Montreal store + online)",
    "url": "https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
@@ -5962,11 +3492,10 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 13,
+   "buy_score": 21,
    "buy_reasons": [
     "✗ Profit: −$91.98 (−32% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Rémi Card Trader $259.95)",
-    "✗ Market price falling: −5% in 7 days",
+    "✓ Market price steady (−4% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6057,80 +3586,6 @@
    "match": "30th Celebration Mini Tin Display",
    "confidence": "exact",
    "low_listed_cad": 269.56
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - EB05 - Heroines Edition Vol.2 Extra Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-eb05-extra-booster-box?variant=49829473485037",
-   "price": 259.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 0,
-   "buy_reasons": [
-    "✗ Profit: −$103.48 (−35% return) after tax, fees and shipping",
-    "✗ Cheaper right now at 401 Games ($249.95)",
-    "✗ Market price falling: −5% in 7 days",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -103.48,
-   "profit_local": -67.41,
-   "roi": -0.346,
-   "market_usd": 179.36,
-   "published": "2026-10-30",
-   "plain": "❌ Not worth flipping: −$103.48 (−35%) on eBay · sells for ~$257.18 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP16 - The Time Of Battle Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op16-the-time-of-battle-booster-box?variant=49999531802861",
-   "price": 269.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 17,
-   "buy_reasons": [
-    "✗ Profit: −$107.99 (−35% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 14% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -107.99,
-   "profit_local": -70.86,
-   "roi": -0.348,
-   "market_usd": 185.6,
-   "published": "2026-06-12",
-   "plain": "❌ Not worth flipping: −$107.99 (−35%) on eBay · sells for ~$266.13 CAD"
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS BOOSTER BOX",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-booster-box",
-   "price": 249.99,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 236.67,
-   "cost": 287.43,
-   "profit_ebay": -108.05,
-   "profit_local": -74.43,
-   "roi": -0.376,
-   "match": "Flowing Fists Booster Box",
-   "confidence": "exact",
-   "low_listed_cad": 236.58
   },
   {
    "category": "Pokémon",
@@ -6263,10 +3718,9 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 33,
+   "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$138.69 (−34% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 21 months old: supply is drying up",
@@ -6369,26 +3823,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon TCG - Perfect Order - Booster Display (MAX 1 PER CUSTOMER)",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/pokemon-tcg-perfect-order-booster-display-max-1-per-customer-preorder-wave-1-march-27-2026",
-   "price": 299.99,
-   "limit": "Limit 1 per customer",
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 246.57,
-   "cost": 344.91,
-   "profit_ebay": -157.8,
-   "profit_local": -123.0,
-   "roi": -0.458,
-   "match": "Perfect Order Booster Box",
-   "confidence": "exact",
-   "low_listed_cad": 238.01
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokemon - 30th Celebration - Ultra Premium Collection - Day",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-30th-celebration-ultra-premium-collection-day",
@@ -6438,10 +3872,9 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 33,
+   "buy_score": 27,
    "buy_reasons": [
     "✗ Profit: −$183.61 (−25% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 18 months old: supply is drying up",
@@ -6509,8 +3942,8 @@
    "buy_score": 9,
    "buy_reasons": [
     "✗ Profit: −$212.18 (−46% return) after tax, fees and shipping",
-    "✗ Cheaper right now at Rémi Card Trader ($249.95)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✗ Cheaper right now at Rémi Card Trader ($12.95)",
+    "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6537,7 +3970,7 @@
    "buy_reasons": [
     "✗ Profit: −$230.60 (−50% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −16% in 7 days",
+    "✗ Market price falling: −11% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6560,11 +3993,11 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 39,
+   "buy_score": 21,
    "buy_reasons": [
     "✗ Profit: −$244.36 (−35% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +5% in 7 days",
+    "✗ Cheaper right now at Rémi Card Trader ($19.95)",
+    "✓ Market price rising: +6% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 13 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -6618,54 +4051,6 @@
    "low_listed_cad": 260.94
   },
   {
-   "category": "Pokémon",
-   "title": "POKEMON 30TH CELEBRATION ULTRA-PREMIUM COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-wave-2-2026-12-06-pokemon-30th-celebration-ultra-premium-collection",
-   "price": 549.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 457.0,
-   "cost": 632.35,
-   "profit_ebay": -280.95,
-   "profit_local": -221.05,
-   "roi": -0.444,
-   "match": "30th Celebration Ultra-Premium Collection Set [Day & Night] / 30th Celebration Ultra-Premium Collection [Day] / 30th Celebration Ultra-Premium Collection [Night]",
-   "confidence": "range",
-   "low_listed_cad": 400.06
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Kingdoms of Intrigue Booster Box OP-04",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-kingdoms-of-intrigue-booster-box-op-04",
-   "price": 749.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$334.26 (−39% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−1% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 39 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -334.26,
-   "profit_local": -247.39,
-   "roi": -0.388,
-   "market_usd": 476.49,
-   "published": "2023-09-22",
-   "plain": "❌ Not worth flipping: −$334.26 (−39%) on eBay · sells for ~$683.24 CAD"
-  },
-  {
    "category": "One Piece",
    "title": "One Piece Card Game - Emperors in the New World Booster Box",
    "store": "401 Games (online, ships to Montreal)",
@@ -6676,106 +4061,22 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 33,
+   "buy_score": 15,
    "buy_reasons": [
     "✗ Profit: −$339.34 (−35% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: Rémi Card Trader $849.95)",
-    "✓ Market price steady (−2% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 24 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -339.34,
-   "profit_local": -235.69,
-   "roi": -0.347,
-   "market_usd": 574.61,
-   "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$339.34 (−35%) on eBay · sells for ~$823.93 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP09 - Emperors In The New World Booster Box (Boîte de 24 paquets)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-emperors-in-the-new-world-booster-box?variant=47508784939245",
-   "price": 849.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$339.34 (−35% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (next: 401 Games $849.95)",
-    "✓ Market price steady (−2% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 24 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -339.34,
-   "profit_local": -235.69,
-   "roi": -0.347,
-   "market_usd": 574.61,
-   "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$339.34 (−35%) on eBay · sells for ~$823.93 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Pillars of Strength Booster Box OP-03",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-pillars-of-strength-booster-box-op-03",
-   "price": 749.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$345.28 (−40% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−3% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
-    "✓ Set is 42 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -345.28,
-   "profit_local": -260.08,
-   "roi": -0.4,
-   "market_usd": 466.65,
-   "published": "2023-06-30",
-   "plain": "❌ Not worth flipping: −$345.28 (−40%) on eBay · sells for ~$669.13 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Paramount War Booster Box OP-02",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/one-piece-paramount-war-booster-box-op-02",
-   "price": 853.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$443.70 (−45% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✗ Cheaper right now at Rémi Card Trader ($39.95)",
     "✓ Market price steady (−1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
-    "✓ Set is 46 months old: supply is drying up",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
-   "profit_ebay": -443.7,
-   "profit_local": -355.28,
-   "roi": -0.452,
-   "market_usd": 485.54,
-   "published": "2023-03-10",
-   "plain": "❌ Not worth flipping: −$443.70 (−45%) on eBay · sells for ~$696.22 CAD"
+   "profit_ebay": -339.34,
+   "profit_local": -235.69,
+   "roi": -0.347,
+   "market_usd": 574.61,
+   "published": "2024-12-13",
+   "plain": "❌ Not worth flipping: −$339.34 (−35%) on eBay · sells for ~$823.93 CAD"
   },
   {
    "category": "Pokémon",
@@ -6856,98 +4157,6 @@
    "match": "Celebrations Ultra-Premium Collection",
    "confidence": "exact",
    "low_listed_cad": 1577.29
-  },
-  {
-   "category": "Pokémon",
-   "title": "POKEMON CELEBRATIONS ULTRA-PREMIUM COLLECTION (Special Order)",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pokemon-celebrations-ultra-premium-collection-special-order",
-   "price": 1937.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 1395.43,
-   "cost": 2228.2,
-   "profit_ebay": -1144.12,
-   "profit_local": -972.32,
-   "roi": -0.513,
-   "match": "Celebrations Ultra-Premium Collection",
-   "confidence": "exact",
-   "low_listed_cad": 1577.29
-  },
-  {
-   "category": "Retiring LEGO",
-   "title": "LEGO® - Icons - Transformers: Bumblebee - Building Kit - 10338",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/lego-icons-transformers-bumblebee-building-kit-10338",
-   "price": 119.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 20,
-   "buy_reasons": [
-    "✗ Profit: +$0.00 (+0% return) after tax, fees and shipping",
-    "✓ LEGO: low crash risk, but money is tied up while you wait"
-   ],
-   "verdict": "skip",
-   "profit_ebay": 0.0,
-   "profit_local": null,
-   "roi": 0,
-   "market_usd": null,
-   "published": null,
-   "plain": "❌ Not worth flipping: not on sale"
-  },
-  {
-   "category": "Retiring LEGO",
-   "title": "LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 75399",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399",
-   "price": 89.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 20,
-   "buy_reasons": [
-    "✗ Profit: +$0.00 (+0% return) after tax, fees and shipping",
-    "✓ LEGO: low crash risk, but money is tied up while you wait"
-   ],
-   "verdict": "skip",
-   "profit_ebay": 0.0,
-   "profit_local": null,
-   "roi": 0,
-   "market_usd": null,
-   "published": null,
-   "plain": "❌ Not worth flipping: not on sale"
-  },
-  {
-   "category": "Retiring LEGO",
-   "title": "LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806",
-   "store": "Card Brawlers (Montreal, 514-495-7758)",
-   "url": "https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806",
-   "price": 79.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 20,
-   "buy_reasons": [
-    "✗ Profit: +$0.00 (+0% return) after tax, fees and shipping",
-    "✓ LEGO: low crash risk, but money is tied up while you wait"
-   ],
-   "verdict": "skip",
-   "profit_ebay": 0.0,
-   "profit_local": null,
-   "roi": 0,
-   "market_usd": null,
-   "published": null,
-   "plain": "❌ Not worth flipping: not on sale"
   }
  ]
 }
