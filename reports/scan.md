@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-26 07:31 UTC)
+# Opportunity scan (2026-12-26 09:07 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -79,6 +79,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Mini Tins](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-mini-tins) | CardChasers | $34.99 | $-21.15 | $-12.01 | -53% |
 | skip | [Pokémon: (Pre-Order) POKEMON ME07 FLOWING FISTS BOOSTER BUNDLE](https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-booster-bundle) | Poké Jeux | $49.99 | $-21.49 | $-9.77 | -37% |
 | skip | [Pokémon: POKEMON 30TH CELEBRATION KNOCK OUT COLLECTION](https://www.pokejeux.ca/products/pre-order-pokemon-30th-celebration-knock-out-collection) | Poké Jeux | $34.99 | $-22.06 | $-13.06 | -55% |
+| skip | [One Piece: One Piece Card Game - Starter Deck - ST35 RED/BLACK Sabo](https://store.401games.ca/products/one-piece-card-game-starter-deck-st35-red-black-sabo) | 401 Games | $24.95 | $-22.11 | $-14.88 | -77% |
 | skip | [Pokémon: Pokémon TCG: League Battle Deck - 30th Celebration - Espeon ex](https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-espeon-ex) | Face to Face Games | $34.99 | $-22.16 | $-13.18 | -55% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Poster Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-poster-collection) | Rémi Card Trader | $42.95 | $-22.20 | $-11.83 | -45% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Build and Battle Kit](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-build-and-battle-kit) | 401 Games | $39.95 | $-23.05 | $-13.33 | -50% |
@@ -201,7 +202,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 
-157 more items in stock have no price data.
+156 more items in stock have no price data.
 
 ## Shops
 
