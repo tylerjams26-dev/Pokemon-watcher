@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-26 15:59 UTC)
+# Opportunity scan (2026-12-26 17:01 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -13,6 +13,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | thin | [One Piece: One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box](https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box) | Rémi Card Trader | $29.95 | $6.66 | $19.16 | 19% |
 | thin | [Pokémon: (Pre-Order) SLEEVED POKEMON ME07 FLOWING FISTS PACK](https://www.pokejeux.ca/products/pre-order-sleeved-pokemon-me07-flowing-fists-pack) | Poké Jeux | $7.99 | $6.01 | $14.56 | 66% |
 | thin | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Checklane Blister](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-checklane-blister) | CardChasers | $9.99 | $4.55 | $13.23 | 40% |
+| thin | [One Piece: One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol](https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2) | 401 Games | $199.95 | $3.78 | $45.70 | 2% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Checklane Blister](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | 401 Games | $6.95 | $2.61 | $10.45 | 33% |
 | thin | [One Piece: One Piece Card Game - Adventure on Kami's Island Booster Box](https://store.401games.ca/products/one-piece-card-game-set-15-booster-box) | 401 Games | $249.95 | $-8.83 | $39.94 | -3% |
 | thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117) | Rémi Card Trader | $249.95 | $-8.83 | $39.94 | -3% |
@@ -138,7 +139,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - Scarlet and Violet - Prismatic Evolutions - Binder Collectio](https://store.401games.ca/products/pokemon-scarlet-violet-prismatic-evolutions-binder-collection) | 401 Games | $149.95 | $-57.43 | $-33.65 | -33% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Premium Figure Collec](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-premium-figure-collection-mew) | Face to Face Games | $94.99 | $-58.72 | $-44.78 | -54% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Premium Figure Collec](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-premium-figure-collection-mewtwo) | Face to Face Games | $94.99 | $-59.01 | $-45.12 | -54% |
-| skip | [One Piece: One Piece Card Game - Emperors in the New World - Double Pack Set - Vo](https://store.401games.ca/products/one-piece-card-game-emperors-in-the-new-world-double-pack-set-vol-6) | 401 Games | $129.95 | $-61.20 | $-41.50 | -41% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Booster Box (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-booster-box) | 401 Games | $209.95 | $-62.01 | $-28.39 | -26% |
 | skip | [Pokémon: Pokémon TCG: Ascended Heroes Mega Feraligatr ex Box](https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-feraligatr-ex-box) | CardChasers | $94.99 | $-64.20 | $-51.10 | -59% |
 | skip | [Pokémon: Pokémon Scarlet & Violet 151 Poster Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-151-poster-collection) | Rémi Card Trader | $124.95 | $-64.24 | $-45.88 | -45% |
