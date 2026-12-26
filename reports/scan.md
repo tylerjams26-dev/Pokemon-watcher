@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-26 10:03 UTC)
+# Opportunity scan (2026-12-26 10:59 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -86,7 +86,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Binder Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-binder-collection-1) | CardChasers | $63.99 | $-23.12 | $-9.19 | -31% |
 | skip | [Pokémon: POKEMON ME03 PERFECT ORDER 3PK BLISTER](https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-3pk-blister) | Poké Jeux | $34.99 | $-24.22 | $-15.56 | -60% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Emboar ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-emboar-ex) | 401 Games | $54.95 | $-24.23 | $-12.06 | -38% |
-| skip | [Pokémon: Pokemon TCG - 30th Celebration - Binder Collection (MAX 1 PER CUSTOMER](https://cardbrawlers.com/products/pokemon-tcg-30th-celebration-binder-collection-max-1-per-customer) | Card Brawlers | $64.99 | $-24.27 | $-10.34 | -32% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Meganium ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-meganium-ex) | 401 Games | $54.95 | $-24.41 | $-12.27 | -39% |
 | skip | [One Piece: One Piece Double Pack Set - Volume 13](https://www.facetofacegames.com/products/one-piece-double-pack-set-volume-13) | Face to Face Games | $39.99 | $-24.71 | $-15.24 | -54% |
 | skip | [Pokémon: Pokémon TCG: League Battle Deck - 30th Celebration - Umbreon ex](https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-umbreon-ex) | Face to Face Games | $39.99 | $-25.79 | $-16.48 | -56% |
@@ -206,7 +205,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 
 ## Shops
 
-- Card Brawlers (Montreal, 514-495-7758): 10 matching items in stock
+- Card Brawlers (Montreal, 514-495-7758): 9 matching items in stock
 - Face to Face Games (Montreal store + online): 24 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 57 matching items in stock
