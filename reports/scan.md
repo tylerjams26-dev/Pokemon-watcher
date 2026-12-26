@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-26 19:13 UTC)
+# Opportunity scan (2026-12-26 19:59 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -95,7 +95,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - Scarlet and Violet - Prismatic Evolutions - Poster Collectio](https://store.401games.ca/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection) | 401 Games | $54.95 | $-27.29 | $-15.58 | -43% |
 | skip | [One Piece: One Piece Card Game - Starter Deck - ST01 - Straw Hat Crew](https://store.401games.ca/products/one-piece-card-game-starter-deck-straw-hat-crew) | 401 Games | $69.95 | $-27.55 | $-13.25 | -34% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Sylv](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-sylveon) | Face to Face Games | $59.99 | $-28.08 | $-15.61 | -41% |
-| skip | [Pokémon: Pokémon - Scarlet & Violet Prismatic Evolutions - Elite Trainer Box](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box) | Rémi Card Trader | $159.95 | $-28.25 | $1.75 | -15% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Tech Sticker Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-tech-sticker-collection) | Rémi Card Trader | $44.95 | $-28.38 | $-18.59 | -55% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Figure Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-figure-collection) | Rémi Card Trader | $69.95 | $-29.93 | $-15.99 | -37% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Binder Collection](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-binder-collection) | Face to Face Games | $69.99 | $-30.02 | $-16.09 | -37% |
@@ -164,7 +163,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon - 30th Celebration - Ultra-Premium Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-ultra-premium-collection) | Rémi Card Trader | $399.95 | $-108.44 | $-48.54 | -24% |
 | skip | [Pokémon: Pokémon - Mega Evolution Ascended Heroes - Premium Poster Collection](https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-premium-poster-collection) | Rémi Card Trader | $209.95 | $-117.92 | $-92.84 | -49% |
 | skip | [Pokémon: Pokémon TCG: Prismatic Evolutions Super Premium Collection](https://www.cardchasersmtl.com/products/pokemon-tcg-prismatic-evolutions-super-premium-collection) | CardChasers | $339.99 | $-122.39 | $-75.15 | -31% |
-| skip | [Pokémon: Pokémon TCG: 30th Celebration Ultra-Premium Collection – Night](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night) | CardChasers | $449.99 | $-132.53 | $-67.53 | -26% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions Super-Premium Col](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection) | Face to Face Games | $349.99 | $-133.89 | $-86.65 | -33% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Elite Trainer Box (Pokémon Ce](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-elite-trainer-box-pokemon-center) | Rémi Card Trader | $169.95 | $-135.46 | $-120.09 | -69% |
 | skip | [One Piece: One Piece Card Game - Royal Blood Booster Box](https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order) | 401 Games | $349.95 | $-138.69 | $-92.19 | -34% |
@@ -204,8 +202,8 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 
 - Card Brawlers (Montreal, 514-495-7758): 9 matching items in stock
 - Face to Face Games (Montreal store + online): 24 matching items in stock
-- CardChasers (Laval, 1712 boul. des Laurentides): 28 matching items in stock
-- Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 59 matching items in stock
+- CardChasers (Laval, 1712 boul. des Laurentides): 27 matching items in stock
+- Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 58 matching items in stock
 - 401 Games (online, ships to Montreal): 40 matching items in stock
 - Poké Jeux (online, Québec): 22 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
