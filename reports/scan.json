@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-27 17:57 UTC",
+ "scanned_at": "2026-12-27 19:14 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -21,7 +21,7 @@
    "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
    "checked": 128,
    "matched": 55,
-   "in_stock": 25,
+   "in_stock": 24,
    "errors": [],
    "ok": 14
   },
@@ -29,7 +29,7 @@
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "checked": 613,
    "matched": 92,
-   "in_stock": 59,
+   "in_stock": 58,
    "errors": [],
    "ok": 15
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "One Piece @ 401 Games (online, ships to Montreal)",
-   "checked": 119,
+   "checked": 118,
    "matched": 48,
    "in_stock": 35,
    "errors": [],
@@ -83,11 +83,11 @@
   },
   {
    "name": "One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 69,
-   "matched": 68,
-   "in_stock": 31,
+   "checked": 71,
+   "matched": 70,
+   "in_stock": 32,
    "errors": [],
-   "ok": 34
+   "ok": 35
   },
   {
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
@@ -341,6 +341,33 @@
    "low_listed_cad": 24.38
   },
   {
+   "category": "One Piece",
+   "title": "One Piece Card Game - Awakening of the New Era - Double Pack Set - Vol.2",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/one-piece-card-game-booster-pack-double-pack-set-vol-2",
+   "price": 199.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "risky",
+   "buy_score": 54,
+   "buy_reasons": [
+    "⚠ Profit: +$3.78 (+2% return) after tax, fees and shipping",
+    "✓ Market price steady (−2% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 37 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "thin",
+   "profit_ebay": 3.78,
+   "profit_local": 45.7,
+   "roi": 0.016,
+   "market_usd": 213.55,
+   "published": "2023-12-08",
+   "plain": "🤔 Thin margin: +$3.78 (+2%) on eBay · sells for ~$306.21 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokemon - Mega Evolution - Perfect Order - Checklane Blister",
    "store": "401 Games (online, ships to Montreal)",
@@ -441,32 +468,6 @@
    "market_usd": 258.85,
    "published": "2025-08-22",
    "plain": "🤔 Thin margin: −$14.49 (−5%) on eBay · sells for ~$371.17 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Caisse de 12 boîtes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=50599132823789",
-   "price": 2899.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 38,
-   "buy_reasons": [
-    "⚠ Profit: −$161.96 (−5% return) after tax, fees and shipping",
-    "✓ Market price steady (−1% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "thin",
-   "profit_ebay": -161.96,
-   "profit_local": 328.79,
-   "roi": -0.049,
-   "market_usd": 2838.42,
-   "published": "2026-01-16",
-   "plain": "🤔 Thin margin: −$161.96 (−5%) on eBay · sells for ~$4,070.01 CAD"
   },
   {
    "category": "Pokémon",
@@ -844,6 +845,28 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
+   "price": 29.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokemon - Mega Greninja ex Premium Collection",
+   "store": "401 Games (online, ships to Montreal)",
+   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
+   "price": 64.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokemon - Sword & Shield - Ultra Premium Collection - Charizard",
    "store": "401 Games (online, ships to Montreal)",
    "url": "https://store.401games.ca/products/pokemon-sword-shield-ultra-premium-collection-charizard",
@@ -888,23 +911,23 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - Mega Greninja ex Premium Collection",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-greninja-ex-premium-collection",
-   "price": 64.95,
+   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
+   "price": 7.99,
    "limit": null,
-   "preorder": false,
+   "preorder": true,
    "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
-   "title": "Pokemon - League Battle Deck - Mega Greninja ex",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-league-battle-deck-mega-greninja-ex",
-   "price": 29.95,
+   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
+   "price": 39.99,
    "limit": null,
-   "preorder": false,
+   "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
@@ -962,28 +985,6 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON ME07 FLOWING FISTS CHECKLANE BLISTER",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-checklane-blister",
-   "price": 7.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -1208,23 +1209,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box (Paquet de 10 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box?variant=48780560728301",
-   "price": 24.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - EB03 - Heroines Edition Extra Booster Box (Boîte de 24 paquets)",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-eb03-extra-booster-box?variant=48219126956269",
@@ -1250,6 +1234,23 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: this product isn't on TCGplayer yet. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box (Paquet de 10 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box?variant=48780560728301",
+   "price": 24.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -3452,26 +3453,6 @@
    "low_listed_cad": 7.17
   },
   {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution - Flowing Fists - Booster Bundle",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-flowing-fists-booster-bundle",
-   "price": 37.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 51.78,
-   "cost": 43.63,
-   "profit_ebay": -8.61,
-   "profit_local": 2.97,
-   "roi": -0.197,
-   "match": "Flowing Fists Booster Bundle",
-   "confidence": "exact",
-   "low_listed_cad": 47.25
-  },
-  {
    "category": "One Piece",
    "title": "One Piece CG - SD01 - Set Sail Starter Deck Set",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -3721,6 +3702,34 @@
    "market_usd": 33.6,
    "published": "2026-01-16",
    "plain": "❌ Not worth flipping: −$13.72 (−30%) on eBay · sells for ~$48.18 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP10 - Royal Blood Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-op-10-royal-blood-booster-box?variant=47888523755757",
+   "price": 16.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 23,
+   "buy_reasons": [
+    "✗ Profit: −$13.83 (−71% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−1% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 24% under the average sale: sellers are undercutting",
+    "✓ Set is 21 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -13.83,
+   "profit_local": -6.74,
+   "roi": -0.71,
+   "market_usd": 9.88,
+   "published": "2025-03-21",
+   "plain": "❌ Not worth flipping: −$13.83 (−71%) on eBay · sells for ~$14.17 CAD"
   },
   {
    "category": "Pokémon",
@@ -5216,26 +5225,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon TCG: 30th Celebration Booster Bundle",
-   "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-booster-bundle",
-   "price": 99.99,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 91.71,
-   "cost": 114.96,
-   "profit_ebay": -48.76,
-   "profit_local": -32.42,
-   "roi": -0.424,
-   "match": "30th Celebration Booster Bundle",
-   "confidence": "exact",
-   "low_listed_cad": 59.98
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon TCG: Ascended Heroes Mega EX Tins",
    "store": "CardChasers (Laval, 1712 boul. des Laurentides)",
    "url": "https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-ex-tins",
@@ -5480,33 +5469,6 @@
    "match": "Delta Reign Elite Trainer Box",
    "confidence": "exact",
    "low_listed_cad": 89.98
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Emperors in the New World - Double Pack Set - Vol.6",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-emperors-in-the-new-world-double-pack-set-vol-6",
-   "price": 129.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 3,
-   "buy_reasons": [
-    "✗ Profit: −$62.91 (−42% return) after tax, fees and shipping",
-    "✗ Market price falling: −10% in 7 days",
-    "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
-    "✓ Set is 24 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -62.91,
-   "profit_local": -43.47,
-   "roi": -0.421,
-   "market_usd": 82.09,
-   "published": "2024-12-13",
-   "plain": "❌ Not worth flipping: −$62.91 (−42%) on eBay · sells for ~$117.71 CAD"
   },
   {
    "category": "Pokémon",
@@ -5983,7 +5945,7 @@
    "buy_score": 33,
    "buy_reasons": [
     "✗ Profit: −$138.82 (−35% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Cheapest of your shops (next: Rémi Card Trader $369.95)",
     "✓ Market price steady (−0% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 21 months old: supply is drying up",
@@ -6103,6 +6065,34 @@
    "match": "30th Celebration Ultra-Premium Collection [Day]",
    "confidence": "exact",
    "low_listed_cad": 400.06
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP10 - Royal Blood Booster Box (Boîte de 24 paquets)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-op-10-royal-blood-booster-box?variant=47888523722989",
+   "price": 369.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 15,
+   "buy_reasons": [
+    "✗ Profit: −$161.82 (−38% return) after tax, fees and shipping",
+    "✗ Cheaper right now at 401 Games ($349.95)",
+    "✓ Market price steady (−0% in 7 days)",
+    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
+    "✓ Set is 21 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -161.82,
+   "profit_local": -115.34,
+   "roi": -0.38,
+   "market_usd": 240.22,
+   "published": "2025-03-21",
+   "plain": "❌ Not worth flipping: −$161.82 (−38%) on eBay · sells for ~$344.45 CAD"
   },
   {
    "category": "Pokémon",
