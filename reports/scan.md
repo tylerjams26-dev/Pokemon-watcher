@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-26 23:57 UTC)
+# Opportunity scan (2026-12-27 01:33 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -87,7 +87,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon - 30th Celebration - Poster Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-poster-collection) | Rémi Card Trader | $42.95 | $-23.07 | $-12.82 | -47% |
 | skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Emboar ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-emboar-ex) | 401 Games | $54.95 | $-24.06 | $-11.86 | -38% |
 | skip | [Pokémon: POKEMON ME03 PERFECT ORDER 3PK BLISTER](https://www.pokejeux.ca/products/pre-order-pokemon-me03-perfect-order-3pk-blister) | Poké Jeux | $34.99 | $-24.19 | $-15.52 | -60% |
-| skip | [Pokémon: Pokemon - Mega Evolution Tin - Ascended Heroes - Mega Meganium ex](https://store.401games.ca/products/pokemon-mega-evolution-tin-ascended-heroes-mega-meganium-ex) | 401 Games | $54.95 | $-24.48 | $-12.35 | -39% |
 | skip | [Pokémon: Pokémon TCG: League Battle Deck - 30th Celebration - Umbreon ex](https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-umbreon-ex) | Face to Face Games | $39.99 | $-25.97 | $-16.68 | -56% |
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Battle Decks Umbreon EX](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-battle-decks-umbreon-ex) | CardChasers | $39.99 | $-25.97 | $-16.68 | -56% |
 | skip | [One Piece: One Piece Card Game - The Azure Sea's - Double Pack Set - Vol. 9](https://store.401games.ca/products/one-piece-card-game-double-pack-set-vol-9) | 401 Games | $49.95 | $-26.50 | $-15.55 | -46% |
@@ -143,7 +142,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - Booster Box (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-booster-box) | 401 Games | $209.95 | $-63.12 | $-29.67 | -26% |
 | skip | [Pokémon: Pokémon Scarlet & Violet 151 Poster Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-151-poster-collection) | Rémi Card Trader | $124.95 | $-64.24 | $-45.88 | -45% |
 | skip | [Pokémon: Pokémon TCG: Ascended Heroes Mega Meganium ex Box](https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-meganium-ex-box) | CardChasers | $94.99 | $-64.86 | $-51.86 | -59% |
-| skip | [Pokémon: Pokémon TCG: Mega Evolution - 30th Celebration - Ditto Premium Collect](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-30th-celebration-ditto-premium-collection) | Face to Face Games | $129.99 | $-65.59 | $-46.55 | -44% |
 | skip | [Pokémon: Pokémon TCG: Ascended Heroes Mega Emboar ex Box](https://www.cardchasersmtl.com/products/pokemon-tcg-ascended-heroes-mega-emboar-ex-box) | CardChasers | $94.99 | $-66.18 | $-53.39 | -61% |
 | skip | [Pokémon: Pokémon - Mega Evolution Delta Reign - Booster Box](https://remicardtrader.ca/products/pokemon-mega-evolution-delta-reign-booster-box) | Rémi Card Trader | $229.95 | $-67.40 | $-31.09 | -26% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Booster Box](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-booster-box) | 401 Games | $229.95 | $-67.40 | $-31.09 | -26% |
@@ -200,10 +198,10 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 ## Shops
 
 - Card Brawlers (Montreal, 514-495-7758): 9 matching items in stock
-- Face to Face Games (Montreal store + online): 24 matching items in stock
+- Face to Face Games (Montreal store + online): 23 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 27 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 58 matching items in stock
-- 401 Games (online, ships to Montreal): 40 matching items in stock
+- 401 Games (online, ships to Montreal): 39 matching items in stock
 - Poké Jeux (online, Québec): 21 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 3 matching items in stock
