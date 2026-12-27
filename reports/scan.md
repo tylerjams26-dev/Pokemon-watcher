@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-27 03:16 UTC)
+# Opportunity scan (2026-12-27 04:19 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -8,6 +8,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | worth | [One Piece: One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy) | 401 Games | $119.95 | $36.29 | $69.12 | 26% |
 | worth | [One Piece: One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box](https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box) | Rémi Card Trader | $29.95 | $13.62 | $27.19 | 40% |
 | thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse d](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653) | Rémi Card Trader | $2,699.95 | $131.49 | $631.94 | 4% |
+| thin | [One Piece: One Piece CG - OP05 - Awakening of the New Era Booster Box (Boîte de 2](https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=47695787589869) | Rémi Card Trader | $899.95 | $66.86 | $241.34 | 6% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - 3 Pack Blister (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister) | 401 Games | $19.95 | $8.01 | $18.97 | 35% |
 | thin | [One Piece: One Piece CG - DP04 - 500 Years In The Future Double Pack Vol 4 Box](https://remicardtrader.ca/products/one-piece-cg-double-pack-vol-4) | Rémi Card Trader | $49.95 | $6.74 | $22.76 | 12% |
 | thin | [One Piece: One Piece CG - DP08 - Legacy Of The Master Double Pack Vol 8 Box](https://remicardtrader.ca/products/one-piece-cg-legacy-of-the-master-double-pack-vol-8-box) | Rémi Card Trader | $29.95 | $6.66 | $19.16 | 19% |
@@ -61,6 +62,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon TCG - Delta Reign 3 Pack Blister](https://cardbrawlers.com/products/delta-reign-3-pack-blister-seel) | Card Brawlers | $24.99 | $-13.91 | $-5.43 | -48% |
 | skip | [Pokémon: Pokémon TCG - Mega Evolution - Ascended heroes - Booster Pack](https://www.pokejeux.ca/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-pack) | Poké Jeux | $17.95 | $-14.06 | $-6.83 | -68% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Battle Deck - Umbreon ex](https://store.401games.ca/products/pokemon-30th-celebration-battle-deck-umbreon-ex) | 401 Games | $29.95 | $-14.42 | $-5.14 | -42% |
+| skip | [One Piece: One Piece CG - OP05 - Awakening of the New Era Booster Box (Paquet de ](https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=47695787622637) | Rémi Card Trader | $39.95 | $-14.61 | $-3.60 | -32% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Pokemon EX Box](https://remicardtrader.ca/products/pokemon-30th-celebration-pokemon-ex-box) | Rémi Card Trader | $54.95 | $-15.17 | $-1.61 | -24% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Mini Tin](https://remicardtrader.ca/products/pokemon-30th-celebration-mini-tin) | Rémi Card Trader | $29.95 | $-15.59 | $-6.48 | -45% |
 | skip | [Pokémon: Pokémon - Mega Evolution Ascended Heroes - Booster Pack](https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-booster-pack) | Rémi Card Trader | $19.95 | $-16.36 | $-9.13 | -71% |
@@ -122,7 +124,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - 30th Celebration - Ditto Premium Collection](https://store.401games.ca/products/pokemon-30th-celebration-ditto-premium-collection) | 401 Games | $109.95 | $-42.54 | $-23.51 | -34% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Tech Sticker Collection: Lucario (MAX](https://cardbrawlers.com/products/30th-celebration-tech-sticker-collection-lucario) | Card Brawlers | $59.99 | $-43.77 | $-33.69 | -64% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Tech Sticker Collection: Alolan Exegg](https://cardbrawlers.com/products/30th-celebration-tech-sticker-collection-alolan-exeggutor) | Card Brawlers | $59.99 | $-44.73 | $-34.80 | -65% |
-| skip | [Pokémon: Pokémon TCG: Prismatic Evolutions Elite Trainer Box](https://www.cardchasersmtl.com/products/pokemon-tcg-prismatic-evolutions-elite-trainer-box) | CardChasers | $179.99 | $-45.47 | $-14.58 | -22% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Booster Bundle](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-booster-bundle) | Rémi Card Trader | $69.95 | $-45.68 | $-34.15 | -57% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Booster Bundle](https://remicardtrader.ca/products/pokemon-30th-celebration-booster-bundle) | Rémi Card Trader | $99.95 | $-48.71 | $-32.38 | -42% |
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Booster Bundle](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-booster-bundle) | CardChasers | $99.99 | $-48.76 | $-32.42 | -42% |
@@ -147,7 +148,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Booster Box](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-booster-box) | 401 Games | $229.95 | $-67.40 | $-31.09 | -26% |
 | skip | [Pokémon: Pokemon - Scarlet and Violet - Prismatic Evolutions - Elite Trainer Bo](https://store.401games.ca/products/pokemon-scarlet-and-violet-prismatic-evolution-elite-trainer-box) | 401 Games | $199.95 | $-68.42 | $-37.53 | -30% |
 | skip | [Pokémon: Pokémon Scarlet & Violet Prismatic Evolutions Super Premium Collection](https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-super-premium-collection) | Rémi Card Trader | $279.95 | $-70.33 | $-25.69 | -22% |
-| skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Elite Trainer Box](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box) | Face to Face Games | $129.99 | $-74.14 | $-56.41 | -50% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Booster Box](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box) | Face to Face Games | $239.99 | $-78.94 | $-42.63 | -29% |
 | skip | [Pokémon: Pokémon - Scarlet & Violet Prismatic Evolutions - Accessory Pouch Spec](https://remicardtrader.ca/products/pokemon-prismatic-evolutions-accessory-pouch-special-collection) | Rémi Card Trader | $139.95 | $-79.40 | $-60.73 | -49% |
 | skip | [One Piece: One Piece Card Game - Extra Booster 05 - Heroines Edition Vol.2 Booste](https://store.401games.ca/products/one-piece-card-game-extra-booster-05-heroines-edition-vol-2-booster-box) | 401 Games | $249.95 | $-87.10 | $-50.29 | -30% |
@@ -193,13 +193,13 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Retiring LEGO: LEGO® - Star Wars TM - Rebel U-Wing Starfighter™ - Building Kit - 7539](https://cardbrawlers.com/products/lego-star-wars-tm-rebel-u-wing-starfighter-building-kit-75399) | Card Brawlers | $89.99 | $0.00 |  | 0% |
 | skip | [Retiring LEGO: LEGO - Star Wars - Gingerbread AT-AT - Building Kit - 40806](https://cardbrawlers.com/products/lego-star-wars-gingerbread-at-at-building-kit-40806) | Card Brawlers | $79.99 | $0.00 |  | 0% |
 
-157 more items in stock have no price data.
+156 more items in stock have no price data.
 
 ## Shops
 
 - Card Brawlers (Montreal, 514-495-7758): 9 matching items in stock
-- Face to Face Games (Montreal store + online): 23 matching items in stock
-- CardChasers (Laval, 1712 boul. des Laurentides): 27 matching items in stock
+- Face to Face Games (Montreal store + online): 22 matching items in stock
+- CardChasers (Laval, 1712 boul. des Laurentides): 26 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 58 matching items in stock
 - 401 Games (online, ships to Montreal): 39 matching items in stock
 - Poké Jeux (online, Québec): 21 matching items in stock
@@ -207,7 +207,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - One Piece @ Face to Face Games (Montreal store + online): 3 matching items in stock
 - One Piece @ CardChasers (Laval, 1712 boul. des Laurentides): 10 matching items in stock
 - One Piece @ 401 Games (online, ships to Montreal): 34 matching items in stock
-- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 31 matching items in stock
+- One Piece @ Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 32 matching items in stock
 - Pop Mart @ Tiny Boxes (online, Canada): 87 matching items in stock
 - Retiring LEGO @ Card Brawlers (Montreal, 514-495-7758): 3 matching items in stock
 - Retiring LEGO @ Mastermind Toys (online + stores): 0 matching items in stock
