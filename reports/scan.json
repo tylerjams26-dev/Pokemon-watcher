@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-28 15:15 UTC",
+ "scanned_at": "2026-12-28 16:18 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 369,
+   "checked": 368,
    "matched": 73,
    "in_stock": 7,
    "errors": [],
@@ -37,7 +37,7 @@
    "name": "401 Games (online, ships to Montreal)",
    "checked": 116,
    "matched": 61,
-   "in_stock": 39,
+   "in_stock": 38,
    "errors": [],
    "ok": 13
   },
@@ -587,127 +587,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - 30th Celebration - Booster Box 30thC (Chinese)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-booster-box-30thc-chinese",
-   "price": 5.95,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Scarlet & Violet 151 - Booster Bundle",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-151-booster-bundle",
-   "price": 249.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Booster Bundle",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-booster-bundle",
-   "price": 109.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Mini Tin",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mini-tin",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Ascended Heroes - Mega Ex Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mega-ex-box-caisse-scellee-de-6",
-   "price": 69.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Scarlet & Violet 151 - Mini Tin",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-151-mini-tins",
-   "price": 79.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Scarlet & Violet Greninja Ex Ultra Premium Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-greninja-ex-ultra-premium-collection",
-   "price": 699.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Mega Evolution Perfect Order - Build & Battle Box",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-build-battle-box",
-   "price": 34.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon Terapagos ex Ultra-Premium Collection",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-terapagos-ex-ultra-premium-collection",
-   "price": 349.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Booster Bundle",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-booster-bundle",
-   "price": 99.95,
-   "limit": null,
-   "preorder": false,
-   "status": "nomatch",
-   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokémon - Collect 151: Gathering - Slim Booster Box (Chinese)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-collect-151-gathering-slim-booster-box-chinese",
-   "price": 10.95,
-   "limit": null,
-   "preorder": false,
-   "status": "skip",
-   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "Pokémon - Collect 151: Gathering - Jumbo Booster Box (Chinese)",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-collect-151-gathering-jumbo-booster-box-chinese",
@@ -719,10 +598,10 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon - Collect 151: Surprise - Jumbo Booster Box (Chinese)",
+   "title": "Pokémon - 30th Celebration - Booster Box 30thC (Chinese)",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-collect-151-surprise-jumbo-booster-box-chinese",
-   "price": 58.95,
+   "url": "https://remicardtrader.ca/products/pokemon-30th-celebration-booster-box-30thc-chinese",
+   "price": 5.95,
    "limit": null,
    "preorder": false,
    "status": "skip",
@@ -741,14 +620,69 @@
   },
   {
    "category": "Pokémon",
-   "title": "Pokémon Charizard Ex Super-Premium Collection",
+   "title": "Pokémon - Collect 151: Surprise - Jumbo Booster Box (Chinese)",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/pokemon-charizard-ex-super-premium-collection",
-   "price": 179.95,
+   "url": "https://remicardtrader.ca/products/pokemon-collect-151-surprise-jumbo-booster-box-chinese",
+   "price": 58.95,
+   "limit": null,
+   "preorder": false,
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Collect 151: Gathering - Slim Booster Box (Chinese)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-collect-151-gathering-slim-booster-box-chinese",
+   "price": 10.95,
+   "limit": null,
+   "preorder": false,
+   "status": "skip",
+   "note": "Not the English version, and TCGplayer only tracks English prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Mega Ex Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mega-ex-box-caisse-scellee-de-6",
+   "price": 69.95,
    "limit": null,
    "preorder": false,
    "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Booster Bundle",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-booster-bundle",
+   "price": 109.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Perfect Order - Build & Battle Box",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-build-battle-box",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Mega Evolution Ascended Heroes - Mini Tin",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-mini-tin",
+   "price": 34.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -763,6 +697,28 @@
   },
   {
    "category": "Pokémon",
+   "title": "Pokémon Scarlet & Violet Greninja Ex Ultra Premium Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-greninja-ex-ultra-premium-collection",
+   "price": 699.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Booster Bundle",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-booster-bundle",
+   "price": 99.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "Pokémon - Scarlet & Violet Prismatic Evolutions - Surprise Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-prismatic-evolutions-surprise-box",
@@ -771,6 +727,50 @@
    "preorder": false,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't tell what kind of product this is. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon Terapagos ex Ultra-Premium Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-terapagos-ex-ultra-premium-collection",
+   "price": 349.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon Charizard Ex Super-Premium Collection",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-charizard-ex-super-premium-collection",
+   "price": 179.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find it on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Scarlet & Violet 151 - Mini Tin",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-151-mini-tins",
+   "price": 79.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "Pokémon - Scarlet & Violet 151 - Booster Bundle",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/pokemon-scarlet-violet-151-booster-bundle",
+   "price": 249.95,
+   "limit": null,
+   "preorder": false,
+   "status": "nomatch",
+   "note": "No TCGplayer price: several versions on TCGplayer with very different prices. Use the eBay sold link to check."
   },
   {
    "category": "Pokémon",
@@ -884,17 +884,6 @@
   },
   {
    "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
    "title": "POKEMON TERAPAGOS EX ULTRA-PREMIUM COLLECTION",
    "store": "Poké Jeux (online, Québec)",
    "url": "https://www.pokejeux.ca/products/pre-order-pokemon-terapagos-ex-ultra-premium-collection",
@@ -947,6 +936,17 @@
    "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
+   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
+   "price": 39.99,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -5451,26 +5451,6 @@
    "match": "Perfect Order Booster Box",
    "confidence": "exact",
    "low_listed_cad": 239.76
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - Mega Evolution - Flowing Fists - Booster Box (Pre-Order)",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-booster-box",
-   "price": 209.95,
-   "limit": null,
-   "preorder": true,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 236.28,
-   "cost": 241.39,
-   "profit_ebay": -62.32,
-   "profit_local": -28.74,
-   "roi": -0.258,
-   "match": "Flowing Fists Booster Box",
-   "confidence": "exact",
-   "low_listed_cad": 230.64
   },
   {
    "category": "One Piece",
