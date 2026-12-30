@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-30 13:30 UTC)
+# Opportunity scan (2026-12-30 15:17 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -54,6 +54,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Scarlet & Violet: Prismatic Evolutions - Booster Pack](https://www.pokejeux.ca/products/scarlet-violet-prismatic-evolutions-booster-pack) | Poké Jeux | $17.95 | $-10.42 | $-2.63 | -50% |
 | skip | [Pokémon: Pokemon - Mega Evolution - Delta Reign - Booster Bundle](https://store.401games.ca/products/pokemon-mega-evolution-delta-reign-booster-bundle) | 401 Games | $42.95 | $-10.75 | $1.37 | -22% |
 | skip | [One Piece: One Piece CG - OP14 - The Azure Sea's Seven Booster Box (Paquet de 12 ](https://remicardtrader.ca/products/one-piece-cg-op14-the-azure-seas-seven-booster-box?variant=49251420963053) | Rémi Card Trader | $12.95 | $-11.73 | $-5.02 | -79% |
+| skip | [Pokémon: Pokemon - 30th Celebration - Battle Deck - Umbreon ex](https://store.401games.ca/products/pokemon-30th-celebration-battle-deck-umbreon-ex) | 401 Games | $29.95 | $-11.89 | $-2.22 | -34% |
 | skip | [Pokémon: Pokémon TCG: League Battle Deck - 30th Celebration - Umbreon ex](https://www.facetofacegames.com/products/pokemon-tcg-league-battle-deck-30th-celebration-umbreon-ex) | Face to Face Games | $29.99 | $-11.93 | $-2.26 | -35% |
 | skip | [One Piece: One Piece OP-17 The World's Strongest Warriors - Booster Pack](https://www.facetofacegames.com/products/one-piece-op-17-the-worlds-strongest-warriors-booster-pack) | Face to Face Games | $13.99 | $-13.03 | $-6.34 | -81% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Booster Bundle](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle) | Face to Face Games | $44.99 | $-13.10 | $-0.97 | -25% |
@@ -195,7 +196,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - Face to Face Games (Montreal store + online): 25 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 23 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 56 matching items in stock
-- 401 Games (online, ships to Montreal): 36 matching items in stock
+- 401 Games (online, ships to Montreal): 37 matching items in stock
 - Poké Jeux (online, Québec): 21 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 3 matching items in stock
