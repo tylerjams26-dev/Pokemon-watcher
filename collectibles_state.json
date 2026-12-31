@@ -1911,10 +1911,10 @@
  },
  "watches": {
   "lego_retiring": {
-   "last_run": 1798730638,
+   "last_run": 1798734669,
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 0,
+     "fails": 1,
      "high": {
       "10207366119743": 89.99,
       "10317966999871": 119.99,
@@ -1939,7 +1939,7 @@
      }
     },
     "https://www.mastermindtoys.com": {
-     "fails": 0,
+     "fails": 1,
      "high": {
       "7211208671365": 299.99
      },
@@ -1954,7 +1954,7 @@
    "snapshot_day": "2026-12-31",
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 1,
+     "fails": 2,
      "initialized": true,
      "seen": {
       "10510016839999": 0,
@@ -1963,7 +1963,7 @@
      }
     },
     "https://remicardtrader.ca": {
-     "fails": 1,
+     "fails": 2,
      "hist": {
       "15547414446317": {},
       "15607757209837": {
@@ -2161,7 +2161,7 @@
      }
     },
     "https://store.401games.ca": {
-     "fails": 1,
+     "fails": 2,
      "hist": {
       "15503685288123": {
        "in": 1797950044
@@ -2315,7 +2315,7 @@
      }
     },
     "https://www.cardchasersmtl.com": {
-     "fails": 1,
+     "fails": 2,
      "hist": {
       "10394509476026": {},
       "10535566508218": {}
@@ -2337,7 +2337,7 @@
      }
     },
     "https://www.facetofacegames.com": {
-     "fails": 1,
+     "fails": 2,
      "hist": {
       "14878652498292": {},
       "15120809787764": {
@@ -2503,7 +2503,7 @@
   "pop_mart": {
    "stores": {
     "https://tinyboxes.ca": {
-     "fails": 1,
+     "fails": 2,
      "hist": {
       "10284097077460": {
        "in": 1798672638,
