@@ -1954,7 +1954,7 @@
    "snapshot_day": "2026-12-31",
    "stores": {
     "https://cardbrawlers.com": {
-     "fails": 3,
+     "fails": 4,
      "initialized": true,
      "seen": {
       "10510016839999": 0,
@@ -1963,7 +1963,7 @@
      }
     },
     "https://remicardtrader.ca": {
-     "fails": 3,
+     "fails": 4,
      "hist": {
       "15547414446317": {},
       "15607757209837": {
@@ -2161,7 +2161,7 @@
      }
     },
     "https://store.401games.ca": {
-     "fails": 3,
+     "fails": 4,
      "hist": {
       "15503685288123": {
        "in": 1797950044
@@ -2315,7 +2315,7 @@
      }
     },
     "https://www.cardchasersmtl.com": {
-     "fails": 3,
+     "fails": 4,
      "hist": {
       "10394509476026": {},
       "10535566508218": {}
@@ -2337,7 +2337,7 @@
      }
     },
     "https://www.facetofacegames.com": {
-     "fails": 3,
+     "fails": 4,
      "hist": {
       "14878652498292": {},
       "15120809787764": {
@@ -2503,7 +2503,7 @@
   "pop_mart": {
    "stores": {
     "https://tinyboxes.ca": {
-     "fails": 3,
+     "fails": 4,
      "hist": {
       "10284097077460": {
        "in": 1798672638,
