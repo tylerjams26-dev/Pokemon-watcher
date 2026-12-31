@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-31 13:30 UTC",
+ "scanned_at": "2026-12-31 15:15 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -12,14 +12,14 @@
   {
    "name": "Face to Face Games (Montreal store + online)",
    "checked": 419,
-   "matched": 101,
+   "matched": 102,
    "in_stock": 23,
    "errors": [],
    "ok": 15
   },
   {
    "name": "CardChasers (Laval, 1712 boul. des Laurentides)",
-   "checked": 128,
+   "checked": 127,
    "matched": 52,
    "in_stock": 28,
    "errors": [],
@@ -27,7 +27,7 @@
   },
   {
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 611,
+   "checked": 613,
    "matched": 92,
    "in_stock": 57,
    "errors": [],
@@ -37,14 +37,14 @@
    "name": "401 Games (online, ships to Montreal)",
    "checked": 115,
    "matched": 62,
-   "in_stock": 36,
+   "in_stock": 35,
    "errors": [],
    "ok": 13
   },
   {
    "name": "Poké Jeux (online, Québec)",
    "checked": 171,
-   "matched": 50,
+   "matched": 51,
    "in_stock": 20,
    "errors": [],
    "ok": 15
@@ -75,9 +75,9 @@
   },
   {
    "name": "One Piece @ 401 Games (online, ships to Montreal)",
-   "checked": 117,
-   "matched": 48,
-   "in_stock": 35,
+   "checked": 116,
+   "matched": 47,
+   "in_stock": 34,
    "errors": [],
    "ok": 14
   },
@@ -954,6 +954,17 @@
   },
   {
    "category": "Pokémon",
+   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
+   "store": "Poké Jeux (online, Québec)",
+   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
+   "price": 39.99,
+   "limit": null,
+   "preorder": true,
+   "status": "nomatch",
+   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
+  },
+  {
+   "category": "Pokémon",
    "title": "POKEMON TERAPAGOS EX ULTRA-PREMIUM COLLECTION",
    "store": "Poké Jeux (online, Québec)",
    "url": "https://www.pokejeux.ca/products/pre-order-pokemon-terapagos-ex-ultra-premium-collection",
@@ -995,17 +1006,6 @@
    "preorder": true,
    "status": "nomatch",
    "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check."
-  },
-  {
-   "category": "Pokémon",
-   "title": "(Pre-Order) POKEMON DAY 2027 COLLECTION",
-   "store": "Poké Jeux (online, Québec)",
-   "url": "https://www.pokejeux.ca/products/pre-order-pokemon-day-2027-collection",
-   "price": 39.99,
-   "limit": null,
-   "preorder": true,
-   "status": "nomatch",
-   "note": "No TCGplayer price: couldn't find this exact product on TCGplayer. Use the eBay sold link to check."
   },
   {
    "category": "One Piece",
@@ -1247,23 +1247,6 @@
   },
   {
    "category": "One Piece",
-   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box (Paquet de 10 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box?variant=48780560728301",
-   "price": 24.95,
-   "limit": null,
-   "preorder": false,
-   "status": "noprice",
-   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
-   "buy_grade": "unknown",
-   "buy_score": 50,
-   "buy_reasons": [
-    "⚪ No resale price data for this item",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ]
-  },
-  {
-   "category": "One Piece",
    "title": "One Piece CG - DP10 - Adventure On Kami's Island Double Pack Box",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
    "url": "https://remicardtrader.ca/products/one-piece-cg-dp10-adventure-on-kamis-island-double-pack-box",
@@ -1289,6 +1272,23 @@
    "preorder": false,
    "status": "noprice",
    "note": "No TCGplayer price: couldn't tell which set this is. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
+   "buy_grade": "unknown",
+   "buy_score": 50,
+   "buy_reasons": [
+    "⚪ No resale price data for this item",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ]
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - PRB02 - The Best Volume 2 Premium Booster Box (Paquet de 10 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-prb-02-premium-booster-box?variant=48780560728301",
+   "price": 24.95,
+   "limit": null,
+   "preorder": false,
+   "status": "noprice",
+   "note": "No TCGplayer price: couldn't tell which version this is on TCGplayer. Use the eBay sold link to check, or add free eBay keys to get eBay prices in these emails.",
    "buy_grade": "unknown",
    "buy_score": 50,
    "buy_reasons": [
@@ -3391,6 +3391,34 @@
    "plain": "❌ Not worth flipping: −$7.42 (−59%) on eBay · sells for ~$13.53 CAD"
   },
   {
+   "category": "One Piece",
+   "title": "One Piece CG - OP06 - Wings of the Captain Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959831277",
+   "price": 15.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 23,
+   "buy_reasons": [
+    "✗ Profit: −$7.58 (−41% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (+3% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
+    "✓ Set is 34 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -7.58,
+   "profit_local": 0.29,
+   "roi": -0.413,
+   "market_usd": 14.35,
+   "published": "2024-03-15",
+   "plain": "❌ Not worth flipping: −$7.58 (−41%) on eBay · sells for ~$20.70 CAD"
+  },
+  {
    "category": "Pokémon",
    "title": "Pokémon - Mega Evolution Perfect Order - Sleeved Pack",
    "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
@@ -3613,34 +3641,6 @@
    "plain": "❌ Not worth flipping: −$9.65 (−42%) on eBay · sells for ~$23.93 CAD"
   },
   {
-   "category": "One Piece",
-   "title": "One Piece CG - OP06 - Wings of the Captain Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959831277",
-   "price": 17.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$9.88 (−48% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+3% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
-    "✓ Set is 34 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -9.88,
-   "profit_local": -2.01,
-   "roi": -0.479,
-   "market_usd": 14.35,
-   "published": "2024-03-15",
-   "plain": "❌ Not worth flipping: −$9.88 (−48%) on eBay · sells for ~$20.70 CAD"
-  },
-  {
    "category": "Pokémon",
    "title": "Pokémon TCG: Mega Evolution - Delta Reign - Booster Bundle",
    "store": "Face to Face Games (Montreal store + online)",
@@ -3820,34 +3820,6 @@
    "match": "Delta Reign 3 Pack Blister [Seel]",
    "confidence": "close",
    "low_listed_cad": 20.08
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece CG - OP05 - Awakening of the New Era Booster Box (Paquet de 12 cartes)",
-   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "url": "https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=47695787622637",
-   "price": 39.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 23,
-   "buy_reasons": [
-    "✗ Profit: −$14.39 (−31% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−0% in 7 days)",
-    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
-    "✓ Set is 37 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -14.39,
-   "profit_local": -3.35,
-   "roi": -0.313,
-   "market_usd": 32.8,
-   "published": "2023-12-08",
-   "plain": "❌ Not worth flipping: −$14.39 (−31%) on eBay · sells for ~$47.32 CAD"
   },
   {
    "category": "Pokémon",
@@ -4243,6 +4215,34 @@
    "market_usd": 7.44,
    "published": "2026-08-28",
    "plain": "❌ Not worth flipping: −$19.96 (−87%) on eBay · sells for ~$10.73 CAD"
+  },
+  {
+   "category": "One Piece",
+   "title": "One Piece CG - OP05 - Awakening of the New Era Booster Box (Paquet de 12 cartes)",
+   "store": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
+   "url": "https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=47695787622637",
+   "price": 44.95,
+   "limit": null,
+   "preorder": false,
+   "status": "ok",
+   "note": null,
+   "buy_grade": "pass",
+   "buy_score": 23,
+   "buy_reasons": [
+    "✗ Profit: −$20.14 (−39% return) after tax, fees and shipping",
+    "✓ Cheapest of your shops (sold out everywhere else)",
+    "✓ Market price steady (−0% in 7 days)",
+    "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
+    "✓ Set is 37 months old: supply is drying up",
+    "• Card boxes: steady once a set settles, soft in the first month"
+   ],
+   "verdict": "skip",
+   "profit_ebay": -20.14,
+   "profit_local": -9.1,
+   "roi": -0.39,
+   "market_usd": 32.8,
+   "published": "2023-12-08",
+   "plain": "❌ Not worth flipping: −$20.14 (−39%) on eBay · sells for ~$47.32 CAD"
   },
   {
    "category": "Pokémon",
@@ -4745,26 +4745,6 @@
    "match": "30th Celebration Sylveon ex Box",
    "confidence": "exact",
    "low_listed_cad": 57.69
-  },
-  {
-   "category": "Pokémon",
-   "title": "Pokemon - 30th Celebration - Booster Bundle",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/pokemon-30th-celebration-booster-bundle",
-   "price": 89.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "verdict": "skip",
-   "market_cad": 99.51,
-   "cost": 103.42,
-   "profit_ebay": -31.13,
-   "profit_local": -13.86,
-   "roi": -0.301,
-   "match": "30th Celebration Booster Bundle",
-   "confidence": "exact",
-   "low_listed_cad": 70.23
   },
   {
    "category": "Pokémon",
@@ -6129,34 +6109,6 @@
    "market_usd": 497.57,
    "published": "2025-06-06",
    "plain": "❌ Not worth flipping: −$180.76 (−25%) on eBay · sells for ~$717.79 CAD"
-  },
-  {
-   "category": "One Piece",
-   "title": "One Piece Card Game - Wings of the Captain Booster Box",
-   "store": "401 Games (online, ships to Montreal)",
-   "url": "https://store.401games.ca/products/one-piece-card-game-flanked-by-legends-booster-box",
-   "price": 529.95,
-   "limit": null,
-   "preorder": false,
-   "status": "ok",
-   "note": null,
-   "buy_grade": "pass",
-   "buy_score": 33,
-   "buy_reasons": [
-    "✗ Profit: −$200.97 (−33% return) after tax, fees and shipping",
-    "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−0% in 7 days)",
-    "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 34 months old: supply is drying up",
-    "• Card boxes: steady once a set settles, soft in the first month"
-   ],
-   "verdict": "skip",
-   "profit_ebay": -200.97,
-   "profit_local": -132.38,
-   "roi": -0.33,
-   "market_usd": 367.34,
-   "published": "2024-03-15",
-   "plain": "❌ Not worth flipping: −$200.97 (−33%) on eBay · sells for ~$529.92 CAD"
   },
   {
    "category": "One Piece",
