@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-31 19:14 UTC",
+ "scanned_at": "2026-12-31 20:04 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -9,7 +9,7 @@
    "errors": [
     "collection 'pokemon': HTTP Error 403: Forbidden",
     "collection 'pokemon-preorders': HTTP Error 403: Forbidden",
-    "search 'Pokemon Day 2027': HTTP Error 403: Forbidden"
+    "search 'Mega Greninja': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -21,7 +21,7 @@
    "errors": [
     "collection 'pokemon-new-releases-and-preorders': HTTP Error 403: Forbidden",
     "collection 'pkm-premium-new-arrivals': HTTP Error 403: Forbidden",
-    "search 'Pokemon Day 2027': HTTP Error 403: Forbidden"
+    "search 'Mega Greninja': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -33,7 +33,7 @@
    "errors": [
     "collection 'pokemon': HTTP Error 403: Forbidden",
     "collection 'new-releases': HTTP Error 403: Forbidden",
-    "search 'Pokemon Day 2027': HTTP Error 403: Forbidden"
+    "search 'Mega Greninja': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -44,8 +44,8 @@
    "in_stock": 0,
    "errors": [
     "collection 'cartes-pokemon': HTTP Error 403: Forbidden",
-    "search 'Pokemon Day 2027': HTTP Error 403: Forbidden",
-    "search 'Wonderful Waters': HTTP Error 403: Forbidden"
+    "search 'Mega Greninja': HTTP Error 403: Forbidden",
+    "search 'Delta Reign': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -56,8 +56,8 @@
    "in_stock": 0,
    "errors": [
     "collection 'all-pokemon-pre-orders': HTTP Error 403: Forbidden",
-    "search 'Pokemon Day 2027': HTTP Error 403: Forbidden",
-    "search 'Wonderful Waters': HTTP Error 403: Forbidden"
+    "search 'Mega Greninja': HTTP Error 403: Forbidden",
+    "search 'Delta Reign': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -111,9 +111,9 @@
    "matched": 0,
    "in_stock": 0,
    "errors": [
-    "search 'One Piece east blue': HTTP Error 403: Forbidden",
-    "search 'One Piece ST-37': HTTP Error 403: Forbidden",
-    "search 'One Piece the desert princess and the pirates': HTTP Error 403: Forbidden"
+    "search 'One Piece come in world': HTTP Error 403: Forbidden",
+    "search 'One Piece EB06': HTTP Error 403: Forbidden",
+    "search 'One Piece east blue': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -123,9 +123,9 @@
    "matched": 0,
    "in_stock": 0,
    "errors": [
-    "search 'One Piece east blue': HTTP Error 403: Forbidden",
-    "search 'One Piece ST-37': HTTP Error 403: Forbidden",
-    "search 'One Piece the desert princess and the pirates': HTTP Error 403: Forbidden"
+    "search 'One Piece come in world': HTTP Error 403: Forbidden",
+    "search 'One Piece EB06': HTTP Error 403: Forbidden",
+    "search 'One Piece east blue': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
