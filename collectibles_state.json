@@ -2503,7 +2503,7 @@
   "pop_mart": {
    "stores": {
     "https://tinyboxes.ca": {
-     "fails": 1,
+     "fails": 0,
      "hist": {
       "10284097077460": {
        "in": 1798672638,
