@@ -1,4 +1,4 @@
-# Opportunity scan (2026-12-31 03:21 UTC)
+# Opportunity scan (2026-12-31 04:25 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -153,7 +153,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Delta Reign - Booster Box](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box) | Face to Face Games | $239.99 | $-81.67 | $-45.77 | -30% |
 | skip | [One Piece: One Piece CG - EB05 - Heroines Edition Vol.2 Extra Booster Box (Boîte ](https://remicardtrader.ca/products/one-piece-cg-eb05-extra-booster-box?variant=49829473485037) | Rémi Card Trader | $259.95 | $-90.76 | $-52.75 | -30% |
 | skip | [Pokémon: Pokémon - Mega Evolution Ascended Heroes - Elite Trainer Box](https://remicardtrader.ca/products/pokemon-mega-evolution-ascended-heroes-elite-trainer-box) | Rémi Card Trader | $209.95 | $-92.45 | $-63.48 | -38% |
-| skip | [Pokémon: Pokémon - 30th Celebration - Ultra-Premium Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-ultra-premium-collection) | Rémi Card Trader | $399.95 | $-99.03 | $-37.70 | -22% |
 | skip | [Pokémon: Pokémon - Mega Evolution Perfect Order - Booster Box](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-booster-box) | Rémi Card Trader | $249.95 | $-100.43 | $-65.65 | -35% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution - Perfect Order - Booster Box](https://www.facetofacegames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box) | Face to Face Games | $249.99 | $-100.47 | $-65.70 | -35% |
 | skip | [Pokémon: (Pre-Order) POKEMON ME07 FLOWING FISTS BOOSTER BOX](https://www.pokejeux.ca/products/pre-order-pokemon-me07-flowing-fists-booster-box) | Poké Jeux | $249.99 | $-108.45 | $-74.89 | -38% |
@@ -166,6 +165,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece Card Game - Royal Blood Booster Box](https://store.401games.ca/products/one-piece-card-game-set-10-booster-box-pre-order) | 401 Games | $349.95 | $-138.88 | $-92.42 | -34% |
 | skip | [Pokémon: Pokémon TCG: Mega Evolution Delta Reign Booster Box](https://www.cardchasersmtl.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box) | CardChasers | $289.99 | $-139.16 | $-103.26 | -42% |
 | skip | [Pokémon: Pokemon - Prismatic Evolutions Super-Premium Collection](https://store.401games.ca/products/pokemon-prismatic-evolutions-super-premium-collection) | 401 Games | $369.95 | $-156.45 | $-109.15 | -37% |
+| skip | [Pokémon: Pokémon - 30th Celebration - Ultra-Premium Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-ultra-premium-collection) | Rémi Card Trader | $449.95 | $-156.52 | $-95.19 | -30% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Ultra Premium Collection - Day](https://store.401games.ca/products/pokemon-30th-celebration-ultra-premium-collection-day) | 401 Games | $449.95 | $-156.52 | $-95.19 | -30% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Ultra Premium Collection - Night](https://store.401games.ca/products/pokemon-30th-celebration-ultra-premium-collection-night) | 401 Games | $499.95 | $-160.95 | $-91.51 | -28% |
 | skip | [One Piece: One Piece Card Game - A Fist of Divine Speed Booster Box](https://store.401games.ca/products/one-piece-card-game-set-11-booster-box) | 401 Games | $639.95 | $-180.76 | $-89.77 | -25% |
