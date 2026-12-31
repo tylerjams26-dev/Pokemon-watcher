@@ -1,7 +1,7 @@
 {
  "stores": {
   "https://cardbrawlers.com": {
-   "fails": 5,
+   "fails": 6,
    "initialized": true,
    "seen": {
     "10046005150015": 0,
@@ -90,7 +90,7 @@
    }
   },
   "https://remicardtrader.ca": {
-   "fails": 5,
+   "fails": 6,
    "initialized": true,
    "seen": {
     "10228992475373": 1,
@@ -188,7 +188,7 @@
    }
   },
   "https://store.401games.ca": {
-   "fails": 5,
+   "fails": 6,
    "initialized": true,
    "seen": {
     "11858322831": 0,
@@ -285,7 +285,7 @@
    }
   },
   "https://www.cardchasersmtl.com": {
-   "fails": 5,
+   "fails": 6,
    "initialized": true,
    "seen": {
     "10381399883962": 1,
@@ -352,7 +352,7 @@
    }
   },
   "https://www.facetofacegames.com": {
-   "fails": 5,
+   "fails": 6,
    "initialized": true,
    "seen": {
     "14641283694964": 0,
@@ -489,7 +489,7 @@
    }
   },
   "https://www.pokejeux.ca": {
-   "fails": 5,
+   "fails": 6,
    "initialized": true,
    "seen": {
     "15397001363609": 1,
