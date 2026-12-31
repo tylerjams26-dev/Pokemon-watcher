@@ -1,5 +1,5 @@
 {
- "scanned_at": "2026-12-31 20:04 UTC",
+ "scanned_at": "2026-12-31 21:04 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -111,9 +111,9 @@
    "matched": 0,
    "in_stock": 0,
    "errors": [
-    "search 'One Piece come in world': HTTP Error 403: Forbidden",
-    "search 'One Piece EB06': HTTP Error 403: Forbidden",
-    "search 'One Piece east blue': HTTP Error 403: Forbidden"
+    "search 'One Piece Booster Box Case': HTTP Error 403: Forbidden",
+    "search 'One Piece Starter Deck': HTTP Error 403: Forbidden",
+    "search 'One Piece Double Pack': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -123,9 +123,9 @@
    "matched": 0,
    "in_stock": 0,
    "errors": [
-    "search 'One Piece come in world': HTTP Error 403: Forbidden",
-    "search 'One Piece EB06': HTTP Error 403: Forbidden",
-    "search 'One Piece east blue': HTTP Error 403: Forbidden"
+    "search 'One Piece Booster Box Case': HTTP Error 403: Forbidden",
+    "search 'One Piece Starter Deck': HTTP Error 403: Forbidden",
+    "search 'One Piece Double Pack': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
