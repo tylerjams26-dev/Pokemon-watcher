@@ -1,9 +1,9 @@
 {
- "scanned_at": "2026-12-31 23:59 UTC",
+ "scanned_at": "2027-01-01 01:43 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
-   "checked": 374,
+   "checked": 371,
    "matched": 81,
    "in_stock": 7,
    "errors": [],
@@ -27,7 +27,7 @@
   },
   {
    "name": "Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard)",
-   "checked": 613,
+   "checked": 614,
    "matched": 92,
    "in_stock": 57,
    "errors": [],
@@ -91,7 +91,7 @@
   },
   {
    "name": "Pop Mart @ Tiny Boxes (online, Canada)",
-   "checked": 449,
+   "checked": 450,
    "matched": 131,
    "in_stock": 87,
    "errors": [],
@@ -160,7 +160,7 @@
     "✓ Cheapest of your shops (sold out everywhere else)",
     "✓ Market price steady (+2% in 7 days)",
     "⚠ Lowest TCGplayer listing is 34% under the average sale: sellers are undercutting",
-    "✓ Set is 27 months old: supply is drying up",
+    "✓ Set is 28 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "worth",
@@ -185,7 +185,7 @@
    "buy_score": 52,
    "buy_reasons": [
     "⚠ Profit: +$1,337.43 (+10% return) after tax, fees and shipping",
-    "• Price trend: tracking started 3 days ago; the 7-day trend shows up after a week",
+    "• Price trend: tracking started 4 days ago; the 7-day trend shows up after a week",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 37 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -558,7 +558,7 @@
    "buy_reasons": [
     "⚠ Profit: −$17.53 (−6% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $249.95)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−4% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -585,7 +585,7 @@
    "buy_reasons": [
     "⚠ Profit: −$17.53 (−6% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $249.95)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−4% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3223,7 +3223,7 @@
    "buy_reasons": [
     "✗ Profit: −$3.96 (−13% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Face to Face Games $29.99)",
-    "✓ Market price steady (+5% in 7 days)",
+    "✓ Market price steady (+0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3494,11 +3494,11 @@
    "status": "ok",
    "note": null,
    "buy_grade": "pass",
-   "buy_score": 23,
+   "buy_score": 17,
    "buy_reasons": [
     "✗ Profit: −$7.42 (−59% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +6% in 7 days",
+    "✓ Market price steady (+5% in 7 days)",
     "⚠ Lowest TCGplayer listing is 36% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3525,7 +3525,7 @@
    "buy_reasons": [
     "✗ Profit: −$7.46 (−22% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($26.95)",
-    "✓ Market price steady (+5% in 7 days)",
+    "✓ Market price steady (+0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3869,7 +3869,7 @@
    "buy_reasons": [
     "✗ Profit: −$13.10 (−81% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $19.95)",
-    "✗ Market price falling: −7% in 7 days",
+    "✗ Market price falling: −6% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -3936,7 +3936,7 @@
    "buy_reasons": [
     "✗ Profit: −$13.84 (−93% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✗ Market price falling: −8% in 7 days",
+    "✗ Market price falling: −7% in 7 days",
     "⚠ Lowest TCGplayer listing is 14% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4110,7 +4110,7 @@
    "buy_reasons": [
     "✗ Profit: −$15.87 (−39% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Face to Face Games $39.99)",
-    "✓ Market price rising: +8% in 7 days",
+    "✓ Market price rising: +9% in 7 days",
     "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4237,7 +4237,7 @@
    "buy_reasons": [
     "✗ Profit: −$18.44 (−32% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−4% in 7 days)",
+    "✓ Market price steady (−3% in 7 days)",
     "⚠ Lowest TCGplayer listing is 18% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4378,7 +4378,7 @@
    "buy_reasons": [
     "✗ Profit: −$19.95 (−87% return) after tax, fees and shipping",
     "✗ Cheaper right now at Face to Face Games ($13.99)",
-    "✗ Market price falling: −7% in 7 days",
+    "✗ Market price falling: −6% in 7 days",
     "⚠ Lowest TCGplayer listing is 12% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -4513,7 +4513,7 @@
    "buy_reasons": [
     "✗ Profit: −$21.66 (−47% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($34.95)",
-    "✓ Market price rising: +8% in 7 days",
+    "✓ Market price rising: +9% in 7 days",
     "⚠ Lowest TCGplayer listing is 17% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -5341,7 +5341,7 @@
    "buy_reasons": [
     "✗ Profit: −$43.10 (−61% return) after tax, fees and shipping",
     "✗ Cheaper right now at 401 Games ($26.95)",
-    "✓ Market price steady (+5% in 7 days)",
+    "✓ Market price steady (+0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 27% under the average sale: sellers are undercutting",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -5929,7 +5929,7 @@
    "buy_reasons": [
     "✗ Profit: −$116.98 (−38% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +11% in 7 days",
+    "✓ Market price rising: +10% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6179,7 +6179,7 @@
    "buy_reasons": [
     "✗ Profit: −$199.25 (−43% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price rising: +11% in 7 days",
+    "✓ Market price rising: +10% in 7 days",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
@@ -6281,9 +6281,9 @@
    "buy_reasons": [
     "✗ Profit: −$254.62 (−37% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−3% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
-    "✓ Set is 13 months old: supply is drying up",
+    "✓ Set is 14 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
    ],
    "verdict": "skip",
@@ -6369,7 +6369,7 @@
    "buy_reasons": [
     "✗ Profit: −$333.31 (−39% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (sold out everywhere else)",
-    "✓ Market price steady (+0% in 7 days)",
+    "✓ Market price steady (−0% in 7 days)",
     "⚠ Lowest TCGplayer listing is 11% under the average sale: sellers are undercutting",
     "✓ Set is 39 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -6445,7 +6445,7 @@
    "buy_reasons": [
     "✗ Profit: −$343.64 (−35% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: Rémi Card Trader $849.95)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
@@ -6473,7 +6473,7 @@
    "buy_reasons": [
     "✗ Profit: −$343.64 (−35% return) after tax, fees and shipping",
     "✓ Cheapest of your shops (next: 401 Games $849.95)",
-    "✓ Market price steady (−2% in 7 days)",
+    "✓ Market price steady (−1% in 7 days)",
     "✓ Lowest TCGplayer listing is close to the average sale: steady demand",
     "✓ Set is 24 months old: supply is drying up",
     "• Card boxes: steady once a set settles, soft in the first month"
