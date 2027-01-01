@@ -1,5 +1,5 @@
 {
- "scanned_at": "2027-01-01 13:27 UTC",
+ "scanned_at": "2027-01-01 15:15 UTC",
  "shops": [
   {
    "name": "Card Brawlers (Montreal, 514-495-7758)",
@@ -111,9 +111,9 @@
    "matched": 0,
    "in_stock": 0,
    "errors": [
-    "search 'One Piece ST-37': HTTP Error 403: Forbidden",
-    "search 'One Piece the desert princess and the pirates': HTTP Error 403: Forbidden",
-    "search 'One Piece ST-38': HTTP Error 403: Forbidden"
+    "search 'One Piece Booster Box': HTTP Error 403: Forbidden",
+    "search 'One Piece Booster Box Case': HTTP Error 403: Forbidden",
+    "search 'One Piece Starter Deck': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
@@ -123,9 +123,9 @@
    "matched": 0,
    "in_stock": 0,
    "errors": [
-    "search 'One Piece ST-37': HTTP Error 403: Forbidden",
-    "search 'One Piece the desert princess and the pirates': HTTP Error 403: Forbidden",
-    "search 'One Piece ST-38': HTTP Error 403: Forbidden"
+    "search 'One Piece Booster Box': HTTP Error 403: Forbidden",
+    "search 'One Piece Booster Box Case': HTTP Error 403: Forbidden",
+    "search 'One Piece Starter Deck': HTTP Error 403: Forbidden"
    ],
    "ok": 0
   },
