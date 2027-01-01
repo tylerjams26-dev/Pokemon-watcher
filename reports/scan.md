@@ -1,4 +1,4 @@
-# Opportunity scan (2027-01-01 23:01 UTC)
+# Opportunity scan (2027-01-01 23:59 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -6,7 +6,8 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 |---|---|---|---|---|---|---|
 | worth | [One Piece: One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy](https://store.401games.ca/products/one-piece-card-game-starter-deck-st18-monkey-d-luffy) | 401 Games | $119.95 | $33.03 | $65.36 | 24% |
 | worth | [One Piece: One Piece CG - DP05 - Two Legends Double Pack Vol 5 Box](https://remicardtrader.ca/products/one-piece-cg-two-legends-double-pack-vol-5-box) | Rémi Card Trader | $24.95 | $20.72 | $34.49 | 72% |
-| thin | [One Piece: One Piece CG - OP05 - Awakening of the New Era Booster Box (Caisse de ](https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=69095854440685) | Rémi Card Trader | $11,499.95 | $1,337.43 | $3,567.44 | 10% |
+| thin | [One Piece: One Piece CG - OP05 - Awakening of the New Era Booster Box (Caisse de ](https://remicardtrader.ca/products/one-piece-cg-awakening-of-the-new-era-booster-box?variant=69095854440685) | Rémi Card Trader | $10,999.95 | $1,912.30 | $4,142.31 | 15% |
+| thin | [One Piece: One Piece CG - OP06 - Wings of the Captain Booster Box (Caisse de 12 b](https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=49418735026413) | Rémi Card Trader | $3,999.95 | $444.32 | $1,220.85 | 10% |
 | thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Caisse d](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426684653) | Rémi Card Trader | $2,699.95 | $152.97 | $656.69 | 5% |
 | thin | [One Piece: One Piece CG - DP03 - Wings Of The Captain Double Pack Vol 3 Box](https://remicardtrader.ca/products/one-piece-cg-wings-of-the-captain-double-pack-vol-3-box) | Rémi Card Trader | $59.95 | $13.65 | $32.49 | 20% |
 | thin | [Pokémon: Pokemon - Mega Evolution - Flowing Fists - 3 Pack Blister (Pre-Order)](https://store.401games.ca/products/pokemon-mega-evolution-flowing-fists-3-pack-blister) | 401 Games | $19.95 | $7.44 | $18.31 | 32% |
@@ -18,7 +19,6 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | thin | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Checklane Blister](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | 401 Games | $6.95 | $2.71 | $10.57 | 34% |
 | thin | [Pokémon: Pokémon - Mega Evolution Perfect Order - Checklane Blister](https://remicardtrader.ca/products/pokemon-mega-evolution-perfect-order-checklane-blister) | Rémi Card Trader | $8.95 | $0.41 | $8.27 | 4% |
 | thin | [One Piece: One Piece CG - ST21 - Starter Deck Ex Gear 5](https://remicardtrader.ca/products/one-piece-cg-st21-starter-deck-ex-gear-5) | Rémi Card Trader | $49.95 | $-1.68 | $13.06 | -3% |
-| thin | [One Piece: One Piece CG - OP06 - Wings of the Captain Booster Box (Caisse de 12 b](https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=49418735026413) | Rémi Card Trader | $4,399.95 | $-15.58 | $760.95 | 0% |
 | thin | [One Piece: One Piece CG - OP06 - Wings of the Captain Booster Box (Boîte de 24 pa](https://remicardtrader.ca/products/one-piece-wings-of-the-captain-booster-box?variant=45418959798509) | Rémi Card Trader | $369.95 | $-16.78 | $51.85 | -4% |
 | thin | [One Piece: One Piece Card Game - Adventure on Kami's Island Booster Box](https://store.401games.ca/products/one-piece-card-game-set-15-booster-box) | 401 Games | $249.95 | $-22.12 | $24.62 | -8% |
 | thin | [One Piece: One Piece CG - OP15 - Adventure On Kami's Island Booster Box (Boîte de](https://remicardtrader.ca/products/one-piece-cg-op15-adventure-on-kamis-island-booster-box?variant=49736426619117) | Rémi Card Trader | $249.95 | $-22.12 | $24.62 | -8% |
