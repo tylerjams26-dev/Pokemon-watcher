@@ -1,4 +1,4 @@
-# Opportunity scan (2027-01-02 03:14 UTC)
+# Opportunity scan (2027-01-02 04:17 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
@@ -103,6 +103,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 | skip | [One Piece: One Piece Card Game - Starter Deck - ST01 - Straw Hat Crew](https://store.401games.ca/products/one-piece-card-game-starter-deck-straw-hat-crew) | 401 Games | $69.95 | $-27.92 | $-13.68 | -35% |
 | skip | [Pokémon: Pokemon - 30th Celebration - Tin - Greninja ex](https://store.401games.ca/products/pokemon-30th-celebration-tin-greninja-ex) | 401 Games | $54.95 | $-28.20 | $-16.63 | -45% |
 | skip | [Pokémon: Pokémon TCG: Scarlet & Violet - Prismatic Evolutions - Mini Tin - Sylv](https://www.facetofacegames.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-sylveon) | Face to Face Games | $59.99 | $-28.35 | $-15.92 | -41% |
+| skip | [Pokémon: Pokemon - Mega Evolution - Perfect Order - Booster Bundle](https://store.401games.ca/products/pokemon-mega-evolution-perfect-order-booster-bundle) | 401 Games | $54.95 | $-29.81 | $-18.49 | -47% |
 | skip | [Pokémon: Pokémon TCG: 30th Celebration Sylveon ex Box](https://www.cardchasersmtl.com/products/pokemon-tcg-30th-celebration-ex-box) | CardChasers | $69.99 | $-30.35 | $-16.47 | -38% |
 | skip | [Pokémon: Pokémon - 30th Celebration - Tech Sticker Collection](https://remicardtrader.ca/products/pokemon-30th-celebration-tech-sticker-collection) | Rémi Card Trader | $49.95 | $-30.66 | $-20.34 | -53% |
 | skip | [Pokémon: Pokemon TCG - 30th Celebration - Poster Collection (MAX 1 PER CUSTOMER](https://cardbrawlers.com/products/30th-celebration-poster-collection) | Card Brawlers | $49.99 | $-30.70 | $-20.39 | -53% |
@@ -199,7 +200,7 @@ Everything in stock at your shops, priced the same way as your alerts. Profit is
 - Face to Face Games (Montreal store + online): 22 matching items in stock
 - CardChasers (Laval, 1712 boul. des Laurentides): 26 matching items in stock
 - Rémi Card Trader (Saint-Hubert, 1400 boul. Édouard): 57 matching items in stock
-- 401 Games (online, ships to Montreal): 35 matching items in stock
+- 401 Games (online, ships to Montreal): 36 matching items in stock
 - Poké Jeux (online, Québec): 19 matching items in stock
 - One Piece @ Card Brawlers (Montreal, 514-495-7758): 0 matching items in stock
 - One Piece @ Face to Face Games (Montreal store + online): 3 matching items in stock
