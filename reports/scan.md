@@ -1,4 +1,4 @@
-# Opportunity scan (2027-01-02 07:31 UTC)
+# Opportunity scan (2027-01-02 09:10 UTC)
 
 Everything in stock at your shops, priced the same way as your alerts. Profit is after Québec tax, eBay fees and shipping; 'local' is selling for cash with no fees.
 
